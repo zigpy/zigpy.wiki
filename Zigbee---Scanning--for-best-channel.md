@@ -1,0 +1,1 @@
+Zigbee - Scanning  for best channel
