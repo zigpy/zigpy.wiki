@@ -14,7 +14,11 @@ For ELU013/ELR023 use `efr32mg13p-v8-6820-115200.gbl` or `efr32mg13p-v8-676-sw-1
 
 ### Sonoff ZBBRdige
 
+The Sonoff Zigbee bridge's ESP8266 and Zigbee Coordinator need to be flashed to work with zigpy. Please follow the steps in [Digiblur's Flashing Guide](https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html)
+
 ### EByte-E180-Z120B
+
+Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are available from [zha-ng](https://github.com/zha-ng/EZSP-Firmware/tree/master/EByte-E180-Z120B)
 
 #  Instructions for ZNP Radios
 
