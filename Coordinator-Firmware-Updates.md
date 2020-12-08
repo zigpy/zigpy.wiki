@@ -1,0 +1,1 @@
+Coord firmware placeholder
