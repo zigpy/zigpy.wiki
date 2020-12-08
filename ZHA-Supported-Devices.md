@@ -1,0 +1,1 @@
+ZHA Supported Devices placeholder
