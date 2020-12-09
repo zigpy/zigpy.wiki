@@ -14,10 +14,11 @@ To enable OTA updates in your Home Assistant `configuration.yaml` add the follow
         ota:
           otau_directory: /config/zigpy_ota
           ikea_provider: true
+          ikea_update_url: http://fw.test.ota.homesmart.ikea.net/feed/version_info.json
           ledvance_provider: true
 ```
 
-The **otau_directory** is optional, and is the file provider for any firmware files you have locally on your system. Pick and choose as well if you want the **ikea** or **ledvance** provider enabled. 
+The **otau_directory** and **ikea_update_url** is optional, and is the file provider for any firmware files you have locally on your system. Pick and choose as well if you want the **ikea** or **ledvance** provider enabled. 
 
 Also turn up your logging `configuration.yaml` or use `logger.set_level service`` in Home Assistant to temporarily increase logging level. 
 
