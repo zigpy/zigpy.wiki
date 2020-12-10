@@ -3,31 +3,31 @@ Zigpy via the Home Assistant ZHA component has the ability to automatically down
 
 Currently, OTA providers for firmware updates are only available for IKEA and LEDVANCE devices. OTA updates for device of other manufactures could possible also be supported by ZHA dependencies in the future, if these manufacturers publish their firmware publicly.
 
-You can also manually download firmware from other providers from the [zigbee-OTA repository](https://github.com/Koenkk/zigbee-OTA/tree/master/images) or [deconz firmware files.](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/OTA-Image-Types---Firmware-versions). Place files in your specified `otau_directory` and zigpy will automatically scan and send any upgraded firmware files to your devices. 
+You can also manually download firmware from other providers from the [zigbee-OTA repository](https://github.com/Koenkk/zigbee-OTA/tree/master/images) or [deconz firmware files](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/OTA-Image-Types---Firmware-versions). Place files in your specified `otau_directory` and zigpy will automatically scan and send any upgraded firmware files to your devices. 
 
 ### Enabling OTA Updates
 To enable OTA updates in your Home Assistant `configuration.yaml` add the following: 
 
-```
-    zha:
-      zigpy_config:
-        ota:
-          otau_directory: /config/zigpy_ota
-          ikea_provider: true
-          ikea_update_url: http://fw.test.ota.homesmart.ikea.net/feed/version_info.json
-          ledvance_provider: true
+```yaml
+zha:
+  zigpy_config:
+    ota:
+      otau_directory: /config/zigpy_ota
+      ikea_provider: true
+      ikea_update_url: http://fw.test.ota.homesmart.ikea.net/feed/version_info.json
+      ledvance_provider: true
 ```
 
 The **otau_directory** and **ikea_update_url** is optional, and is the file provider for any firmware files you have locally on your system. Pick and choose as well if you want the **ikea** or **ledvance** provider enabled. 
 
-Also turn up your logging `configuration.yaml` or use `logger.set_level service`` in Home Assistant to temporarily increase logging level. 
+Also turn up your logging `configuration.yaml` or use `logger.set_level service` in Home Assistant to temporarily increase logging level. 
 
-```
-    logger:
-      default: info
-      logs:  
-        homeassistant.components.zha: debug
-        zigpy: debug
+```yaml
+logger:
+  default: info
+  logs:  
+    homeassistant.components.zha: debug
+    zigpy: debug
 ```
 
 Save file and restart Home Assistant.
@@ -37,15 +37,17 @@ Restart Home Assistant.
 ### Manually initiating OTA firmware update
 Devices will periodically check in to request a firmware upgrade. But you canproactively ask a device to update firmware using the     **zha.issue_zigbee_cluster_command** service and these arguments.
 
-    ieee: <device_ieee>
-    endpoint_id: 1
-    cluster_type: out
-    command_type: client
-    cluster_id: 25
-    command: 0
-    args:
-      - 0
-      - 100
+```yaml
+ieee: <device_ieee>
+endpoint_id: 1
+cluster_type: out
+command_type: client
+cluster_id: 25
+command: 0
+args:
+  - 0
+  - 100
+```
 
 You can find the device IEEE from the ZHA device page. 
 
@@ -55,21 +57,23 @@ Or for IKEA devices, you can go **Config > Integrations > ZHA > Device > OTA Clu
 ### Monitoring OTA Upgrades
 Currently only OTA update feedback is via the home-assistant.log file, if desired watch your log file. If using tail/grep use:
 
-    tail -f home-assistant.log | egrep zigpy.ota\|zigpy.util\|zigpy.*OTA
+```console
+$ tail -f home-assistant.log | egrep 'zigpy.ota|zigpy.util|zigpy.*OTA'
+```
 
 Record your current firmware version prior to upgrade if desired - In the web UI go to **Config > Integrations > ZHA > Basic Cluster > Cluster Attributes** and look for date code, app version, stack version and sw_build_id (make sure to click "**Get zigbee attribute**" and not "**Set Zigbee attribute**")
 
 Once a device OTA upgrade is in progress you  will see log lines such as these:
 
 ```
-    2020-02-27 15:51:10 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA query_next_image handler for 'IKEA of Sweden TRADFRI control outlet': field_control=1, manufacture_id=4476, image_type=4353, current_file_version=536974883, hardware_version=60
-    2020-02-27 15:51:10 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA image version: 537011747, size: 204222. Update needed: True
-    2020-02-27 15:51:18 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA image_block handler for 'IKEA of Sweden TRADFRI control outlet': field_control=0, manufacturer_id=4476, image_type=4353, file_version=537011747, file_offset=0, max_data_size=63, request_node_addr=Noneblock_request_delay=None
-    2020-02-27 15:51:18 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA upgrade progress: 0.0
+2020-02-27 15:51:10 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA query_next_image handler for 'IKEA of Sweden TRADFRI control outlet': field_control=1, manufacture_id=4476, image_type=4353, current_file_version=536974883, hardware_version=60
+2020-02-27 15:51:10 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA image version: 537011747, size: 204222. Update needed: True
+2020-02-27 15:51:18 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA image_block handler for 'IKEA of Sweden TRADFRI control outlet': field_control=0, manufacturer_id=4476, image_type=4353, file_version=537011747, file_offset=0, max_data_size=63, request_node_addr=Noneblock_request_delay=None
+2020-02-27 15:51:18 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA upgrade progress: 0.0
 ```
 and when finished:
 ```
-    2020-02-27 15:58:51 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA upgrade_end handler for 'IKEA of Sweden TRADFRI control outlet': status=Status.SUCCESS, manufacturer_id=4476, image_type=4353, file_version=537011747
+2020-02-27 15:58:51 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA upgrade_end handler for 'IKEA of Sweden TRADFRI control outlet': status=Status.SUCCESS, manufacturer_id=4476, image_type=4353, file_version=537011747
 ```
 For some devices you may be required to factory reset and rejoin them to ZHA following upgrade. 
 
