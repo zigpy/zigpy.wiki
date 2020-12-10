@@ -20,7 +20,7 @@ zha:
 
 The **otau_directory** and **ikea_update_url** is optional, and is the file provider for any firmware files you have locally on your system. Pick and choose as well if you want the **ikea** or **ledvance** provider enabled. 
 
-Also turn up your logging `configuration.yaml` or use `logger.set_level service` in Home Assistant to temporarily increase logging level. 
+Also turn up your logging `configuration.yaml` or use `logger.set_level` service in Home Assistant to temporarily increase logging level. 
 
 ```yaml
 logger:
