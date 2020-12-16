@@ -6,7 +6,7 @@ Zigpy Advanced Configuration placeholder
 
 Some debug / logging setting in HA config:
 
-```
+```yaml
 logger:
   default: info
   logs:
