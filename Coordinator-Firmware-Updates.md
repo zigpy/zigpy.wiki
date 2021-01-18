@@ -4,7 +4,7 @@ Coordinator firmware updates are available for supported radio types. These upda
 
 ### Nortek GoControl HUSBZB-1 and Telegesis 
 
-See directions from [husbzb-firmware repository.](https://github.com/walthowd/husbzb-firmware). Stock firmware on Nortek GoControl is `5.4.1` (EZSPv4) and can be updated to `6.7.x` (EZSPv7). Please note that the chip utlized by the HUSBZB-1 (EM3581) has been deprecated by Silicon Labs and support has been dropped in future releases of EmberZNet (EZSP).
+See directions from [husbzb-firmware repository.](https://github.com/walthowd/husbzb-firmware). Stock firmware on Nortek GoControl is `5.4.1` (EZSPv4) and can be updated to `6.7.x` (EZSPv8). Please note that the chip utlized by the HUSBZB-1 (EM3581) has been deprecated by Silicon Labs and support has been dropped in future releases of EmberZNet (EZSP).
 
 ### Elelabs Adapters (ELU013 and ELR023)
 
