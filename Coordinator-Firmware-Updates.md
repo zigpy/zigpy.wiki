@@ -24,7 +24,7 @@ Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are ava
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware version |
 |--------------------|-------|--------------|------------------------------|
-| Telegesis | [ETRX357USB](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) | EM357] | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
+| Telegesis | [ETRX357USB](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) | EM357 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
 | Nortek | [HUSBZB-1](https://github.com/walthowd/husbzb-firmware/blob/master/README.md)| EM3581 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
 | Elelabs | [ELU013](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) | EFR32MG13P | 6.7.6.0 (Stabil) |
 | Elelabs | [ELR023](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) | EFR32MG13P | 6.7.6.0 (Stabil) |
