@@ -26,12 +26,13 @@ Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are ava
 |--------------------|-------|--------------|------------------------------|
 | Telegesis | [ETRX357USB](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) | EM357 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
 | Nortek | [HUSBZB-1](https://github.com/walthowd/husbzb-firmware/blob/master/README.md)| EM3581 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
-| Elelabs | [ELU013](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) | EFR32MG13P | 6.7.6.0 (Stabil) |
-| Elelabs | [ELR023](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) | EFR32MG13P | 6.7.6.0 (Stabil) |
-| EByte | [E180-Z120B](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) | EFR32MG1B | 6.7.6.0 (Stabil) |
+| Elelabs | [ELU013](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) | EFR32MG13P | 6.7.6.0 (Current Stabil) |
+| Elelabs | [ELR023](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) | EFR32MG13P | 6.7.6.0 (Current Stabil) |
+| EByte | [E180-Z120B](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) | EFR32MG1B | 6.7.6.0 (Current Stabil) |
 | Sonoff | [Zigbee Bridge](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) | EFR32MG21 | 6.7.6.0 (Stabil 6.7.8.0 Is Pending) |
-| IKEA | [Billy EZSP](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) | EFR32MG1P | 6.7.8.0 (Stabil) |
+| IKEA | [Billy EZSP](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) | EFR32MG1P | 6.7.8.0 (Current Stabil) |
 
+Higher versions of EZSP like 6.8.2.0 is **not** recommended for the moment.
 
 #  Instructions for ZNP Radios
 
