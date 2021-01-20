@@ -22,15 +22,15 @@ Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are ava
 
 ### Recommended firmware version for EZSP Coordinators
 
-| Coordinator vendor | Model | Hardware mod | Recommended firmware version |
-|--------------------|-------|--------------|------------------------------|
-| Telegesis | [ETRX357USB](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) | EM357 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
-| Nortek | [HUSBZB-1](https://github.com/walthowd/husbzb-firmware/blob/master/README.md)| EM3581 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
-| Elelabs | [ELU013](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) | EFR32MG13P | 6.7.6.0 (Current Stabil) |
-| Elelabs | [ELR023](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) | EFR32MG13P | 6.7.6.0 (Current Stabil) |
-| EByte | [E180-Z120B](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) | EFR32MG1B | 6.7.6.0 (Current Stabil) |
-| Sonoff | [Zigbee Bridge](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) | EFR32MG21 | 6.7.6.0 (Stabil 6.7.8.0 Is Pending) |
-| IKEA | [Billy EZSP](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) | EFR32MG1P | 6.7.8.0 (Current Stabil) |
+| Coordinator vendor | Model | Hardware mod | Recommended firmware version | Link |
+|--------------------|-------|--------------|------------------------------|------|
+| Telegesis | ETRX357USB | EM357 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
+| Nortek | HUSBZB-1 | EM3581 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
+| Elelabs | ELU013 | EFR32MG13P | 6.7.6.0 (Current Stabil) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md)|
+| Elelabs | ELR023 | EFR32MG13P | 6.7.6.0 (Current Stabil) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md)|
+| EByte | E180-Z120B | EFR32MG1B | 6.7.6.0 (Current Stabil) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md)|
+| Sonoff | Zigbee Bridge | EFR32MG21 | 6.7.6.0 (Stabil 6.7.8.0 Is Pending) | [:link:](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
+| IKEA | Billy EZSP | EFR32MG1P | 6.7.8.0 (Current Stabil) | [:link:](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module)|
 
 Higher versions of EZSP like 6.8.2.0 is **not** recommended for the moment.
 
