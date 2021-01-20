@@ -32,7 +32,7 @@ Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are ava
 | Sonoff | Zigbee Bridge | EFR32MG21 | 6.7.6.0 (6.7.8.0 Is Pending) | [:link:](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
 | IKEA | Billy EZSP | EFR32MG1P | 6.7.8.0 (Current Stabil) | [:link:](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module)|
 
-Higher versions of EZSP like 6.8.2.0 is **not** recommended for the moment.
+Higher versions of EZSP like 6.8.2.0 is **not** recommended for the moment :exclamation:
 
 #  Instructions for ZNP Radios
 
