@@ -20,6 +20,19 @@ The Sonoff Zigbee bridge's ESP8266 and Zigbee Coordinator need to be flashed to 
 
 Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are available from [zha-ng](https://github.com/zha-ng/EZSP-Firmware/tree/master/EByte-E180-Z120B)
 
+### Recommended firmware version for EZSP Coordinators
+
+| Coordinator vendor | Model | Hardware mod | Recommended firmware version |
+|--------------------|-------|--------------|------------------------------|
+| Telegesis | ETRX357USB| EM357 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
+| Nortek | HUSBZB-1| EM3581 | 6.6.5.0 (Stabil 6.7.8.0 Is Pending) |
+| Elelabs | ELU013 | EFR32MG13P | 6.7.6.0 (Stabil) |
+| Elelabs | ELR023 | EFR32MG13P | 6.7.6.0 (Stabil) |
+| EByte | E180-Z120B | EFR32MG1B | 6.7.6.0 (Stabil) |
+| Sonoff | Zigbee bridge | EFR32MG21 | 6.7.6.0 (Stabil 6.7.8.0 Is Pending) |
+| MW IKEA | Billy EZSP | EFR32MG1P | 6.7.8.0 (Stabil) |
+
+
 #  Instructions for ZNP Radios
 
 ### CC2531
