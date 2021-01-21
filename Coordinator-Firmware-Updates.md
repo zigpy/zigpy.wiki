@@ -52,7 +52,7 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 
 ### ZiGate USB-TTL ZiGate USB-DIN PiZiGate ZiGate Pack WiFi
 
-Use the [zigate-flasher](https://github.com/doudz/zigate#flasher) instruction for updating your zigate adapter latest available firmware.
+Use the [zigate-flasher](https://github.com/doudz/zigate#flasher) instruction for updating your ZiGate adapter to latest available firmware.
 
 Your ZiGate adapter must having ZiGate 3.1d firmware or later for working with zigpy / ZHA :exclamation:
 
