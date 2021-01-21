@@ -10,6 +10,7 @@ See directions from [husbzb-firmware repository.](https://github.com/walthowd/hu
 
 Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). EZSPv6 and EZSPv8 images are available with the utility but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
 
+
 For ELU013/ELR023 use `efr32mg13p-v8-6820-115200.gbl` or `efr32mg13p-v8-676-sw-115200.gbl` from zha-ng and then follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product). 
 
 ### Sonoff ZBBRdige
@@ -47,5 +48,9 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 
 See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/supported_adapters.html) for your particular radio type and manufacturer. Latest Z-Stack 3.x release is recommended. 
 
+#  Instructions for dresden elektronik deCONZ based radios
 
+###  RaspBee I and II ConBee I and II
+
+Use the instruction on [deCONZ wiki](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually) for updating your adapter in your preferred OS platforms.
 
