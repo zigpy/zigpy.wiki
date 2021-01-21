@@ -54,7 +54,7 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 
 Use the [zigate-flasher](https://github.com/doudz/zigate#flasher) instruction for updating your zigate adapter latest available firmware.
 
-ZiGate 3.1d firmware or later is recommended / needed in your adapter for working with zigpy / ZHA :exclamation:
+Your ZiGate adapter must having ZiGate 3.1d firmware or later for working with zigpy / ZHA :exclamation:
 
 #  Instructions for dresden elektronik deCONZ based radios
 
