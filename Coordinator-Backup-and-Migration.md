@@ -25,7 +25,7 @@ This backup allows you to restore your zigbee network in the event your zigbee c
  * For Sonoff ZBBridge use `socket://<ip>:8888` for the device. 
  * For Elelabs and/or Sonoff you may need/want to run `sudo bellows -d /dev/ttyUSBX -b 115200 info` (If that is the case, add `-b 115200` for all future `bellows` commands)
 5. Make a note of the EUI64 (first line of output), the extendedPanId, the nwkUpdateId and the trustCenterLongAddress.
-6. Backup your stick to a file `sudo bellows -d /dev/ttyUSBX bellows backup > backup.txt`
+6. Backup your stick to a file `sudo bellows -d /dev/ttyUSBX backup > backup.txt`
 
 **Restore Procedure**
 
