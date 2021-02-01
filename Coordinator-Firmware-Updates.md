@@ -29,10 +29,10 @@ Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are ava
 | Telegesis | ETRX357USB | EM357-LRS | 6.6.5.0 (6.7.8.0 Is Pending) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
 | Telegesis | ETRX357USB | EM357-LRS+8M | 6.6.5.0 (6.7.8.0 Is Pending) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
 | Nortek | HUSBZB-1 | EM3581 | 6.6.5.0 (6.7.8.0 Is Pending) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
-| Elelabs | ELU013 | EFR32MG13P | 6.7.6.0 (Current Stabil) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
-| Elelabs | ELR023 | EFR32MG13P | 6.7.6.0 (Current Stabil) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
-| EByte | E180-Z120B | EFR32MG1B | 6.7.6.0 (Current Stabil) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) |
-| Sonoff | Zigbee Bridge | EFR32MG21 | 6.7.6.0 (6.7.8.0 Is Pending) | [:link:](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
+| Elelabs | ELU013 | EFR32MG13P | 6.7.6.0 (6.7.8.0 Is Pending) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
+| Elelabs | ELR023 | EFR32MG13P | 6.7.6.0 (6.7.8.0 Is Pending) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
+| EByte | E180-Z120B | EFR32MG1B | 6.7.6.0 (6.7.8.0 Is Pending) | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) |
+| Sonoff | Zigbee Bridge | EFR32MG21 | 6.7.8.0 (Current Stabil) | [:link:](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
 | DEFARO | SprutStick Pro | EFR32MG12P | 6.7.6.0 (Current Stabil) | [:link:](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) |
 | IKEA | Billy EZSP | EFR32MG1P | 6.7.8.0 (Current Stabil) | [:link:](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) |
 
