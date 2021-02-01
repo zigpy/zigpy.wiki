@@ -61,6 +61,9 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 | No name| CC-2538 | CC-2538 | ? | [:link:](Link_to_FW) |
 | No name| CC-2538 | CC-2538 + CC-2591 | ? | [:link:](Link_to_FW) |
 | No name| CC-2538 | CC-2538 + CC-2592 | ? | [:link:](Link_to_FW) |
+| No name| CC-1352P_2 | CC-1352P_2 | ? | [:link:](Link_to_FW) |
+| No name| CC-2652RB | CC-2652RB | ? | [:link:](Link_to_FW) |
+| No name| CC-26X2R1 | CC-26X2R1 | ? | [:link:](Link_to_FW) |
 
 
 #  Instructions for zigpy-zigate Radios
