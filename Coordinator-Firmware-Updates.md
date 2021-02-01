@@ -49,6 +49,16 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 
 See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/supported_adapters.html) for your particular radio type and manufacturer. Latest Z-Stack 3.x release is recommended. 
 
+### Recommended firmware version for ZNP Coordinators
+
+| Coordinator vendor | Model | Hardware mod | Recommended firmware version | Link |
+|--------------------|-------|--------------|------------------------------|------|
+| No name| CC-2530 | CC-2530 | ? | [:link:](Link to FW) |
+| No name| CC-2530 | CC-2530 + CC-2591| ? | [:link:](Link to FW) |
+| No name| CC-2530 | CC-2530 + CC2592 | ? | [:link:](Link to FW) |
+| No name| CC-2531 | CC-2531| ? | [:link:](Link to FW) |
+| No name| CC-2531 | CC-2531| ? | [:link:](Link to FW) |
+
 #  Instructions for zigpy-zigate Radios
 
 ### ZiGate USB-TTL ZiGate USB-DIN PiZiGate ZiGate Pack WiFi
