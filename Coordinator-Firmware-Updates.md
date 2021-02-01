@@ -53,14 +53,14 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware version | Link |
 |--------------------|-------|--------------|------------------------------|------|
-| No name| CC-2530 | CC-2530 | ? | [:link:](Link to FW) |
-| No name| CC-2530 | CC-2530 + CC-2591 | ? | [:link:](Link to FW) |
-| No name| CC-2530 | CC-2530 + CC2592 | ? | [:link:](Link to FW) |
-| No name| CC-2531 | CC-2531 + CC-2591 | ? | [:link:](Link to FW) |
-| No name| CC-2531 | CC-2531 + CC-2592 | ? | [:link:](Link to FW) |
-| No name| CC-2538 | CC-2538 | ? | [:link:](Link to FW) |
-| No name| CC-2538 | CC-2538 + CC-2591 | ? | [:link:](Link to FW) |
-| No name| CC-2538 | CC-2538 + CC-2592 | ? | [:link:](Link to FW) |
+| No name| CC-2530 | CC-2530 | ? | [:link:](Link_to_FW) |
+| No name| CC-2530 | CC-2530 + CC-2591 | ? | [:link:](Link_to_FW) |
+| No name| CC-2530 | CC-2530 + CC2592 | ? | [:link:](Link_to_FW) |
+| No name| CC-2531 | CC-2531 + CC-2591 | ? | [:link:](Link_to_FW) |
+| No name| CC-2531 | CC-2531 + CC-2592 | ? | [:link:](Link_to_FW) |
+| No name| CC-2538 | CC-2538 | ? | [:link:](Link_to_FW) |
+| No name| CC-2538 | CC-2538 + CC-2591 | ? | [:link:](Link_to_FW) |
+| No name| CC-2538 | CC-2538 + CC-2592 | ? | [:link:](Link_to_FW) |
 
 
 #  Instructions for zigpy-zigate Radios
