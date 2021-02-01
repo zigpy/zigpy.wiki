@@ -53,17 +53,17 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware version | Link |
 |--------------------|-------|--------------|------------------------------|------|
-| No name| CC-2530 | CC-2530 | ? | [:link:](Link_to_FW) |
-| No name| CC-2530 | CC-2530 + CC-2591 | ? | [:link:](Link_to_FW) |
-| No name| CC-2530 | CC-2530 + CC2592 | ? | [:link:](Link_to_FW) |
-| No name| CC-2531 | CC-2531 + CC-2591 | ? | [:link:](Link_to_FW) |
-| No name| CC-2531 | CC-2531 + CC-2592 | ? | [:link:](Link_to_FW) |
-| No name| CC-2538 | CC-2538 | ? | [:link:](Link_to_FW) |
-| No name| CC-2538 | CC-2538 + CC-2591 | ? | [:link:](Link_to_FW) |
-| No name| CC-2538 | CC-2538 + CC-2592 | ? | [:link:](Link_to_FW) |
-| No name| CC-1352P_2 | CC-1352P_2 | ? | [:link:](Link_to_FW) |
-| No name| CC-2652RB | CC-2652RB | ? | [:link:](Link_to_FW) |
-| No name| CC-26X2R1 | CC-26X2R1 | ? | [:link:](Link_to_FW) |
+| No name| CC-2530 | CC-2530 | HA 1.2 ? / ZB3 ? | [:link:](Link_to_FW) |
+| No name| CC-2530 | CC-2530 + CC-2591 |  HA 1.2 ? / ZB3 ? | [:link:](Link_to_FW) |
+| No name| CC-2530 | CC-2530 + CC2592 |  HA 1.2 ? / ZB3 ? | [:link:](Link_to_FW) |
+| No name| CC-2531 | CC-2531 + CC-2591 |  HA 1.2 ? / ZB3 ? | [:link:](Link_to_FW) |
+| No name| CC-2531 | CC-2531 + CC-2592 |  HA 1.2 ? / ZB3 ? | [:link:](Link_to_FW) |
+| No name| CC-2538 | CC-2538 | ZB3 ? | [:link:](Link_to_FW) |
+| No name| CC-2538 | CC-2538 + CC-2591 |  ZB3 ?  | [:link:](Link_to_FW) |
+| No name| CC-2538 | CC-2538 + CC-2592 |  ZB3 ?  | [:link:](Link_to_FW) |
+| No name| CC-1352P_2 | CC-1352P_2 |  ZB3 ?  | [:link:](Link_to_FW) |
+| No name| CC-2652RB | CC-2652RB |  ZB3 ?  | [:link:](Link_to_FW) |
+| No name| CC-26X2R1 | CC-26X2R1 |  ZB3 ?  | [:link:](Link_to_FW) |
 
 
 #  Instructions for zigpy-zigate Radios
