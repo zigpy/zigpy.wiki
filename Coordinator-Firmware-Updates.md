@@ -53,16 +53,16 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware version | Link |
 |--------------------|-------|--------------|------------------------------|------|
-| No name | CC-2530 | CC-2530 | ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
-| No name | CC-2530 | CC-2530 + CC-2591 |  ZHA 1.2 ? / ZB3 ? |ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
-| No name | CC-2530 | CC-2530 + CC2592 |  ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
-| No name | CC-2531 | CC-2531 + CC-2591 |  ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
-| No name | CC-2531 | CC-2531 + CC-2592 |  ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
-| No name | CC-2538 | CC-2538 | ZB3 ? | [:link:](Link_to_FW) |
-| No name | CC-2538 | CC-2538 + CC-2591 |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
-| No name | CC-2538 | CC-2538 + CC-2592 |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
+| No name | CC2530 | CC2530 | ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
+| No name | CC2530 | CC2530 + CC2591 |  ZHA 1.2 ? / ZB3 ? |ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
+| No name | CC2530 | CC2530 + CC2592 |  ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
+| No name | CC2531 | CC2531 + CC2591 |  ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
+| No name | CC2531 | CC2531 + CC2592 |  ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
+| No name | CC2538 | CC2538 | ZB3 ? | [:link:](Link_to_FW) |
+| No name | CC2538 | CC2538 + CC2591 |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
+| No name | CC2538 | CC2538 + CC2592 |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
 | TI | LAUNCHXL | CC1352P_2 |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
-| slaesh’s | CC2652RB stick | CC-2652RB |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
+| slaesh’s | CC2652RB stick | CC2652RB |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
 | TI| LAUNCHXL | CC26X2R1 |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
 | Electrolama| zig-a-zig-ah! | CC26X2R1 |  ZB3 ?  | [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
 
