@@ -36,7 +36,7 @@ Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are ava
 | Sonoff | Zigbee Bridge | EFR32MG21 | 6.7.8.0 (Current Stabil) | [:link:](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
 | DEFARO | SprutStick Pro | EFR32MG12P | 6.7.6.0 (Current Stabil) | [:link:](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) |
 | IKEA | Billy EZSP | EFR32MG1P | 6.7.8.0 (Current Stabil) | [:link:](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) |
-| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | Not tested | [:link:]() |
+| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | 6.5.0.0 (Factory FW) | [:link:]() |
 
 Higher versions of EZSP like 6.8.2.0 is **not** recommended for the moment :exclamation:
 
