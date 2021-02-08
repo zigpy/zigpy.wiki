@@ -39,6 +39,16 @@ That's it! Now move the stick back to your Home Assistant host, or restart Home 
 
 If your new stick changed /dev paths (or baud rates) you will need to update Home Assistant with the new information by either removing ZHA integration and adding it back or by editing the `.storage/core.config_entries` file. 
 
+#### Factory Resetting of EZSP Radios
+
+You can **not** force one factory reset of your EZSP radio with command to erase the NVRAM, then the NVRAM is stored in soft / hardware protected storage in the chip.  
+Its possible erasing the NVRAM with one SWD flashing tool but its normally not needed and is not recommended for normal users.   
+  
+But you can deleting the NCPs key table that making it "clean" and all link keys for earlier joined devices is being erased.
+
+Install [zha_custom](https://github.com/Adminiuga/zha_custom) and call HA service `zha_custom.execute` with `command: ezsp_clear_keys`
+
+
 #  Instructions for ZNP Radios
 (CC2531, CC2652P/CC2652R/CC2652RB, CC1352P/CC1352R)
 
@@ -55,9 +65,9 @@ python3 -m zigpy_znp.tools.nvram_read /dev/serial/by-id/old_radio -o backup.json
 python3 -m zigpy_znp.tools.nvram_write /dev/serial/by-id/new_radio -i backup.json
 ```
 
-#### Factory Resetting of ZNP Radios = Erase NVRAM
+#### Factory Resetting of ZNP Radios
 
-You can erase the NVRAM entries in your device and reset it by running one of the following commands:
+You can factory reset your ZNP radio by erase the NVRAM entries in it by running one of the following commands:
 ```console
 # Erases the NVRAM items that indicate that a network has been formed
 (venv) $ python -m zigpy_znp.tools.nvram_reset /dev/serial/by-id/your-radio
