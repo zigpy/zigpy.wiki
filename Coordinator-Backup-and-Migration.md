@@ -50,7 +50,19 @@ If your new stick changed /dev paths (or baud rates) you will need to update Hom
 
 A complete NVRAM backup and restore can be performed between similar devices and Z-Stack versions to copy your network between similar devices:
 
-```
+```console
 python3 -m zigpy_znp.tools.nvram_read /dev/serial/by-id/old_radio -o backup.json
 python3 -m zigpy_znp.tools.nvram_write /dev/serial/by-id/new_radio -i backup.json
+```
+
+#### Factory Resetting of ZNP Radios = Erase NVRAM
+
+You can erase the NVRAM entries in your device and reset it by running one of the following commands:
+```console
+# Erases the NVRAM items that indicate that a network has been formed
+(venv) $ python -m zigpy_znp.tools.nvram_reset /dev/serial/by-id/your-radio
+
+# Erases every single NVRAM item, resetting your stick as much as possible
+# Unplug and re-plug the adapter after doing this
+(venv) $ python -m zigpy_znp.tools.nvram_reset -c /dev/serial/by-id/your-radio
 ```
