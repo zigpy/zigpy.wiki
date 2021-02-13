@@ -20,6 +20,7 @@ logger:
     bellows.uart: info
     zigpy_cc: debug
     zigpy_znp: debug
+    zigpy_znp.logger: debug
     zigpy_deconz.zigbee.application: debug
     zigpy_deconz.api: debug
     zigpy_xbee.zigbee.application: debug
