@@ -11,18 +11,19 @@ Please note that the chip utlized by the HUSBZB-1 (EM3581) and Telegesis (EM357)
 
 Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). EZSPv6 and EZSPv8 images are available with the utility but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
 
-
-For ELU013/ELR023 use [efr32mg13p-v8-6770-sw-115200.gbl](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6770-sw-115200.gbl) and then follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product). 
+For ELU013/ELR023 use [efr32mg13p-v8-6770-sw-115200.gbl](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6770-sw-115200.gbl) and then follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product).  
+Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
 ### Sonoff ZBBRdige
 
 The Sonoff Zigbee bridge's ESP8266 and Zigbee Coordinator need to be flashed to work with zigpy.   
 Please follow the steps in [Digiblur's Flashing Guide](https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html).  
-Use the recommended firmware from the "Recommended firmware version for EZSP Coordinators".
+Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
 ### EByte-E180-Z120B
 
-Flashing the EByte-E180-Z120B for the first time is requires a [SWD Flasher](https://github.com/zha-ng/EZSP-Firmware/tree/master/EByte-E180-Z120B) and use [efr32mg1b-v8-6780-57600.gbl](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/efr32mg1b-v8-6780-57600.gbl).
+Flashing the EByte-E180-Z120B for the first time is requires a [SWD Flasher](https://github.com/zha-ng/EZSP-Firmware/tree/master/EByte-E180-Z120B) and use [efr32mg1b-v8-6780-57600.gbl](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/efr32mg1b-v8-6780-57600.gbl).  
+Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
 ### Recommended firmware version for EZSP Coordinators
 
