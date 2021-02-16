@@ -1,10 +1,11 @@
-Coordinator firmware updates are available for supported radio types. These updates are usually intended to fix low level bugs, or increase compatibility.
+Coordinator firmware updates are available for most supported radio types. These updates are usually intended to fix low level bugs, or increase compatibility.
 
 #  Instructions for EZSP Radios
 
 ### Nortek GoControl HUSBZB-1 and Telegesis 
 
-See directions from [husbzb-firmware repository](https://github.com/walthowd/husbzb-firmware). Stock firmware on Nortek GoControl is `5.4.1` (EZSPv4) and can be updated to `6.7.8.0` (EZSPv8). Please note that the chip utlized by the HUSBZB-1 (EM3581) has been deprecated by Silicon Labs and support has been dropped in future releases of EmberZNet (EZSP).
+See directions from [husbzb-firmware repository](https://github.com/walthowd/husbzb-firmware). Stock firmware on Nortek GoControl is `5.4.1` (EZSPv4) and can be updated to `6.7.8.0` (EZSPv8).  
+Please note that the chip utlized by the HUSBZB-1 (EM3581) and Telegesis (EM357) has been deprecated by Silicon Labs and support has been dropped in future releases of EmberZNet (EZSP).
 
 ### Elelabs Adapters (ELU013 and ELR023)
 
@@ -16,7 +17,8 @@ For ELU013/ELR023 use [efr32mg13p-v8-6770-sw-115200.gbl](https://github.com/zha-
 ### Sonoff ZBBRdige
 
 The Sonoff Zigbee bridge's ESP8266 and Zigbee Coordinator need to be flashed to work with zigpy.   
-Please follow the steps in [Digiblur's Flashing Guide](https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html).
+Please follow the steps in [Digiblur's Flashing Guide](https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html).  
+Use the recommended firmware from the "Recommended firmware version for EZSP Coordinators".
 
 ### EByte-E180-Z120B
 
