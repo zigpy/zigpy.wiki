@@ -42,6 +42,11 @@ Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is **not** recommended for the
 
 #  Instructions for ZNP Radios
 
+**BACKUP you device before updating**
+[https://github.com/zigpy/zigpy-znp#nvram](https://github.com/zigpy/zigpy-znp#nvram)
+
+
+
 ### CC2531
 
 See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/flashing_the_cc2531.html) or [alternative flashing methods](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html). Recommended firmware is [Z-Stack 1.2](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin) due to the limited memory on the CC2531. 
