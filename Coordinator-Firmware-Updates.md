@@ -4,14 +4,14 @@ Coordinator firmware updates are available for supported radio types. These upda
 
 ### Nortek GoControl HUSBZB-1 and Telegesis 
 
-See directions from [husbzb-firmware repository.](https://github.com/walthowd/husbzb-firmware). Stock firmware on Nortek GoControl is `5.4.1` (EZSPv4) and can be updated to `6.7.x` (EZSPv8). Please note that the chip utlized by the HUSBZB-1 (EM3581) has been deprecated by Silicon Labs and support has been dropped in future releases of EmberZNet (EZSP).
+See directions from [husbzb-firmware repository](https://github.com/walthowd/husbzb-firmware). Stock firmware on Nortek GoControl is `5.4.1` (EZSPv4) and can be updated to `6.7.8.0` (EZSPv8). Please note that the chip utlized by the HUSBZB-1 (EM3581) has been deprecated by Silicon Labs and support has been dropped in future releases of EmberZNet (EZSP).
 
 ### Elelabs Adapters (ELU013 and ELR023)
 
 Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). EZSPv6 and EZSPv8 images are available with the utility but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
 
 
-For ELU013/ELR023 use `efr32mg13p-v8-6820-115200.gbl` or `efr32mg13p-v8-676-sw-115200.gbl` from zha-ng and then follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product). 
+For ELU013/ELR023 use [efr32mg13p-v8-6770-sw-115200.gbl](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6770-sw-115200.gbl) and then follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product). 
 
 ### Sonoff ZBBRdige
 
@@ -20,7 +20,7 @@ Please follow the steps in [Digiblur's Flashing Guide](https://www.digiblur.com/
 
 ### EByte-E180-Z120B
 
-Flashing the EByte-E180-Z120B requires a SWD Flasher instructions and FW are available from [zha-ng](https://github.com/zha-ng/EZSP-Firmware/tree/master/EByte-E180-Z120B).
+Flashing the EByte-E180-Z120B for the first time is requires a [SWD Flasher](https://github.com/zha-ng/EZSP-Firmware/tree/master/EByte-E180-Z120B) and use [efr32mg1b-v8-6780-57600.gbl](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/efr32mg1b-v8-6780-57600.gbl).
 
 ### Recommended firmware version for EZSP Coordinators
 
