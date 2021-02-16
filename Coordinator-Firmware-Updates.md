@@ -42,7 +42,7 @@ Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is **not** recommended for the
 
 #  Instructions for ZNP Radios
 
-**BACKUP you device before updating**
+**_BACKUP your device before updating_**
 [https://github.com/zigpy/zigpy-znp#nvram](https://github.com/zigpy/zigpy-znp#nvram)
 
 
