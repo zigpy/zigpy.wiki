@@ -94,8 +94,8 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 ### Recommended firmware version for ZNP Coordinators
 
-| Coordinator vendor | Model | Hardware mod | Recommended firmware version | Link |
-|--------------------|-------|--------------|------------------------------|------|
+| Coordinator vendor | Model | Hardware mod | Recommended firmware | Link |
+|--------------------|-------|--------------|----------------------|------|
 | No name | CC2530 | CC2530 | ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
 | No name | CC2530 | CC2530 + CC2591 |  ZHA 1.2 ? / ZB3 ? |ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
 | No name | CC2530 | CC2530 + CC2592 |  ZHA 1.2 ? / ZB3 ? | ZHA 1.2 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin/default) ZB3 [:link:](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
