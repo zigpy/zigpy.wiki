@@ -48,6 +48,26 @@ Use the recommended firmware for your coordinator from the [table](https://githu
   
 Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is **not** recommended for the moment :exclamation:
 
+### Changing the the baudrate after ZHA integration is installed
+If updating with one firmware with different baudrate ZHA is getting problem and is not working.  
+You can deleting the ZHA integration and readding it and all is OK (and you must redo all your nice custom things).  
+Better way is editing the adapter parameters in the ZHA config that is stored in `<Your_config_directory>\.storage\core.config_entries`.
+```
+            {
+                "entry_id": "998bc857058111eb90e2ad6d9c6e46a8",
+                "version": 2,
+                "domain": "zha",
+                "title": "IKEA Billy EZSP",
+                "data": {
+                    "device": {
+                        "path": "/dev/ttyAMA0",
+                        "baudrate": 115200
+                    },
+                    "radio_type": "ezsp"
+                },
+```
+If you was adding your coordinator with default setting you dont have all keys in the config, then adding them  with your new settings and ZHA is using then after next restart.
+
 #  Instructions for ZNP Radios
 
 **_BACKUP your device before updating_**
