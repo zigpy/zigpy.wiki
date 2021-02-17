@@ -77,13 +77,19 @@ If you was adding your coordinator with default setting you dont have all keys i
 
 
 
-### CC2531
+### CC2530 / CC2531
 
-See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/flashing_the_cc2531.html) or [alternative flashing methods](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html). Recommended firmware is [Z-Stack 1.2](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin) due to the limited memory on the CC2531. 
+See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/flashing_the_cc2531.html) or [alternative flashing methods](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html).   
+Recommended firmware is [Z-Stack 1.2](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin) due to the limited memory on the CC253X. 
 
-### CC2652P/CC2652R/CC2652RB, CC1352P/CC1352R 
+Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
-See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/supported_adapters.html) for your particular radio type and manufacturer. Latest Z-Stack 3.x release is recommended. 
+### CC2538
+See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/flashing_the_cc2538.htmlhttps://www.zigbee2mqtt.io/information/flashing_the_cc2538.html)
+
+### CC2652P / CC2652R / CC2652RB / CC1352P / CC1352R 
+
+See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/supported_adapters.html) for your particular radio type and manufacturer.  
 
 ### Recommended firmware version for ZNP Coordinators
 
