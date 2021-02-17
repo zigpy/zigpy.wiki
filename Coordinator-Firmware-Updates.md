@@ -11,7 +11,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 ### Elelabs Adapters (ELU013 and ELR023)
 
-Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). ASH v6 and ASH v8 images are available with the utility but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
+Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). ASH v6 and v8 images are available with the utility but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
 
 For ELU013/ELR023 follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
@@ -52,7 +52,7 @@ Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is **not** recommended for the
 If updating with one firmware with different baudrate ZHA is getting problem and is not working.  
 You can deleting the ZHA integration and readding it and all is OK (and you must redo all your nice custom things).  
 Better way is editing the adapter parameters in the ZHA config that is stored in `<Your_config_directory>\.storage\core.config_entries`.
-```
+```yaml
             {
                 "entry_id": "998bc857058111eb90e2ad6d9c6e46a8",
                 "version": 2,
@@ -66,7 +66,7 @@ Better way is editing the adapter parameters in the ZHA config that is stored in
                     "radio_type": "ezsp"
                 },
 ```
-If you was adding your coordinator with default setting you dont have all keys in the config, then adding them  with your new settings and ZHA is using then after next restart.
+If you was adding your coordinator with default setting you dont have all keys in the config, then adding them  with your new settings and ZHA is using then after next restart (the example is one part of the config and is done with manual config and is not changed).
 
 #  Instructions for ZNP Radios
 
