@@ -1,12 +1,13 @@
-Coordinator firmware updates are available for most supported radio types. These updates are usually intended to fix low level bugs, or increase compatibility.
+Coordinator firmware updates are available for most supported radio types. These updates are usually intended to fix low level bugs, or increase compatibility. 
 
 #  Instructions for EZSP Radios
+First one note: All EM35X and EFR32MG1 first generation SoC is deprecated and is not getting one update to Zigbee R23 and the  last "golden version" is very likely being one bugfixed EZSP 6.7.X.X.  
+EFR32MG2 second generation SoC have getting newer EZSP and is getting Zigbee R23 support but higher version of EZSP than 6.7.X.X is not recommended for being used with ZHA then its have more new bugs and some old not fixed ones and is not bringing any useful functionality to ZHA.
 
-### Nortek GoControl HUSBZB-1 and Telegesis 
+### Nortek GoControl HUSBZB-1 and Telegesis (EM3581 / EM357 SoC)
 
 For firmware upgrade see directions from [husbzb-firmware repository](https://github.com/walthowd/husbzb-firmware).  
 Stock firmware on Nortek GoControl is / was `EZSP 5.4.1` (ASH v4) and can be updated to `EZSP 6.7.8.0` (ASH v8).  
-Please note that the chip utlized by the HUSBZB-1 (EM3581) and Telegesis (EM357) has been deprecated by Silicon Labs and support has been dropped in future releases of EmberZNet (EZSP).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
 ### Elelabs Adapters (ELU013 and ELR023)
@@ -46,7 +47,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 ✅ = Latest stable Firmware release that is recommended for being used with Zigpy / Bellows.  
 🔲 = Firmware is Cooked but status is Pending.  
   
-Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is **not** recommended for the moment :exclamation:
+Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is for the moment **not recommended** :exclamation:
 
 ### Changing the the baudrate after ZHA integration is installed
 If updating with one firmware with different baudrate ZHA is getting problem and is not working.  
