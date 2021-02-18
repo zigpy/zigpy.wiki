@@ -46,7 +46,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 | IKEA | Billy EZSP | EFR32MG1P | 6.7.8.0 ✅ | [:link:](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) |
 | Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | 6.7.8.0 ✅ | [:link:]() |
 
-✅ = Latest stable Firmware release that is recommended for being used with HA / ZHA / Zigpy / Bellows.  
+✅ = Latest stable Firmware release that is recommended for being used with ZHA / Zigpy.  
 🔲 = Firmware is Cooked but status is Pending. Pleas testing the new firmware and reporting back to the devs for getting the status of it verified.   
   
 Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is for the moment **not recommended** :exclamation:
