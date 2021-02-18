@@ -9,12 +9,12 @@ Using higher version of EZSP than 6.7.8.X is not recommended for being used with
 ### Nortek GoControl HUSBZB-1 and Telegesis (EM3581 / EM357 SoC)
 
 For firmware upgrade see directions from [husbzb-firmware repository](https://github.com/walthowd/husbzb-firmware).  
-Stock firmware on Nortek GoControl is / was `EZSP 5.4.1` (ASH v4) and can be updated to `EZSP 6.7.8.0` (ASH v8).  
+Stock firmware on Nortek GoControl is / was `EZSP 5.4.1` (API versions v4) and can be updated to `EZSP 6.7.8.0` (API versions v8).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
 ### Elelabs Adapters (ELU013 and ELR023)
 
-Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). Factory images for ASH v6 and v8 are available with the utility, but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
+Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). Factory images for API versions v6 and v8 are available with the utility, but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
 
 For ELU013/ELR023 follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
