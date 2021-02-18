@@ -53,7 +53,7 @@ Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is for the moment **not recomm
 
 ### Changing the the baudrate after ZHA integration is installed
 If your hardware is working OK with 115k2 baud its preferred over 57k6 then its nearly 100% faster, but if you is getting problem with the communication with radio adapter try using one 57k6 firmware if its being released.  
-ZHA is only supporting software flow control (SW) and hardware flow control (HW) is not working with ZHA, exception is tuya ZBGW that is using HW between the Zigbee module and the MCU and Socat is using SW on the ZHA side and must having HW enabled firmware for working OK.   
+ZHA is only supporting software flow control (SW) and hardware flow control (HW) is not working with ZHA, exception is tuya ZBGW that is using HW between the Zigbee module and the MCU and Socat is using SW on the ZHA side and must having HW enabled firmware for working OK. ZHA can for the moment only auto discovery EZSP adapters with baud rate of 57k6.  
    
 If updating with one firmware with different baudrate ZHA is getting problem and is not working.  
 You can deleting the ZHA integration and readding it and all is OK (and you must redo all your nice custom things).  
