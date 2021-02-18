@@ -33,17 +33,17 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware | Link |
 |--------------------|-------|--------------|----------------------|------|
-| Telegesis | ETRX357USB | EM357 | 6.6.5.0 ✅ (6.7.8.0 🔲) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
+| Telegesis | ETRX357USB | EM357 | 6.7.8.0 ✅ | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
 | Telegesis | ETRX357USB | EM357-LRS | 6.6.5.0 ✅ (6.7.8.0 🔲) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
 | Telegesis | ETRX357USB | EM357-LRS+8M | 6.6.5.0 ✅ (6.7.8.0 🔲) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
-| Nortek | HUSBZB-1 | EM3581 | 6.6.5.0 ✅ (6.7.8.0 🔲) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
+| Nortek | HUSBZB-1 | EM3581 | 6.7.8.0 ✅ | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
 | Elelabs | ELU013 | EFR32MG13P | 6.7.8.0 ✅ | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
 | Elelabs | ELR023 | EFR32MG13P | 6.7.8.0 ✅ | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
 | EByte | E180-Z120B | EFR32MG1B | 6.7.8.0 ✅ | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) |
 | Sonoff | Zigbee Bridge | EFR32MG21 | 6.7.8.0 ✅ | [:link:](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
 | DEFARO | SprutStick Pro | EFR32MG12P | 6.7.6.0 ✅ | [:link:](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) |
 | IKEA | Billy EZSP | EFR32MG1P | 6.7.8.0 ✅ | [:link:](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) |
-| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | 6.5.0.0 ✅ (6.7.8.0 🔲) | [:link:]() |
+| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | 6.7.8.0 ✅ | [:link:]() |
 
 ✅ = Latest stable Firmware release that is recommended for being used with Zigpy / Bellows.  
 🔲 = Firmware is Cooked but status is Pending.  
@@ -80,7 +80,7 @@ If you was adding your coordinator with default setting you dont have all keys i
 ### CC2530 / CC2531
 
 See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/flashing_the_cc2531.html) or [alternative flashing methods](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html).   
-Recommended firmware is [Z-Stack 1.2](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin) due to the limited memory on the CC253X.   
+Recommended firmware is [Z-Stack 1.2](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin) due to the limited memory on the CC253X but Z-Stack 3.0.X is working if having few devices.   
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-znp-coordinators).
 
 ### CC2538
