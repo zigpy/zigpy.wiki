@@ -78,7 +78,7 @@ If you was adding your coordinator with default setting you dont have all keys i
 
 
 
-### CC2530 / CC2531
+### CC2530 and CC2531
 
 See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/flashing_the_cc2531.html) or [alternative flashing methods](https://www.zigbee2mqtt.io/information/alternative_flashing_methods.html).   
 Recommended firmware is [Z-Stack 1.2](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_Home_1.2/bin) due to the limited memory on the CC253X but Z-Stack 3.0.X is working if having few devices.   
@@ -88,7 +88,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/flashing_the_cc2538.htmlhttps://www.zigbee2mqtt.io/information/flashing_the_cc2538.html).   
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-znp-coordinators).
 
-### CC2652P / CC2652R / CC2652RB / CC1352P / CC1352R 
+### CC2652P, CC2652R, CC2652RB, CC1352P and CC1352R 
 
 See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/supported_adapters.html) for your particular radio type and manufacturer.   
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-znp-coordinators).
@@ -112,7 +112,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 #  Instructions for zigpy-zigate Radios
 
-### ZiGate USB-TTL ZiGate USB-DIN PiZiGate ZiGate Pack WiFi
+### ZiGate USB-TTL, ZiGate USB-DIN, PiZiGate and ZiGate Pack WiFi
 
 Use the [zigate-flasher](https://github.com/doudz/zigate#flasher) instruction for updating your ZiGate adapter to latest available firmware.
 
@@ -120,7 +120,7 @@ Your ZiGate adapter must having ZiGate 3.1d firmware or later for working with z
 
 #  Instructions for dresden elektronik deCONZ based radios
 
-###  RaspBee I and II ConBee I and II
+###  RaspBee I and II, ConBee I and II
 
 Use the instruction on [deCONZ wiki](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually) for updating your adapter in your preferred OS platforms.
 
