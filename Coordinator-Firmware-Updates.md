@@ -14,7 +14,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 ### Elelabs Adapters (ELU013 and ELR023)
 
-Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). ASH v6 and v8 images are available with the utility but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
+Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). Factory images for ASH v6 and v8 are available with the utility, but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
 
 For ELU013/ELR023 follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
@@ -47,7 +47,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 | Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | 6.7.8.0 ✅ | [:link:]() |
 
 ✅ = Latest stable Firmware release that is recommended for being used with Zigpy / Bellows.  
-🔲 = Firmware is Cooked but status is Pending.  
+🔲 = Firmware is Cooked but status is Pending. Pleas testing the new firmware and reporting back to the devs for getting the status of it verified.   
   
 Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is for the moment **not recommended** :exclamation:
 
