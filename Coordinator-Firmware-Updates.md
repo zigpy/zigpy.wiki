@@ -3,7 +3,8 @@ These updates are usually intended to fix low level bugs, and / or increase the 
 
 #  Instructions for EZSP Radios
 First one note: All EM35X and EFR32MG1 first generation SoC is deprecated and is not getting one update to Zigbee R23 and the  last "golden version" is very likely being one bugfixed EZSP 6.7.8.X.  
-EFR32MG2 second generation SoC have getting newer EZSP and is getting Zigbee R23 support but higher version of EZSP than 6.7.8.X is not recommended for being used with ZHA then its have more new bugs and some old not fixed ones and is not bringing any useful functionality to ZHA.
+EFR32MG2 second generation SoC have getting newer EZSP and is getting Zigbee R23 support.  
+Using higher version of EZSP than 6.7.8.X is not recommended for being used with ZHA, then its have getting more new bugs implanted and some old is not fixed and is not bringing any useful functionality to ZHA.
 
 ### Nortek GoControl HUSBZB-1 and Telegesis (EM3581 / EM357 SoC)
 
