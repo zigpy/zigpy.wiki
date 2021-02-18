@@ -73,8 +73,8 @@ If you was adding your coordinator with default setting you dont have all keys i
 
 #  Instructions for ZNP Radios
 
-**_BACKUP your device before updating_**
-[https://github.com/zigpy/zigpy-znp#nvram](https://github.com/zigpy/zigpy-znp#nvram)
+**_BACKUP your device before updating_** 
+[ZNP NVRAM backup](https://github.com/zigpy/zigpy-znp#nvram):exclamation:
 
 
 
