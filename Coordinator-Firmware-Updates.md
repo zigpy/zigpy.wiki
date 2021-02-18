@@ -35,7 +35,7 @@ Flashing the  IKEA TRÅDFRI ICC-A-1 Module for the first time is requires a SWD 
 Instructions for flashing bootloader and firmware is described in the [IKEA Billy EZSP repro](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
-### Tuya TYGWZ01 and Silvercrest (Lidl) Smart Home Gateway
+### Tuya TYGWZ01 and with labeled (Silvercrest / Lidl) Smart Home Gateway
 You first need getting root access to the TZGW (need one 3.3V USB-TTL adapter) and Socat installed and is working with the standard (6.5) EZSP firmware. Instruction is documented on [paulbanks.org](https://paulbanks.org/projects/lidl-zigbee/).  
 Its possible updating the firmware to EZSP 6.7.8.0 and also the bootloader with software commands but its not 110% reversal if not flashing back one dumped backup of the original flash with one SWD flasher.  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
