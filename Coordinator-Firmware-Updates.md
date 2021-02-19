@@ -44,17 +44,17 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware |
 |--------------------|-------|--------------|----------------------|
-| Telegesis | ETRX357USB | EM357 | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
-| Telegesis | ETRX357USB | EM357-LRS |[6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) |
-| Telegesis | ETRX357USB | EM357-LRS+8M | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) |
-| Nortek | HUSBZB-1 | EM3581 | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
-| Elelabs | ELU013 | EFR32MG13P | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
-| Elelabs | ELR023 | EFR32MG13P | [6.7.8.0 ✅ ](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
-| EByte | E180-Z120B | EFR32MG1B | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) |
-| Sonoff | Zigbee Bridge | EFR32MG21 | [6.7.8.0 ✅](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
+| Telegesis | ETRX357USB | EM357 | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/em357-v678-ncp-uart-sw.ebl) |
+| Telegesis | ETRX357USB | EM357-LRS |[6.6.5.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/em357-v665-ncp-uart-sw.ebl) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) |
+| Telegesis | ETRX357USB | EM357-LRS+8M | [6.6.5.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/em357-v665-ncp-uart-sw.ebl) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) |
+| Nortek | HUSBZB-1 | EM3581 | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/ncp-uart-sw-6.7.8-115k.ebl) |
+| Elelabs | ELU013 | EFR32MG13P | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6780-sw-115200.gbl) |
+| Elelabs | ELR023 | EFR32MG13P | [6.7.8.0 ✅ ](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6780-sw-115200.gbl) |
+| EByte | E180-Z120B | EFR32MG1B | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/efr32mg1b-v8-6801-57600.gbl) |
+| Sonoff | Zigbee Bridge | EFR32MG21 | [6.7.8.0 ✅](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/) |
 | DEFARO | SprutStick Pro | EFR32MG12P | [6.7.6.0 ✅](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) |
-| IKEA | Billy EZSP | EFR32MG1P | [6.7.8.0 ✅](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) |
-| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | [6.7.8.0 ✅](https://paulbanks.org/projects/lidl-zigbee/ha.html) |
+| IKEA | Billy EZSP | EFR32MG1P | [6.7.8.0 ✅](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module/blob/master/Firmware/NCP_USW_115k2_F256_678_PB14-PB15-PA0.gbl) |
+| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | [6.7.8.0 ✅](https://github.com/grobasoz/zigbee-firmware/blob/master/EFR32%20Series%201/EFR32MG1B-256k/NCP/NCP_UHW_MG1B232_678_PA0-PA1-PB11_PA5-PA4.gbl) |
 
 ✅ = Latest stable Firmware release that is recommended for being used with ZHA / Zigpy.  
 🔲 = Firmware is Cooked but status is Pending. Pleas testing the new firmware and reporting back to the devs for getting the status of it verified.   
