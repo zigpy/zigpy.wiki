@@ -9,12 +9,12 @@ Using higher version of EZSP than 6.7.8.X is not recommended for being used with
 ### Nortek GoControl HUSBZB-1 and Telegesis (EM3581 / EM357 SoC)
 
 For firmware upgrade see directions from [husbzb-firmware repository](https://github.com/walthowd/husbzb-firmware).  
-Stock firmware on Nortek GoControl is / was `EZSP 5.4.1` (API versions v4) and can be updated to `EZSP 6.7.8.0` (API versions v8).  
+Stock firmware on Nortek GoControl is / was `EZSP 5.4.1` (API versions 4) and can be updated to `EZSP 6.7.8.0` (API versions 8).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
 ### Elelabs Adapters (ELU013 and ELR023)
 
-Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). Factory images for API versions v6 and v8 are available with the utility, but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
+Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). Factory images for API versions 6 and 8 are available with the utility, but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
 
 For ELU013/ELR023 follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
@@ -42,19 +42,19 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 ### Recommended firmware version for EZSP Coordinators
 
-| Coordinator vendor | Model | Hardware mod | Recommended firmware | Link |
-|--------------------|-------|--------------|----------------------|------|
-| Telegesis | ETRX357USB | EM357 | 6.7.8.0 ✅ | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
-| Telegesis | ETRX357USB | EM357-LRS | 6.6.5.0 ✅ (6.7.8.0 🔲) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
-| Telegesis | ETRX357USB | EM357-LRS+8M | 6.6.5.0 ✅ (6.7.8.0 🔲) | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
-| Nortek | HUSBZB-1 | EM3581 | 6.7.8.0 ✅ | [:link:](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
-| Elelabs | ELU013 | EFR32MG13P | 6.7.8.0 ✅ | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
-| Elelabs | ELR023 | EFR32MG13P | 6.7.8.0 ✅ | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
-| EByte | E180-Z120B | EFR32MG1B | 6.7.8.0 ✅ | [:link:](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) |
-| Sonoff | Zigbee Bridge | EFR32MG21 | 6.7.8.0 ✅ | [:link:](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
-| DEFARO | SprutStick Pro | EFR32MG12P | 6.7.6.0 ✅ | [:link:](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) |
-| IKEA | Billy EZSP | EFR32MG1P | 6.7.8.0 ✅ | [:link:](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) |
-| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | 6.7.8.0 ✅ | [:link:]() |
+| Coordinator vendor | Model | Hardware mod | Recommended firmware |
+|--------------------|-------|--------------|----------------------|
+| Telegesis | ETRX357USB | EM357 | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
+| Telegesis | ETRX357USB | EM357-LRS |[6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) |
+| Telegesis | ETRX357USB | EM357-LRS+8M | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) |
+| Nortek | HUSBZB-1 | EM3581 | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/README.md) |
+| Elelabs | ELU013 | EFR32MG13P | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
+| Elelabs | ELR023 | EFR32MG13P | [6.7.8.0 ✅ ](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/README.md) |
+| EByte | E180-Z120B | EFR32MG1B | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/README.md) |
+| Sonoff | Zigbee Bridge | EFR32MG21 | [6.7.8.0 ✅](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/readme.txt) |
+| DEFARO | SprutStick Pro | EFR32MG12P | [6.7.6.0 ✅](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) |
+| IKEA | Billy EZSP | EFR32MG1P | [6.7.8.0 ✅](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module) |
+| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | [6.7.8.0 ✅](https://paulbanks.org/projects/lidl-zigbee/ha.html) |
 
 ✅ = Latest stable Firmware release that is recommended for being used with ZHA / Zigpy.  
 🔲 = Firmware is Cooked but status is Pending. Pleas testing the new firmware and reporting back to the devs for getting the status of it verified.   
