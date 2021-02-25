@@ -62,7 +62,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 ### Recommended firmware version for EZSP Coordinators
 <details>
-  <summary>Table</summary>
+  <summary>EZSP Firmware Table</summary>
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware |
 |--------------------|-------|--------------|----------------------|
@@ -136,7 +136,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 ### Recommended firmware version for ZNP Coordinators
 <details>
-  <summary>Table</summary>
+  <summary>CC Firmware Table</summary>
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware |
 |--------------------|-------|--------------|----------------------|
