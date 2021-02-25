@@ -7,40 +7,62 @@ EFR32MG2 second generation SoC have getting newer EZSP and is getting Zigbee R23
 Using higher version of EZSP than 6.7.8.X is not recommended for being used with ZHA, then its have getting more new bugs implanted and some old is not fixed and is not bringing any useful functionality to ZHA.
 
 ### Nortek GoControl HUSBZB-1 and Telegesis (EM3581 / EM357 SoC)
+<details>
+  <summary>EM35X Instruction</summary
 
 For firmware upgrade see directions from [husbzb-firmware repository](https://github.com/walthowd/husbzb-firmware).  
 Stock firmware on Nortek GoControl is / was `EZSP 5.4.1` (API versions 4) and can be updated to `EZSP 6.7.8.0` (API versions 8).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
+</details>
 
 ### Elelabs Adapters (ELU013 and ELR023)
+<details>
+  <summary>Elelabs Instruction</summary
 
 Elelab adapaters can be updated with the [Elelabs EZSP firmware update utility](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility). Factory images for API versions 6 and 8 are available with the utility, but flashing with [zha-ng EZSP firmware](https://github.com/zha-ng/EZSP-Firmware) is highly recommended as this fixes both some low level bugs and increases capacity of the adapter. 
 
 For ELU013/ELR023 follow the directions with the ELelabs utility for [generic flashing](https://github.com/Elelabs/elelabs-zigbee-ezsp-utility#flash--perform-firmware-update-on-the-generic-ezsp-product).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
+</details>
 
 ### EByte-E180-Z120B
+<details>
+  <summary>EByte Instruction</summary>
 
 Flashing the EByte-E180-Z120B for the first time is requires a [SWD Flasher](https://github.com/zha-ng/EZSP-Firmware/tree/master/EByte-E180-Z120B).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
+</details>
 
 ### Sonoff ZBBRdige
+<details>
+  <summary>Sonoff Instruction</summary>
 
 The Sonoff Zigbee bridge's ESP8266 and Zigbee Coordinator need to be flashed to work with zigpy.   
 Please follow the steps in [Digiblur's Flashing Guide](https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
+</details>
 
 ### IKEA Billy EZSP
+<details>
+  <summary>Billy Instruction</summary>
+
 Flashing the  IKEA TRÅDFRI ICC-A-1 Module for the first time is requires a SWD Flasher.  
 Instructions for flashing bootloader and firmware is described in the [IKEA Billy EZSP repro](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
+</details>
 
 ### Tuya TYGWZ01 and with labeled (Silvercrest / Lidl) Smart Home Gateway
+<details>
+  <summary>Tuya Instruction</summary>
+
 You first need getting root access to the TZGW (need one 3.3V USB-TTL adapter) and Socat installed and is working with the standard (6.5) EZSP firmware. Instruction is documented on [paulbanks.org](https://paulbanks.org/projects/lidl-zigbee/).  
 Its possible updating the firmware to EZSP 6.7.8.0 and also the bootloader with software commands but its not 110% reversal if not flashing back one dumped backup of the original flash with one SWD flasher.  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
+</details>
 
 ### Recommended firmware version for EZSP Coordinators
+<details>
+  <summary>Table</summary>
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware |
 |--------------------|-------|--------------|----------------------|
@@ -61,8 +83,12 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 🔲 = Firmware is Cooked but status is Pending. Pleas testing the new firmware and reporting back to the devs for getting the status of it verified.   
   
 Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is for the moment **not recommended** :exclamation:
+</details>
 
 ### Changing the the baudrate after ZHA integration is installed
+<details>
+  <summary>Instruction</summary>
+
 If your hardware is working OK with 115k2 baud its preferred over 57k6 then its nearly 100% faster, but if you is getting problem with the communication with radio adapter try using one 57k6 firmware if its being released.  
 ZHA is only supporting software flow control (SW) and hardware flow control (HW) is not working with ZHA, exception is tuya ZBGW that is using HW between the Zigbee module and the MCU and Socat is using SW on the ZHA side and must having HW enabled firmware for working OK.  
 ZHA can for the moment only auto discovery EZSP adapters with baud rate of 57k6.  
@@ -85,12 +111,12 @@ Better way is editing the adapter parameters in the ZHA config that is stored in
                 },
 ```
 If you was adding your coordinator with default setting you dont have all keys in the config, then adding them  with your new settings and ZHA is using then after next restart (the example is one part of the config and is done with manual config and is not changed).
+</details>
 
 #  Instructions for ZNP Radios
 
 **_BACKUP your device before updating_** 
-[ZNP NVRAM backup](https://github.com/zigpy/zigpy-znp#nvram):exclamation:
-
+[See ZNP NVRAM backup](https://github.com/zigpy/zigpy-znp#nvram):exclamation:
 
 
 ### CC2530 and CC2531
@@ -109,6 +135,8 @@ See the [zigbee2mqtt guide for flashing](https://www.zigbee2mqtt.io/information/
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-znp-coordinators).
 
 ### Recommended firmware version for ZNP Coordinators
+<details>
+  <summary>Table</summary>
 
 | Coordinator vendor | Model | Hardware mod | Recommended firmware |
 |--------------------|-------|--------------|----------------------|
@@ -126,6 +154,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 | slaesh’s | CC2652RB stick | CC2652RB | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
 | TI| LAUNCHXL | CC26X2R1 | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
 | Electrolama| zig-a-zig-ah! | CC26X2R1 | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
+</details>
 
 #  Instructions for zigpy-zigate Radios
 
