@@ -81,7 +81,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 
 ✅ = Latest stable Firmware release that is recommended for being used with ZHA / Zigpy.  
 🔲 = Firmware is Cooked but status is Pending. Pleas testing the new firmware and reporting back to the devs for getting the status of it verified.   
-🥇 = EZSP PRO = Extended numbers of neighbors and children on coordinator running EZSP protocol version 8.
+🥇 = EZSP PRO = Proposed Extended numbers of neighbors and children on coordinator running EZSP protocol version 8.
   
 Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is for the moment **not recommended** :exclamation:
 </details>
