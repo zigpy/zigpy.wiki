@@ -6,6 +6,11 @@ First one note: All EM35X and EFR32MG1 first generation SoC is deprecated and is
 EFR32MG2 second generation SoC have getting newer EZSP and is getting Zigbee R23 support.  
 Using higher version of EZSP than 6.7.8.X is not recommended for being used with ZHA, then its have getting more new bugs implanted and some old is not fixed and is not bringing any useful functionality to ZHA.
 
+## Minimum firmware requirement for running bellows
+bellows is require EZSP protocol version 4 that was added in EmberZNet 4.7.2.  
+EM35X that have "AT firmware" need being flashed with one EZSP firmware with recommended version for the radio adapter.  
+Also Sonoff Zigbee bridge have one "no standard" EZSP and need one firmware upgrade for working at all with bellows.  
+
 ## Nortek GoControl HUSBZB-1 and Telegesis
 <details>
   <summary>Instruction for EM3581 / EM357 SoC</summary>
