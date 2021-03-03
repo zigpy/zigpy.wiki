@@ -72,21 +72,22 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 | Coordinator vendor | Model | Hardware mod | Recommended firmware | EZSP PRO |
 |--------------------|-------|--------------|----------------------|----------|
 | Telegesis | ETRX357USB | EM357 | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/em357-v678-ncp-uart-sw.ebl) | 🥇 |
-| Telegesis | ETRX357USB | EM357-LRS |[6.6.5.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/em357-v665-ncp-uart-sw.ebl) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) | (🥇) |
-| Telegesis | ETRX357USB | EM357-LRS+8M | [6.6.5.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/em357-v665-ncp-uart-sw.ebl) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) | (🥇) |
+| Telegesis | ETRX357USB | EM357-LRS |[6.6.5.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/em357-v665-ncp-uart-sw.ebl) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) | ❌ (🥇 🔲) |
+| Telegesis | ETRX357USB | EM357-LRS+8M | [6.6.5.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/em357-v665-ncp-uart-sw.ebl) ([6.7.8.0 🔲](https://github.com/grobasoz/zigbee-firmware/tree/master/EM357)) | ❌ (🥇 🔲) |
 | Nortek | HUSBZB-1 | EM3581 | [6.7.8.0 ✅](https://github.com/walthowd/husbzb-firmware/blob/master/ncp-uart-sw-6.7.8-115k.ebl) | 🥇 |
 | Elelabs | ELU013 | EFR32MG13P | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6780-sw-115200.gbl) | 🥇 |
 | Elelabs | ELR023 | EFR32MG13P | [6.7.8.0 ✅ ](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6780-sw-115200.gbl) | 🥇 |
 | EByte | E180-Z120B | EFR32MG1B | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/efr32mg1b-v8-6801-57600.gbl) | 🥇 |
 | Sonoff | Zigbee Bridge | EFR32MG21 | [6.7.8.0 ✅](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/) | 🥇 |
-| TubesZB | tube_zb_gw_efr32_pro | EFR32MG12P | [6.9.1.0 / 6.7.8.0](https://github.com/tube0013/tube_gateways/tree/main/tube_zb_gw_efr32_Pro/Frimware/ZigBee%20Module) | 🥇 |
+| TubesZB | tube_zb_gw_efr32_pro | EFR32MG12P | [6.9.1.0 / 6.7.8.0 ✅](https://github.com/tube0013/tube_gateways/tree/main/tube_zb_gw_efr32_Pro/Frimware/ZigBee%20Module) | 🥇 / 🥇 |
 | DEFARO | SprutStick Pro | EFR32MG12P | [6.7.6.0 ✅](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) | 🥇 |
 | IKEA | Billy EZSP | EFR32MG1P | [6.7.8.0 ✅](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module/blob/master/Firmware/NCP_USW_115k2_F256_678_PB14-PB15-PA0.gbl) | 🥇 |
 | Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | [6.7.8.0 ✅](https://github.com/grobasoz/zigbee-firmware/blob/master/EFR32%20Series%201/EFR32MG1B-256k/NCP/NCP_UHW_MG1B232_678_PA0-PA1-PB11_PA5-PA4.gbl) | 🥇 |
 
 ✅ = Latest stable Firmware release that is recommended for being used with ZHA / Zigpy.  
-🔲 = Firmware is Cooked but status is Pending. Pleas testing the new firmware and reporting back to the devs for getting the status of it verified.   
-🥇 = EZSP PRO = Proposed Extended numbers of neighbors and children on coordinator running EZSP protocol version 8.
+🔲 = Firmware is Cooked but status is Pending. Pleas testing the new firmware and reporting back to the devs for getting the status of it verified working with the hardware.   
+❌ = Not supported.  
+🥇 = EZSP PRO = Extended numbers of neighbors and children beyond "Silabs standard" for coordinator running EZSP protocol version 8 and the firmware is configured with extended neighbors and children table.
   
 Higher versions of EZSP then 6.7.X.X like 6.8.2.0 is for the moment **not recommended** :exclamation:
 </details>
@@ -165,7 +166,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 | No name | CC2538 | CC2538 + CC2592 | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.0.x/bin) |
 | TI | LAUNCHXL | CC1352P_2 | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
 | Ebyte | E72 Module | CC2652P | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
-| TUBE013 | ESP32 CC2652P2 Eth | CC2652P2 | NA |
+| TubesZB | tube_zb_gw_cc2652p2 | CC2652P2 | [ZB3](https://github.com/tube0013/tube_gateways#zigbee-module-firmware-updates) |
 | slaesh’s | CC2652RB stick | CC2652RB | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
 | TI| LAUNCHXL | CC26X2R1 | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
 | Electrolama| zig-a-zig-ah! | CC26X2R1 | [ZB3](https://github.com/Koenkk/Z-Stack-firmware/tree/master/coordinator/Z-Stack_3.x.0/bin) |
