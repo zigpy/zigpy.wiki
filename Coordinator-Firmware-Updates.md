@@ -7,10 +7,14 @@ EFR32MG2 second generation SoC have getting newer EZSP and is getting Zigbee R23
 Using higher version of EZSP than 6.7.8.X is not recommended for being used with ZHA, then its have getting more new bugs implanted and some old is not fixed and is not bringing any useful functionality to ZHA.
 
 ## Minimum firmware requirement for running bellows
-bellows is require API versions 4 that was added in EmberZNet 4.7.2.  
-EM35X coordinators that have old "AT firmware" need being flashed with one EZSP firmware.   
-Also Sonoff Zigbee bridge have one "no standard" EZSP and need one firmware upgrade for working at all with bellows.  
-The current bellows is only supporting software flow control and the comport speed is  normally 115k2 or 57k6 (depends of the firmware).  
+bellows require EZSP (EmberZNet Serial Protocol) API versions 4 that was added in EmberZNet 4.7.2 as the standard application interface.  
+
+Some older EM35x (EM357/EM358) and ETRXn "Ember" based coordinators adapters/modules, like Telegesis ETRX1/ETRX2/ETRX3 Series such as example ETRX357USB, are shipped with an old "[AT-Command](https://www.silabs.com/documents/public/reference-manuals/TG-ETRXn-Commands.pdf)" legacy firmware which is not compatible with bellows and first needs flashed with a newer EZSP compatible firmware (see [here](https://github.com/walthowd/husbzb-firmware)).
+
+Also note that Sonoff ZBBridge Zigbee Bridge/Gateway are shipped with non-standard EFR32 Zigbee application firmware and needs to first be flashed with a standard EZSP firmware upgrade for working at all with bellows.  
+
+The current bellows only support software flow control and the serial/com-port speed is normally 115200 or 57600 baud rate (depends on the firmware).  
+
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
 ## Nortek GoControl HUSBZB-1 and Telegesis
