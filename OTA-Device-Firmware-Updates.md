@@ -82,3 +82,7 @@ Verify clusters after upgrade if desired:
 **Config > Integrations > ZHA > Basic Cluster > Cluster Attributes** and look for date code, app version, stack version and sw_build_id (make sure to click "Get zigbee attribute" and not "Set Zigbee attribute)
 
 After all upgrades are complete, you can remove the extra logging and also remove **zigpy_ota** folder if you don't want automatic firmware upgrades in the future.
+
+### Downgrading your device firmware
+Some time it can being god to have the possibility to downgrading the firmware of your device like getting IKEA light restoring there default scenes or reversing bad firmware.  
+ZHA is  not supporting it but its possible disabling the version check as in this post [Disabling OTA version check](https://github.com/home-assistant/core/issues/47177#issuecomment-797056118).
