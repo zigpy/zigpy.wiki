@@ -13,7 +13,7 @@ Some older EM35x (EM357/EM358) and ETRXn "Ember" based coordinators adapters/mod
 
 Also note that Sonoff ZBBridge Zigbee Bridge/Gateway are shipped with non-standard EFR32 Zigbee application firmware and needs to first be flashed with a standard EZSP firmware upgrade for working at all with bellows.  
 
-The current bellows only support software flow control and the serial/com-port speed is normally 115200 or 57600 baud rate (depends on the firmware).  
+_The current bellows only support software flow control_ (may being outdated as bellows 0.23) and the com-port speed is normally 115200 or 57600 baud and is firmware depended.  
 
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 
