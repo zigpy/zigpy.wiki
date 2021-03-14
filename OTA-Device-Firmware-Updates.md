@@ -83,6 +83,10 @@ Verify clusters after upgrade if desired:
 
 After all upgrades are complete, you can remove the extra logging and also remove **zigpy_ota** folder if you don't want automatic firmware upgrades in the future.
 
+### Function upgrading of devices
+If the OTA upgrading is changing the function of the device it can being you need deleting it, wait one minute and then adding it for the new fiction is being red and used of ZHA.  
+One example updating one IKEA wireless dimmer from old ZLL to one new ZB3 firmware many cluster is not working because they is deleted or added and ZHA is not knowing that and is using the original saved in the system. 
+
 ### Downgrading your device firmware
 Some time it can being god to have the possibility to downgrading the firmware of your device like getting IKEA light restoring there default scenes or reversing bad firmware.  
 ZHA is  not supporting it but its possible disabling the version check as in this post [Disabling OTA version check](https://github.com/home-assistant/core/issues/47177#issuecomment-797056118).
