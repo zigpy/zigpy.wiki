@@ -88,5 +88,22 @@ If the OTA upgrading is changing the function of the device it can being you nee
 One example updating one IKEA wireless dimmer from old ZLL to one new ZB3 firmware many cluster is not working because they is deleted or added and ZHA is not knowing that and is using the original saved in the system. 
 
 ### Downgrading your device firmware
-Some time it can being god to have the possibility to downgrading the firmware of your device like getting IKEA light restoring there default scenes or reversing bad firmware.  
-ZHA is  not supporting it but its possible disabling the version check as in this post [Disabling OTA version check](https://github.com/home-assistant/core/issues/47177#issuecomment-797056118).
+Some time it can being god to have the possibility to downgrading the firmware of your device like getting IKEA light restoring there default scenes or reversing bad firmware.   
+ZHA is  not supporting it but its possible changing the version check so it updating all firmware that is not equal as Zigpy is finding.   
+**First one warning this can leading unwanted up/downgrade of devices and also uncontrolled looping up/downgrading of you devices if you is not knowing wot you is doing** :exclamation:  
+  
+Editing (for the moment) the line 60 in `zigpy/ota/__init__.py` from `if ver >= self.version:` to `if ver == self.version:`  
+  
+Disabling all OTA from remote sites like IKEA feeds and only using  local stored files is making you is getting essayer control over wot the system is doing.  
+Put the firmware file you like to using for the up/down grading in the `otau_directory` configurated folder and restarting HA.  
+Use the above [OTA trigger](https://github.com/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates#manually-initiating-ota-firmware-update) for getting your device you like updating to requesting new firmware so they start doing the firmware up/downgrading.
+```
+zha:
+  zigpy_config:
+    ota:
+      otau_directory: /config/zigpy_ota
+```
+Dont forgetting deleting the files in your OTA directory and disabling all OTA update functions in your config after done so your devices dont getting unwanted up/downgrades.
+  
+
+Proposal is made to the devs for implanting more advanced function in the system (forced firmware version / device IEEE) but for the moment its wot is possible to get it done but its still dangerous so using it with care and brain !!
