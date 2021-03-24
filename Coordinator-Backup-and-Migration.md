@@ -3,9 +3,9 @@ You can backup your zigbee network information that is stored on your zigbee coo
 This backup allows you to restore your zigbee network in the event your zigbee coordinator radio is damaged or to even migrate to a new supported radio. 
 
 #  Instructions for EZSP Radios
-(Nortek GoControl HUSBZB-1, Elelabs, Sonoff ZBBridge, Telegesis)
-**Requirements:
+(Nortek GoControl HUSBZB-1, Elelabs, Sonoff ZBBridge, Telegesis)  
 
+**Requirements:**
 
 * Direct and exclusive access to the USB stick/radio with Home Assistant stopped - Home Assistant OS (hass.io) users will need to pull their stick and run this procedure on another system
 * Home Assistant 0.115 or higher
