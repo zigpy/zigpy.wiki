@@ -33,3 +33,17 @@ logger:
 The options for one parameters is: Info, debug and ???
 
 More debug / logging setting that is useful is wellcome so pleas adding them please.
+
+### Advanced Network Config and Source Routing 
+```yaml
+zha:
+  zigpy_config:
+    handle_unknown_devices: yes
+    network:
+      key: [16,16,14,14,14,13,12,10,10,11,11,12,12,14,4,16]   ## 16 bytes of network key (unique).
+      channel: 25   ## More Zigbee network can working on the same channel without problems.
+      channels: [11, 15, 20, 25]   ## This is the primary channels that is used for network manege.
+      pan_id: 0x1C62    ## Must being unique in the radio range !!
+      extended_pan_id: "DF:DE:DA:DC:DC:DD:DA:DF"   ## Must being unique in the radio range !!
+    source_routing: true
+```
