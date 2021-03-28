@@ -84,7 +84,7 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 | Elelabs | ELU013 | EFR32MG13P | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6780-sw-115200.gbl) | 🥇 |
 | Elelabs | ELR023 | EFR32MG13P | [6.7.8.0 ✅ ](https://github.com/zha-ng/EZSP-Firmware/blob/master/Elelabs-ELU013/efr32mg13p-v8-6780-sw-115200.gbl) | 🥇 |
 | EByte | E180-Z120B | EFR32MG1B | [6.7.8.0 ✅](https://github.com/zha-ng/EZSP-Firmware/blob/master/EByte-E180-Z120B/efr32mg1b-v8-6801-57600.gbl) | 🥇 |
-| Sonoff | Zigbee Bridge | EFR32MG21 | [6.7.8.0 ✅](https://github.com/arendst/Tasmota/blob/development/tools/fw_SonoffZigbeeBridge_ezsp/) | 🥇 |
+| Sonoff | Zigbee Bridge | EFR32MG21 | [6.7.9.0 ✅](https://github.com/arendst/Tasmota/issues/10413#issuecomment-790274262) | 🥇 |
 | TubesZB | tube_zb_gw_efr32_pro | EFR32MG12P | [6.9.1.0 / 6.7.8.0 ✅](https://github.com/tube0013/tube_gateways/tree/main/tube_zb_gw_efr32_Pro/Frimware/ZigBee%20Module) | 🥇 / 🥇 |
 | DEFARO | SprutStick Pro | EFR32MG12P | [6.7.6.0 ✅](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) | 🥇 |
 | IKEA | Billy EZSP | EFR32MG1P | [6.7.8.0 ✅](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module/blob/master/Firmware/NCP_USW_115k2_F256_678_PB14-PB15-PA0.gbl) | 🥇 |
