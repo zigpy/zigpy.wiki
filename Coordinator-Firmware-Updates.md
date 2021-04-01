@@ -51,6 +51,9 @@ Use the recommended firmware for your coordinator from the [table](https://githu
 The Sonoff Zigbee bridge's ESP8266 and Zigbee Coordinator need to be flashed to work with zigpy.   
 Please follow the steps in [Digiblur's Flashing Guide](https://www.digiblur.com/2020/07/how-to-use-sonoff-zigbee-bridge-with.html).  
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
+
+**Warning** Sonoff ZBB and the USB-Zigbee stick have not being calibrated in the factory and need being cooked with [HFXO CTUNE value to 128](https://github.com/xsp1989/zigbeeFirmware/issues/2#issuecomment-811824738) for working OK.
+So you only the recommended firmware with this devices :exclamation::exclamation:
 </details>
 
 ## IKEA
