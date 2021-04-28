@@ -31,7 +31,7 @@ This backup allows you to restore your Zigbee network in the event your Zigbee c
 
 2.  Restore the backup you took. Run `sudo bellows -d /dev/ttyUSBX restore --i-understand-i-can-update-eui64-only-once-and-i-still-want-to-do-it -B backup.txt`
 3. Verify backup was restored correctly. Run `sudo bellows -d /dev/ttyUSB1 info` and check that EUI64 (first line outputed), and extendedPanId, nwkUpdateId and trustCenterLongAddress match what your noted in step five of the backup procedure. 
-4. If the values do not match, run the restore again like this  `sudo bellows d /dev/ttyUSBX -f -B backup.txt`
+4. If the values do not match, run the restore again like this  `sudo bellows -d /dev/ttyUSBX -f -B backup.txt`
  * This is ommiting the `--i-understand-i-can-update-eui64-only-once-and-i-still-want-to-do-it` and adding `-f` flag
 bellows info`
 
