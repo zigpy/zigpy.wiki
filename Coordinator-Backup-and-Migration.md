@@ -1,24 +1,24 @@
-You can backup your zigbee network information that is stored on your zigbee coordinator radio for supported radio types. (Currently EZSP and ZNP radios)
+You can backup your Zigbee network information that is stored on your Zigbee coordinator radio for supported radio types. (Currently EZSP and ZNP radios)
 
-This backup allows you to restore your zigbee network in the event your zigbee coordinator radio is damaged or to even migrate to a new supported radio. 
+This backup allows you to restore your Zigbee network in the event your Zigbee coordinator radio is damaged or even to migrate to a new supported radio. 
 
 #  Instructions for EZSP Radios
 (Nortek GoControl HUSBZB-1, Elelabs, Sonoff ZBBridge, Telegesis)  
 
 **Requirements:**
 
-* Direct and exclusive access to the USB stick/radio with Home Assistant stopped - Home Assistant OS (hass.io) users will need to pull their stick and run this procedure on another system
+* Direct and exclusive access to the USB stick/radio with Home Assistant stopped - Home Assistant OS (Hass.io) users will need to pull their stick and run this procedure on another system
 * Home Assistant 0.115 or higher
 * Python 3.8 
 * For seamless migration, you need to overwrite the EUI64 on your target stick/bridge. This is a one time operation and can not be undone or changed in future (without a SWD flasher) so this should only be done if you are sure of the change. If you do not overwrite the EUI64 the binding tables on your devices will be incorrect and they will need to be reset and rejoined. That said, there is very little downside to overwriting the EUI64 -- You can have two sticks/hubs with the same EUI64 online at the same time with out any conflicts if you create a new network on one of the two sticks.  (`bellows leave && bellows form`)
 * The backup only stores the network level information for your Zigbee stick.  You still need your Home Assistant backups that contain all the device/entity information for all your ZHA devices.
-* For HUSBZB-1 users, the Z-wave side of the stick is not backed up or affected or changed in anyway.  
+* For HUSBZB-1 users, the Z-Wave side of the stick is not backed up or affected or changed in anyway.  
 * If you migrate to a new stick and then want to go *back* to your original stick, you may need to restore the backup on it as well as the nwkUpdateID may be behind the current network setting. 
 
 
 **Backup Procedure** 
 
-1. Find the /dev/ttyUSBx of your stick - Re-plug stick in and run `dmesg` - Or for Sonoff ZBBridge make sure you have the current IP
+1. Find the /dev/ttyUSBx of your stick - Re-plug stick in and run `dmesg` - Or for Sonoff ZBBridge, make sure you have the current IP
 3. Make sure bellows is installed and up to date. Run `sudo pip3 install bellows`
 4. Run `sudo bellows -d /dev/ttyUSBX info` to make sure bellows can talk to your stick. 
  * Replace `/dev/ttyUSBX` with the correct path for your device. 
@@ -41,10 +41,10 @@ If your new stick changed /dev paths (or baud rates) you will need to update Hom
 
 #### Factory Resetting of EZSP Radios
 
-You can **not** force one factory reset of your EZSP radio with command to erase the NVRAM, then the NVRAM is stored in soft / hardware protected storage in the chip.  
-Its possible erasing the NVRAM with one SWD flashing tool but its normally not needed and is not recommended for normal users.   
+You can **not** force factory reset your EZSP radio with a command to erase the NVRAM, as the NVRAM is stored in soft / hardware protected storage in the chip.  
+It's possible to erase the NVRAM with an SWD flashing tool, but it's normally not needed and not recommended for normal users.   
   
-But you can deleting the NCPs key table that making it "clean" and all link keys for earlier joined devices is being erased.
+But you can delete the NCPs key table which will make it "clean" and erases all link keys for earlier joined devices.
 
 Install [zha_custom](https://github.com/Adminiuga/zha_custom) and call HA service `zha_custom.execute` with `command: ezsp_clear_keys`
 
@@ -52,7 +52,7 @@ Install [zha_custom](https://github.com/Adminiuga/zha_custom) and call HA servic
 #  Instructions for ZNP Radios
 (CC2531, CC2652P/CC2652R/CC2652RB, CC1352P/CC1352R)
 
-* Direct and exclusive access to the USB stick/radio with Home Assistant stopped - Home Assistant OS (hass.io) users will need to pull their stick and run this procedure on another system
+* Direct and exclusive access to the USB stick/radio with Home Assistant stopped - Home Assistant OS (Hass.io) users will need to pull their stick and run this procedure on another system
 * Python 3.8 
 * CC2531 backups can only be restored to CC2531 devices running similar firmware versions.
 * Firmware upgrades usually erase all settings, including your network information. Perform a backup before upgrading and restore it after to preserve your settings.
@@ -67,7 +67,7 @@ python3 -m zigpy_znp.tools.nvram_write /dev/serial/by-id/new_radio -i backup.jso
 
 #### Factory Resetting of ZNP Radios
 
-You can factory reset your ZNP radio by erase the NVRAM entries in it by running one of the following commands:
+You can factory reset your ZNP radio by erasing the NVRAM entries in it by running one of the following commands:
 ```console
 # Erases the NVRAM items that indicate that a network has been formed
 (venv) $ python -m zigpy_znp.tools.nvram_reset /dev/serial/by-id/your-radio
