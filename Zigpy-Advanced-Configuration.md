@@ -46,5 +46,8 @@ zha:
       pan_id: 0x1C62    ## Must being unique in the radio range !!
       extended_pan_id: "DF:DE:DA:DC:DC:DD:DA:DF"   ## Must being unique in the radio range !!
     source_routing: true
+    ezsp_config:
+      CONFIG_MAX_END_DEVICE_CHILDREN: 0 ## Forcing end device using routers then blocking the NCP having direct children.
   custom_quirks_path: /config/custom_zha_quirks/ ## Path to custom quirks that is not being deleted the ZHA is updated.
 ```
+The "network" parameters is only used then forming one new network and is **not** true if changed after the network is formed. 
