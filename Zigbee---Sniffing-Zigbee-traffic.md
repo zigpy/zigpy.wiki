@@ -8,11 +8,14 @@ These are only some temporary notes for being integrated in the final version. F
 ### Sniffing hardware:
 TI CC-2531 with sniffing firmware.  
 
-EFR32 and Ember device with working EZSP firmware. The standard EZSP firmware has a sniffing mode integrated (if not being disabled during compilation). It's not possible to use the sniffer mode if the NCP is active in one network (as a router or coordinator but doing on soft or hard reset it's not part of the network = OK).  
+EM35X and EFR32 device with working NCP EZSP firmware.  
+The standard NCP EZSP firmware has a sniffing mode integrated (if not being disabled during compilation).  
+It's not possible to use the sniffer mode if the NCP is active in one network (as a end device, router or coordinator.  
+EZSP 6.7.9.0 and earlier is also sniffing the IEEE 802.15.4 packages like Ack in the network layer but EZSP 6.9.0.0 (perhaps 6.8.X also) and newer is filtering all fifteen for Ack so you cant see them and can being bad then looking for missed or corrupted packages.
 
-NXP ??  Has sniffer firmware for some hardware but I don't know it.  
+NXP ??  Has sniffer firmware for some hardware but I don't know them.  
 
-Silabs WSTK kits (from 94$ Eth and USB) and Thunderboard Sense 2 (20$ USB) have integrated J-Link with PTI (Packet Trace Interface = the information that is coming from the radio and not what the Zigbee stack is seeing) that can being used for in deep analyse of sequences, missed packages, missed IEEE 802.15.4 Ack and faulty packages (need Silabs Simplicity Studio but no licence for Zigbee stack access). Its possible using this sniffing then the application is running on the chip as its using hardware linking of the radio signal out put and the CPU is not involved.
+Silabs WSTK kits (from 94$ Eth and USB) and Thunderboard Sense 2 (20$ USB) have integrated J-Link with PTI (Packet Trace Interface = the information that is coming from the radio and not what the Zigbee stack is seeing) that can being used for in deep analyse of sequences, missed packages, missed IEEE 802.15.4 Ack and faulty packages (need Silabs Simplicity Studio but no licence for Zigbee stack access). Its possible using this sniffing then the application is running on the chip as its using hardware linking of the radio signal out put and the chip / board CPU is not involved.
   
 ### Sniffing software:
 Wireshark and driver for the sniffer hardware.  
