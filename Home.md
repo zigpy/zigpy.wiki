@@ -7,6 +7,7 @@
 For more information please see the **[README](https://github.com/zigpy/zigpy/README.md)**
 
 ## Index
+_Make one new Wiki page and putting the link here in the proper section: `[Link text](Link)`_
 - Coordinator:
   - [Coordinator Backup and Migration](/zigpy/zigpy/wiki/Coordinator-Backup-and-Migration)
   - [Coordinator Firmware Updates](/zigpy/zigpy/wiki/Coordinator-Firmware-Updates)
@@ -23,12 +24,12 @@ For more information please see the **[README](https://github.com/zigpy/zigpy/RE
   - [Zigpy exception and deviation handling](/zigpy/zigpy/wiki/Zigpy-exception-and-deviation-handling)
   - [Zigbee Device that dont like all other devices](/zigpy/zigpy/discussions/575)
   - Device hardware:
-    - (Make one new Wiki page for device and putting the link here)
     - IKEA
     - tuya
       - [tuya TRV](/zigpy/zigpy/discussions/653#discussioncomment-314395) 
-    - Xiaomi /Aqara
-    - Philips HUE 
+    - Xiaomi / Aqara
+    - Philips HUE
+    - OSRAM
 
 - Network:
   - [General tips on improving Zigbee network range](/zigpy/zigpy/wiki/General-tips-on-improving-Zigbee-network-range)
