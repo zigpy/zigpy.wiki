@@ -34,7 +34,7 @@ The options for one parameters is: Info, debug and ???
 
 More debug / logging setting that is useful is wellcome so pleas adding them please.
 
-### Advanced Network Config and Source Routing 
+### Advanced Network Config
 ```yaml
 zha:
   zigpy_config:
