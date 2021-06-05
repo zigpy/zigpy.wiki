@@ -8,7 +8,7 @@ For more information please see the **[README](https://github.com/zigpy/zigpy/RE
 
 ## Index
 _Make one new Wiki page and putting the link here in the proper section: `[Link text](Link)`_
-- Coordinator:
+- **Coordinator:**
   - [Coordinator Backup and Migration](/zigpy/zigpy/wiki/Coordinator-Backup-and-Migration)
   - [Coordinator Firmware Updates](/zigpy/zigpy/wiki/Coordinator-Firmware-Updates)
   - Coordinator hardware:
@@ -18,7 +18,7 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
     - ZiGate (zigpy-zigate)
     - Digi XBee (zigpy-xbee)
 
-- Devices:
+- **Devices:**
   - [OTA Device Firmware Updates](/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates)
   - [ZHA Supported Devices](/zigpy/zigpy/wiki/ZHA-Supported-Devices)
   - [Zigpy exception and deviation handling](/zigpy/zigpy/wiki/Zigpy-exception-and-deviation-handling)
@@ -31,14 +31,14 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
     - Philips HUE
     - OSRAM
 
-- Network:
+- **Network:**
   - [General tips on improving Zigbee network range](/zigpy/zigpy/wiki/General-tips-on-improving-Zigbee-network-range)
   - [Zigbee Changing channel](/zigpy/zigpy/wiki/Zigbee---Changing-channel)
   - [Zigbee Scanning for best channel](/zigpy/zigpy/wiki/Zigbee---Scanning--for-best-channel)
   - [Zigbee Sniffing Zigbee traffic](/zigpy/zigpy/wiki/Zigbee---Sniffing-Zigbee-traffic)
 
-- ZHA Configuration:
+- **ZHA Configuration:**
   - [Zigpy Advanced Configuration](/zigpy/zigpy/wiki/Zigpy-Advanced-Configuration)
 
-- Dev docks:
+- **Dev docks:**
   - [Zigbee Stack docks and other Zigbee docks](/zigpy/zigpy/discussions/595)
