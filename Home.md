@@ -24,12 +24,12 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - [Zigpy exception and deviation handling](/zigpy/zigpy/wiki/Zigpy-exception-and-deviation-handling)
   - [Zigbee Device that dont like all other devices](/zigpy/zigpy/discussions/575)
   - Device hardware:
-    - IKEA
-    - tuya
-      - [tuya TRV](/zigpy/zigpy/discussions/653#discussioncomment-314395) 
-    - Xiaomi / Aqara
-    - Philips HUE
-    - OSRAM
+    - IKEA  _TRÅDFRI / Home smart_
+    - Tuya
+      - [Tuya TRV](/zigpy/zigpy/discussions/653#discussioncomment-314395) 
+    - Xiaomi _Mi / Aqara / Opple_
+    - Philips = Philips Lighting N.V => Signify Netherlands B.V. _Philips HUE_
+    - OSRAM / SYLVANIA => Ledvance _Lightify_
 
 - **Network:**
   - [General tips on improving Zigbee network range](/zigpy/zigpy/wiki/General-tips-on-improving-Zigbee-network-range)
