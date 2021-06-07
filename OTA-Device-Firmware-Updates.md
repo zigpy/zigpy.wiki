@@ -93,6 +93,7 @@ ZHA is  not supporting it but its possible changing the version check so it upda
 **First one warning this can leading unwanted up/downgrade of devices and also uncontrolled looping up/downgrading of you devices if you is not knowing wot you is doing** :exclamation:  
   
 Editing (for the moment) the line 60 in `zigpy/ota/__init__.py` from `if ver >= self.version:` to `if ver == self.version:`  
+(With suplemon in HA core container `suplemon /usr/local/lib/python3.8/site-packages/zigpy/ota/__init__.py`)   
   
 Disabling all OTA from remote sites like IKEA feeds and only using  local stored files is making you is getting essayer control over wot the system is doing.  
 Put the firmware file you like to using for the up/down grading in the `otau_directory` configurated folder and restarting HA.  
