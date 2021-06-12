@@ -12,11 +12,12 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - [Coordinator Backup and Migration](/zigpy/zigpy/wiki/Coordinator-Backup-and-Migration)
   - [Coordinator Firmware Updates](/zigpy/zigpy/wiki/Coordinator-Firmware-Updates)
   - Coordinator hardware:
-    - Silicon Labs EFR32 / EM35X EZSP (bellows)
-    - Texas Instruments Z-Stack (zigpy-znp) (zigpy-cc)
-    - dresden Rasp / CornBee I / II (zigpy-deconz) 
-    - ZiGate (zigpy-zigate)
-    - Digi XBee (zigpy-xbee)
+    - Silicon Labs EFR32 / EM35X EZSP ([bellows](/zigpy/bellows))
+    - Texas Instruments Z-Stack ([zigpy-znp](/zigpy/zigpy-znp) [zigpy-cc](/zigpy/zigpy-cc))
+    - dresden Rasp / CornBee I / II [zigpy-deconz](/zigpy/zigpy-deconz) 
+    - ZiGate [zigpy-zigate](/zigpy/zigpy-zigate)
+    - Digi XBee [zigpy-xbee](/zigpy/zigpy-xbee)
+  - [Zigbee adapters on RIP WH settings](/zigpy/zigpy/discussions/642) 
 
 - **Devices:**
   - [OTA Device Firmware Updates](/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates)
