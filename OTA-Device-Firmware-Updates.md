@@ -32,8 +32,6 @@ logger:
 
 Save file and restart Home Assistant.
 
-Restart Home Assistant.
-
 ### Manually initiating OTA firmware update
 Devices will periodically check in to request a firmware upgrade. But you canproactively ask a device to update firmware using the     **zha.issue_zigbee_cluster_command** service and these arguments.
 
