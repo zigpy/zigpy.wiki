@@ -25,7 +25,7 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - [Loading local quirk in ZHA](https://github.com/zigpy/zha-device-handlers/discussions/693#discussioncomment-857274)
   - [Zigpy exception and deviation handling](/zigpy/zigpy/wiki/Zigpy-exception-and-deviation-handling)
   - [Zigbee Device that dont like all other devices](/zigpy/zigpy/discussions/575)
-  - Device hardware:
+  - Device vendors:
     - IKEA  _TRÅDFRI / Home smart_
     - Tuya
       - [Tuya TRV](/zigpy/zigpy/discussions/653#discussioncomment-314395) 
