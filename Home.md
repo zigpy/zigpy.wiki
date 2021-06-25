@@ -43,4 +43,5 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - [Zigpy Advanced Configuration](/zigpy/zigpy/wiki/Zigpy-Advanced-Configuration)
 
 - **Dev docks:**
+  - [Contributing and testing Zigpy](https://github.com/zigpy/zigpy/blob/dev/CONTRIBUTING.md)
   - [Zigbee Stack docks and other Zigbee docks](/zigpy/zigpy/discussions/595)
