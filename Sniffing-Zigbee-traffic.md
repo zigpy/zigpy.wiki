@@ -1,11 +1,5 @@
-Zigbee - Sniffing Zigbee traffic
-  
-  
-    
-These are only some temporary notes for being integrated in the final version. Feel free to delete it and to write something better!
-  
-  
-### Sniffing hardware:
+## Sniffing hardware:
+
 #### TI CC-2531 with sniffing firmware.  
 
 #### EM35X and EFR32 device with working NCP EZSP firmware.  
@@ -20,7 +14,7 @@ Sibalbs have doing one ticket but if / then its being fixed we dont knowing.
 #### Silabs WSTKs with PTI.
 Silabs WSTK kits (from 94$ Eth and USB) and Thunderboard Sense 2 (20$ USB) have integrated J-Link with PTI (Packet Trace Interface = the information that is coming from the radio and not what the Zigbee stack is seeing) that can being used for in deep analyse of sequences, missed packages, missed IEEE 802.15.4 Ack and faulty packages (need Silabs Simplicity Studio but no licence for Zigbee stack access). Its possible using this sniffing then the application is running on the chip as its using hardware linking of the radio signal out put and the chip / board CPU is not involved.
   
-### Sniffing software:
+## Sniffing software:
 Wireshark and driver for the sniffer hardware (See EZSP 6.8.0.0 for new bug).  
 EZSP: Install the interface driver from [com.zsmartsystems.zigbee.sniffer](https://github.com/zsmartsystems/com.zsmartsystems.zigbee.sniffer) and start the Java app with your hardware parameters and it should pipe the traffic to Wireshark. 
  
