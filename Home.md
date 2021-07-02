@@ -37,7 +37,7 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - [General tips on improving Zigbee network range](/zigpy/zigpy/wiki/General-tips-on-improving-Zigbee-network-range)
   - [Zigbee Changing channel](/zigpy/zigpy/wiki/Zigbee---Changing-channel)
   - [Zigbee Scanning for best channel](/zigpy/zigpy/wiki/Zigbee---Scanning--for-best-channel)
-  - [Zigbee Sniffing Zigbee traffic](/zigpy/zigpy/wiki/Zigbee---Sniffing-Zigbee-traffic)
+  - [Sniffing Zigbee traffic](/zigpy/zigpy/wiki/Sniffing-Zigbee-traffic)
 
 - **ZHA Configuration:**
   - [Zigpy Advanced Configuration](/zigpy/zigpy/wiki/Zigpy-Advanced-Configuration)
