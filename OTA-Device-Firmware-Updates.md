@@ -91,7 +91,7 @@ After all upgrades are complete, you can remove the extra logging and also remov
 
 ### Function upgrading of devices
 If the OTA upgrading is changing the function of the device it can being you need deleting it, wait one minute and then adding it for the new fiction is being red and used of ZHA.  
-One example updating one IKEA wireless dimmer from old ZLL to one new ZB3 firmware many cluster is not working because they is deleted or added and ZHA is not knowing that and is using the original saved in the system. 
+One example updating one IKEA wireless dimmer from old ZLL to one new ZB3 firmware many cluster is not working because they is deleted or added and ZHA is not knowing that and is using the original saved in the system.  
 
 ### Downgrading your device firmware
 Some time it can being god to have the possibility to downgrading the firmware of your device like getting IKEA light restoring there default scenes or reversing bad firmware.   
@@ -113,4 +113,6 @@ zha:
 Dont forgetting deleting the files in your OTA directory and disabling all OTA update functions in your config after done so your devices dont getting unwanted up/downgrades.
   
 
-Proposal is made to the devs for implanting more advanced function in the system (forced firmware version / device IEEE) but for the moment its wot is possible to get it done but its still dangerous so using it with care and brain !!
+Proposal is made to the devs for implanting more advanced function in the system (forced firmware version / device IEEE) but for the moment its wot is possible to get it done but its still dangerous so using it with care and brain !!  
+
+Not all firmware is accepting firmware downgrading but IKEA routers device looks being OK and IKEA controllers is blocked. If looking in the Zigbee certificate test protocol you can finding if its supported or blocked in the firmware.
