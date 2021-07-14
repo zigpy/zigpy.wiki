@@ -28,6 +28,7 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - Device vendors:
     - IKEA  _TRÅDFRI / Home smart_
     - Tuya
+      - [Tuya Device Matrix](/zigpy/zigpy/wiki/tuya-Matrix) 
       - [Tuya TRV](/zigpy/zigpy/discussions/653#discussioncomment-314395) 
     - Xiaomi _Mi / Aqara / Opple_
     - Philips = Philips Lighting N.V => Signify Netherlands B.V. _Philips HUE_
