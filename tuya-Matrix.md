@@ -2,11 +2,12 @@
 
 Some tuya devices is using "tuya cluster" for sending / receiving commands and attributes.  
 Other devices is "very Zigbee" and is sending "normal Zigbee" commands and attributes.  
+Most lights is "normal Zigbee" but can having wrong color setting and then need one quirk for working OK.  
+  
 The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster).   
   
 This is some of the tuya devices but not all and its no grantee they is working.
   
-
 | Device type | Device Model | Cluster type | Need Quirk | Is supported | Commands |
 |--|--|--|--|--|--|
 | Light Switch 1 | TS0011 | ZB | Yes| Yes ✅ | On/Off * 1 |
@@ -27,5 +28,3 @@ This is some of the tuya devices but not all and its no grantee they is working.
 | All  | TS0601 | TC | Yes| Yes ✅ / No ❌ | / Device / Quirk |
 
 tuya Switches Dimmer modules look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).  
-  
-Most lights is "normal Zigbee" but can having wrong color setting and then need one quirk for working OK.
