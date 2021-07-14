@@ -19,9 +19,9 @@ This is some of the tuya devices but not all and its no grantee they is working.
 | Scene Switch 3 | TS0043 | ZB | Yes| Yes ✅ | Short, Long Double * 3 |
 | Scene Switch 4 | TS0044 | ZB | Yes| Yes ✅ | Short, Long Double * 4 |
 | Dimmer Switch | TS004F | ZB | No| Yes ✅ | On/Off, Move±, Step±, Stop |
-| On/Off Devices | TS011F | ? | Yes | Yes ✅ / No ❌ | On/Off |
+| On/Off Devices | TS011F | ZB | Yes | Yes ✅ / No ❌ | On/Off |
 | Plug | TS011F | ZB | Yes | Yes ✅ | On/Off, (Metering) |
-| Light Switch 1 | TS0121 | ? | Yes | No ❌ | On/Off |
+| Light Switch 1 | TS0121 | ZB | Yes | Yes ✅ / No ❌ | On/Off |
 | Plug | TS0121 | ZB | Yes | Yes ✅ | On/Off, Metering |
 | Light Switch / Dimmer | TS110F | ZB| No| Yes ✅ | On/Off, (Move±, Step±, Stop) |
 | Covering | TS130F | ZB| Yes| Yes ✅ | UpOpen, DownCloce, Stop |
