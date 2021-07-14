@@ -1,8 +1,10 @@
-### tuya device matrix
+### tuya Device Matrix
 
 Some tuya devices is using "tuya cluster" for sending / receiving commands and attributes.  
 Other devices is "very Zigbee" and is sending "normal Zigbee" commands and attributes.  
 The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster).   
+  
+This is some of the tuya devices but not all and its no grantee they is working.
   
 
 | Device type | Device Model | Cluster type | Need Quirk | Is supported | Commands |
@@ -16,9 +18,12 @@ The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster)
 | Scene Switch 3 | TS0043 | ZB | Yes| Yes ✅ | Short, Long Double * 3 |
 | Scene Switch 4 | TS0044 | ZB | Yes| Yes ✅ | Short, Long Double * 4 |
 | Dimmer Switch | TS004F | ZB | No| Yes ✅ | On/Off, Move±, Step±, Stop |
-| On/Off Devices | TS011F | ? | Yes | No ❌ | On/Off |
+| On/Off Devices | TS011F | ? | Yes | Yes ✅ / No ❌ | On/Off |
 | Plug | TS011F | ZB | Yes | Yes ✅ | On/Off, (Metering) |
 | Light Switch 1 | TS0121 | ? | Yes | No ❌ | On/Off |
 | Plug | TS0121 | ZB | Yes | Yes ✅ | On/Off, Metering |
+| Light Switch / Dimmer | TS110F | ZB| No| Yes ✅ | On/Off, (Move±, Step±, Stop) |
 | Covering | TS130F | ZB| Yes| Yes ✅ | UpOpen, DownCloce, Stop |
 | All  | TS0601 | TC | Yes| Yes ✅ / No ❌ | / Device / Quirk |
+
+tuya Switches Dimmer modules look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).
