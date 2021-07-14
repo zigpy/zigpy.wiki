@@ -26,4 +26,6 @@ This is some of the tuya devices but not all and its no grantee they is working.
 | Covering | TS130F | ZB| Yes| Yes ✅ | UpOpen, DownCloce, Stop |
 | All  | TS0601 | TC | Yes| Yes ✅ / No ❌ | / Device / Quirk |
 
-tuya Switches Dimmer modules look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).
+tuya Switches Dimmer modules look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).  
+  
+Most lights is "normal Zigbee" but can having wrong color setting and then need one quirk for working OK.
