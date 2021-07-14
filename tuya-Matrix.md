@@ -1,6 +1,24 @@
 ### tuya device matrix
 
-Some tuya devices is using "tuya cluster" for sending / receiving commands and attributes.
-Other devices is "very Zigbee" and is sending "normal Zigbee" commands and attributes.
-The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster). 
+Some tuya devices is using "tuya cluster" for sending / receiving commands and attributes.  
+Other devices is "very Zigbee" and is sending "normal Zigbee" commands and attributes.  
+The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster).   
+  
 
+| Device type | Device Model | Cluster type | Need Quirk | Is supported | Commands |
+|--|--|--|--|--|--|
+| Light Switch 1 | TS0011 | ZB | Yes| Yes ✅ | On/Off * 1 |
+| Light Switch 2 | TS0012 | ZB | Yes| Yes ✅ | On/Off * 2 |
+| Light Switch 3 | TS0013 | ZB | Yes| Yes ✅ | On/Off * 3 |
+| Light Switch 4 | TS0014 | ZB | Yes| Yes ✅ | On/Off * 4 |
+| Scene Switch 1 | TS0041 | ZB | Yes| Yes ✅ | Short, Long Double * 1 |
+| Scene Switch 2 | TS0042 | ZB | Yes| Yes ✅ | Short, Long Double * 2 |
+| Scene Switch 3 | TS0043 | ZB | Yes| Yes ✅ | Short, Long Double * 3 |
+| Scene Switch 4 | TS0044 | ZB | Yes| Yes ✅ | Short, Long Double * 4 |
+| Dimmer Switch | TS004F | ZB | No| Yes ✅ | On/Off, Move±, Step±, Stop |
+| On/Off Devices | TS011F | ? | Yes | No ❌ | On/Off |
+| Plug | TS011F | ZB | Yes | Yes ✅ | On/Off, (Metering) |
+| Light Switch 1 | TS0121 | ? | Yes | No ❌ | On/Off |
+| Plug | TS0121 | ZB | Yes | Yes ✅ | On/Off, Metering |
+| Covering | TS130F | ZB| Yes| Yes ✅ | UpOpen, DownCloce, Stop |
+| All  | TS0601 | TC | Yes| Yes ✅ / No ❌ | / Device / Quirk |
