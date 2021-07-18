@@ -3,6 +3,7 @@
 Some tuya devices is using "tuya cluster" for sending / receiving commands and attributes.  
 Other devices is "very Zigbee" and is sending "normal Zigbee" commands and attributes.  
 Most lights is "normal Zigbee" but can having wrong color setting and then need one quirk for working OK.  
+Also switches that is ZB and is having time cluster need getting the time cluster deactivating for not automatic turning the output off after some minutes.  
   
 The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster).   
   
