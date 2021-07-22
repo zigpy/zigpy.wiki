@@ -26,6 +26,8 @@ This is some of the tuya devices but not all and its no grantee they is working.
 | Plug | TS0121 | ZB | Yes | Yes ✅ | On/Off, Metering |
 | Light Switch / Dimmer | TS110F | ZB| No| Yes ✅ | On/Off, (Move±, Step±, Stop) |
 | Covering | TS130F | ZB| Yes| Yes ✅ | UpOpen, DownCloce, Stop |
+| LED Stripe controller RGB+CT | TS0501A | ZB| No | Yes ✅ | On/Off, Dim, RGB, CT |
+| LED Stripe controller CT | TS0501B | ZB| Yes| Yes ✅ | On/Off, Dim, CT |
 | All  | TS0601 | TC | Yes| Yes ✅ / No ❌ | tuya MCU tunneling = DP |
 
 tuya Switches Dimmer modules look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).  
