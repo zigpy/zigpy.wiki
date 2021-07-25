@@ -1,4 +1,4 @@
-### tuya Device Matrix
+## tuya Device Matrix
 
 Some tuya devices is using "tuya cluster" (that can being hidden on the end point) for sending / receiving commands and attributes.
 TZE200 and TYST11 (its in  the first part of the device Manufacturer Name) is the normal Zigbee to tya MCU tunneling modules and is normally having the Model ID TS0601 (but not always).  
@@ -33,4 +33,19 @@ This is some of the tuya devices but not all and its no grantee they is working.
 | LED Stripe controller CT | TS0501B | ZB| Yes| Yes ✅ | On/Off, Dim, CT |
 | All  | TS0601 | TC | Yes| Yes ✅ / No ❌ | tuya MCU tunneling = DP |
 
-tuya Switches Dimmer modules look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).  
+tuya Switches Dimmer modules is very "zigbee" and looks working OK, look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).  
+
+## TS0601 devices = tuya MCU devices
+Some supported TS0601 devices:
+| Quirk | Device type | Support | Comment | 
+|--|--|--|--|
+| [air quality](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/air/ts0601_air_quality.py) | Air Quality Sensor | Yes ✅ | |
+| [electric heating](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/electric_heating.py) | Electric Heating Thermostats | Yes ✅ | |
+| [motion](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/motion.py) | Motion Sensors | Yes ✅ | |
+| [singleswitch](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/singleswitch.py) | Single Switch | Yes ✅ | Only one gang switches |
+| [siren](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/siren.py) | Siren with humidity/temperature sensor | Yes ✅ | |
+| [thermostat_88teujp](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/thermostat_88teujp.py) | Saswell TRVs | Yes ✅ | [tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395) |
+| [ts0601](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601.py) | Touch Switch, Blind Motors and Controllers | Yes ✅ | Only one gang switches |
+| [ts0601_dimmer](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601_dimmer.py) | Touch Dimmer Switches | Yes ✅ | |
+| [ts0601_smoke.py](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601_smoke.py) | Smoke Detector | Yes ✅ | |
+| [valve.py](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/valve.py) | Moes and Siterwell TRVs | Yes ✅ | [tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395) |
