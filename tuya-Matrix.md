@@ -1,8 +1,11 @@
 ### tuya Device Matrix
 
-Some tuya devices is using "tuya cluster" for sending / receiving commands and attributes.  
+Some tuya devices is using "tuya cluster" (that can being hidden on the end point) for sending / receiving commands and attributes.
+TZE200 and TYST11 (its in  the first part of the device Manufacturer Name) is the normal Zigbee to tya MCU tunneling modules and is normally having the Model ID TS0601 (but not always).  
+Those device is always needing one "tuya quirk" for encoding tuya commands and attributes for working at all in ZHA and cant using zigbee binding for sending commands to light groups so must using automations in HA for doing that.  
+  
 Other devices is "very Zigbee" and is sending "normal Zigbee" commands and attributes.  
-Most lights is "normal Zigbee" but can having wrong color setting and then need one quirk for working OK.  
+Most lights is "normal Zigbee" but can having "cosmic defects" like wrong color setting and then need one quirk for working OK.  
 Also switches that is ZB and is having time cluster need getting the time cluster deactivating for not automatic turning the output off after some minutes.  
   
 The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster).   
