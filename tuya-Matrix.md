@@ -47,5 +47,5 @@ Some supported TS0601 devices:
 | [thermostat_88teujp](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/thermostat_88teujp.py) | Saswell TRVs | Yes ✅ | [tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395) |
 | [ts0601](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601.py) | Touch Switch, Blind Motors and Controllers | Yes ✅ | Only one gang switches |
 | [ts0601_dimmer](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601_dimmer.py) | Touch Dimmer Switches | Yes ✅ | |
-| [ts0601_smoke.py](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601_smoke.py) | Smoke Detector | Yes ✅ | |
-| [valve.py](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/valve.py) | Moes and Siterwell TRVs | Yes ✅ | [tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395) |
+| [ts0601_smoke](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601_smoke.py) | Smoke Detector | Yes ✅ | |
+| [valve](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/valve.py) | Moes and Siterwell TRVs | Yes ✅ | [tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395) |
