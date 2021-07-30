@@ -1,4 +1,4 @@
-## Philips = Philips Lighting N.V => Signify Netherlands B.V. Philips HUE  
+## Philips Lighting N.V => Signify Netherlands B.V. = Philips HUE  
 Was using ATMEL Zigbee chips and have moving to Silabs EFR32MG chips.  
 
 Pro:   
