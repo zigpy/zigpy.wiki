@@ -3,7 +3,7 @@ Was using ATMEL Zigbee chips and have moving to Silabs EFR32MG chips.
 
 Pro:   
 - Great product and good support all over the world.  
-- Is 110% Zigbee Light Link compatible device (paring with touch link) (ZLL is one Philips patent adopted by Zigbee).  
+- Is 110% Zigbee Light Link compatible device (paring with touch link) (touch link is one Philips patent adopted by Zigbee).  
 - New devices can being commissioned and getting firmware update with Bluetooth.  
 - Is updating devices (OTA) for fixing bugs and adding futures. 
 
