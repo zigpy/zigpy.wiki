@@ -25,14 +25,15 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - [Loading local quirk in ZHA](https://github.com/zigpy/zha-device-handlers/discussions/693#discussioncomment-857274)
   - [Zigpy exception and deviation handling](/zigpy/zigpy/wiki/Zigpy-exception-and-deviation-handling)
   - [Zigbee Device that dont like all other devices](/zigpy/zigpy/discussions/575)
+  - [Not attribute reporting devices (Lights)](https://github.com/zigpy/zigpy/wiki/Not-attribute-reporting-devices-(Lights))
   - Device vendors:
     - IKEA  _TRÅDFRI / Home smart_
     - Tuya
       - [Tuya Device Matrix](/zigpy/zigpy/wiki/tuya-Matrix) 
       - [Tuya TRV](/zigpy/zigpy/discussions/653#discussioncomment-314395) 
     - Xiaomi _Mi / Aqara / Opple_
-    - Philips = Philips Lighting N.V => Signify Netherlands B.V. _Philips HUE_
-    - OSRAM / SYLVANIA => Ledvance _Lightify_
+    - [Philips = Philips Lighting N.V => Signify Netherlands B.V. _Philips HUE_](https://github.com/zigpy/zigpy/wiki/Philips-HUE---Signify)
+    - OSRAM / SYLVANIA => Ledvance _Lightify_  
 
 - **Network:**
   - [General tips on improving Zigbee network range](/zigpy/zigpy/wiki/General-tips-on-improving-Zigbee-network-range)
