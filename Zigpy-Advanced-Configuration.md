@@ -30,9 +30,14 @@ logger:
     zhaquirks: info
     zhaquirks.tuya: debug
 ```
-The options for one parameters is: Info, debug and ???
+The options for log parameters is:
+- `trace`: Show every detail, like all called internal functions.
+- `debug`: Shows detailed debug information.
+- `info`: Normal (usually) interesting events.
+- `warning`: Exceptional occurrences that are not errors.
+- `error`: Runtime errors that do not require immediate action.
+- `fatal`: Something went terribly wrong. Add-on becomes unusable.
 
-More debug / logging setting that is useful is wellcome so pleas adding them please.
 
 ### Advanced Network Config
 ```yaml
