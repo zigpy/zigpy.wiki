@@ -18,3 +18,5 @@ $ sqlite3 zigbee.db "PRAGMA foreign_key_check"
 ```
 
 If the above command produces any output, you will have to delete the offending rows from `zigbee.db` and fix the affected devices by deleting and and fully re-joining them.
+
+*Note: while the recovered `zigbee.db` will be a valid SQLite database, there is a good chance that some important rows may have been lost. If a device doesn't work correctly, delete it and re-join it to the network to make sure all of the device information is saved properly. [SQLite is highly resistant to corruption](https://www.sqlite.org/howtocorrupt.html) so make sure to address the underlying issue that corrupted the database file in the first place.*
