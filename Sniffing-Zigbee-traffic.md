@@ -6,7 +6,7 @@
 The standard NCP EZSP firmware has a sniffing mode integrated (if not being disabled during compilation).  
 It's not possible to use the sniffer mode if the NCP is active in one network (as a end device, router or coordinator.  
 EZSP 6.7.9.0 and earlier is also sniffing the IEEE 802.15.4 packages like Ack in the network layer but EZSP 6.8.0.0 and newer is filtering all fifteen for Ack so you cant see them and can being bad then looking for missed or corrupted packages.  
-Silabs also have implanting one bug in EZSP 6.8.0.0 stack that is not applying the correct checksum in the package frame and the last wireshark version is throwing all packages as faulty and its not working.  
+Silabs also have implanting one bug in EZSP 6.8.0.0 stack that is not applying the correct checksum in the package frame and the last wireshark version is throwing all packages as faulty and its not working, but bellows have implanting one workaround by adding one recalculated checksum for V8 protocol devices then using the dump function.  
 Sibalbs have doing one ticket but if / then its being fixed we dont knowing.
 
 #### NXP ??  Has sniffer firmware for some hardware but I don't know them.  
