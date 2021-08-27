@@ -7,32 +7,34 @@ Those device is always needing one "tuya quirk" for encoding tuya commands and a
 Other devices is "very Zigbee" and is sending "normal Zigbee" commands and attributes.  
 Most lights is "normal Zigbee" but can having "cosmic defects" like wrong color setting and then need one quirk for working OK.  
 Also switches that is ZB and is having time cluster need getting the time cluster deactivating for not automatic turning the output off after some minutes.  
+Some devices types have getting general quirk for fixing problems like those for all devices with the same device type.
   
 The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster).   
   
 This is some of the tuya devices but not all and its no grantee they is working.
   
-| Device type | Device Model | Cluster type | Need Quirk | Is supported | Commands |
-|--|--|--|--|--|--|
-| Light Switch 1 | TS0011 | ZB | Yes| Yes ✅ | On/Off * 1 |
-| Light Switch 2 | TS0012 | ZB | Yes| Yes ✅ | On/Off * 2 |
-| Light Switch 3 | TS0013 | ZB | Yes| Yes ✅ | On/Off * 3 |
-| Light Switch 4 | TS0014 | ZB | Yes| Yes ✅ | On/Off * 4 |
-| Scene Switch 1 | TS0041 | ZB | Yes| Yes ✅ | Short, Long Double * 1 |
-| Scene Switch 2 | TS0042 | ZB | Yes| Yes ✅ | Short, Long Double * 2 |
-| Scene Switch 3 | TS0043 | ZB | Yes| Yes ✅ | Short, Long Double * 3 |
-| Scene Switch 4 | TS0044 | ZB | Yes| Yes ✅ | Short, Long Double * 4 |
-| Dimmer Switch | TS004F | ZB | No| Yes ✅ | On/Off, Move±, Step±, Stop |
-| On/Off Devices | TS011F | ZB | Yes | Yes ✅ / No ❌ | On/Off |
-| Plug | TS011F | ZB | Yes | Yes ✅ | On/Off, (Metering) |
-| Light Switch 1 | TS0121 | ZB | Yes | Yes ✅ / No ❌ | On/Off |
-| Plug | TS0121 | ZB | Yes | Yes ✅ | On/Off, Metering |
-| Light Switch / Dimmer | TS110F | ZB| Yes / No| Yes ✅ | On/Off, (Move±, Step±, Stop) |
-| Covering | TS130F | ZB| Yes| Yes ✅ | UpOpen, DownCloce, Stop |
-| LED Stripe controller RGB+CT | TS0501A | ZB| No | Yes ✅ | On/Off, Dim, RGB, CT |
-| LED Stripe controller CT | TS0501B | ZB| Yes| Yes ✅ | On/Off, Dim, CT |
-| All  | TS0601 | TC | Yes| Yes ✅ / No ❌ | tuya MCU tunneling = DP |
-
+| Device type | Device Model | Cluster type | Need Quirk * | Have general quirk | Is supported | Commands |
+|--|--|--|--|--|--|--|
+| Light Switch 1 | TS0011 | ZB | Yes| Yes | Yes ✅ | On/Off * 1 |
+| Light Switch 2 | TS0012 | ZB | Yes| Yes | Yes ✅ | On/Off * 2 |
+| Light Switch 3 | TS0013 | ZB | Yes| Yes | Yes ✅ | On/Off * 3 |
+| Light Switch 4 | TS0014 | ZB | Yes| Yes | Yes ✅ | On/Off * 4 |
+| Scene Switch 1 | TS0041 | ZB | Yes| Yes | Yes ✅ | Short, Long Double * 1 |
+| Scene Switch 2 | TS0042 | ZB | Yes| Yes | Yes ✅ | Short, Long Double * 2 |
+| Scene Switch 3 | TS0043 | ZB | Yes| Yes | Yes ✅ | Short, Long Double * 3 |
+| Scene Switch 4 | TS0044 | ZB | Yes| Yes | Yes ✅ | Short, Long Double * 4 |
+| Dimmer Switch | TS004F | ZB | No| Yes | Yes ✅ | On/Off, Move±, Step±, Stop |
+| On/Off Devices | TS011F | ZB | No | No | Yes ✅ | On/Off |
+| Plug | TS011F | ZB | No * | No | Yes ✅ | On/Off, (Metering) |
+| Light Switch 1 | TS0121 | ZB | No | No | Yes ✅  | On/Off |
+| Plug | TS0121 | ZB | No * | No | Yes ✅ | On/Off, Metering |
+| Light Switch / Dimmer | TS110F | ZB| No * | No | Yes ✅ | On/Off, (Move±, Step±, Stop) |
+| Covering | TS130F | ZB| Yes| Yes | Yes ✅ | UpOpen, DownCloce, Stop |
+| LED Stripe controller RGB+CT | TS0501A | ZB| No | No | Yes ✅ | On/Off, Dim, RGB, CT |
+| LED Stripe controller CT | TS0501B | ZB| No * | No | Yes ✅ | On/Off, Dim, CT |
+| All  | TS0601 | TC | Yes | No | Yes ✅ / No ❌ | tuya MCU tunneling = DP |
+   
+`*` Some devices that have extra functions that needing one quirk for working OK.  
 tuya Switches Dimmer modules is very "zigbee" and looks working OK, look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).  
 
 ## TS0601 devices = tuya MCU devices
