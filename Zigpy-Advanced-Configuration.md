@@ -31,12 +31,14 @@ logger:
     zhaquirks.tuya: debug
 ```
 The options for log parameters is:
-- `trace`: Show every detail, like all called internal functions.
+- `trace`: Show every detail, like all called internal functions (looks being blocked in master branch).
 - `debug`: Shows detailed debug information.
 - `info`: Normal (usually) interesting events.
+- `warn`: ?
 - `warning`: Exceptional occurrences that are not errors.
 - `error`: Runtime errors that do not require immediate action.
 - `fatal`: Something went terribly wrong. Add-on becomes unusable.
+- `notset`: Using system default value.
 
 
 ### Advanced Network Config
