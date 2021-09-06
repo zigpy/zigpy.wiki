@@ -47,3 +47,4 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
 - **Dev docks:**
   - [Contributing and testing Zigpy](https://github.com/zigpy/zigpy/blob/dev/CONTRIBUTING.md)
   - [Zigbee Stack docks and other Zigbee docks](/zigpy/zigpy/discussions/595)
+  - [Documenting zigpy API a kind of developer guide](https://github.com/zigpy/zigpy/pull/477/files)
