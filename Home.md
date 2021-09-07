@@ -14,7 +14,7 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - Coordinator hardware:
     - Silicon Labs EFR32 / EM35X EZSP ([bellows](/zigpy/bellows))
     - Texas Instruments Z-Stack ([zigpy-znp](/zigpy/zigpy-znp) [zigpy-cc](/zigpy/zigpy-cc))
-    - dresden Rasp / CornBee I / II [zigpy-deconz](/zigpy/zigpy-deconz) 
+    - dresden Rasp / ConBee I / II [zigpy-deconz](/zigpy/zigpy-deconz) 
     - ZiGate [zigpy-zigate](/zigpy/zigpy-zigate)
     - Digi XBee [zigpy-xbee](/zigpy/zigpy-xbee)
   - [Zigbee adapters on RIP WH settings](/zigpy/zigpy/discussions/642) 
