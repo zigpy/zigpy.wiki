@@ -29,6 +29,7 @@ logger:
     zigpy_zigate: debug
     zhaquirks: info
     zhaquirks.tuya: debug
+    custom_components: debug
 ```
 The options for log parameters is:
 - `trace`: Show every detail, like all called internal functions (looks being blocked in master branch).
