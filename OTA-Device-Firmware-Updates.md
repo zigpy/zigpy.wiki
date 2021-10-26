@@ -43,7 +43,7 @@ Save file and restart Home Assistant.
 ### Manually initiating OTA firmware update
 Devices will periodically check in to request a firmware upgrade. But you canproactively ask a device to update firmware using the     **zha.issue_zigbee_cluster_command** service and these arguments.
 
-```yaml
+```ruby
 ieee: <device_ieee>
 endpoint_id: 1
 cluster_type: out
@@ -63,7 +63,7 @@ Or for IKEA devices, you can go **Config > Integrations > ZHA > Device > OTA Clu
 ### Monitoring OTA Upgrades
 Currently only OTA update feedback is via the home-assistant.log file, if desired watch your log file. If using tail/grep use:
 
-```console
+```ruby
 $ tail -f home-assistant.log | egrep 'zigpy.ota|zigpy.util|zigpy.*OTA'
 ```
 
@@ -71,14 +71,14 @@ Record your current firmware version prior to upgrade if desired - In the web UI
 
 Once a device OTA upgrade is in progress you  will see log lines such as these:
 
-```
+```ruby
 2020-02-27 15:51:10 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA query_next_image handler for 'IKEA of Sweden TRADFRI control outlet': field_control=1, manufacture_id=4476, image_type=4353, current_file_version=536974883, hardware_version=60
 2020-02-27 15:51:10 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA image version: 537011747, size: 204222. Update needed: True
 2020-02-27 15:51:18 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA image_block handler for 'IKEA of Sweden TRADFRI control outlet': field_control=0, manufacturer_id=4476, image_type=4353, file_version=537011747, file_offset=0, max_data_size=63, request_node_addr=Noneblock_request_delay=None
 2020-02-27 15:51:18 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA upgrade progress: 0.0
 ```
 and when finished:
-```
+```ruby
 2020-02-27 15:58:51 DEBUG (MainThread) [zigpy.zcl] [0x7813:1:0x0019] OTA upgrade_end handler for 'IKEA of Sweden TRADFRI control outlet': status=Status.SUCCESS, manufacturer_id=4476, image_type=4353, file_version=537011747
 ```
 For some devices you may be required to factory reset and rejoin them to ZHA following upgrade. 
