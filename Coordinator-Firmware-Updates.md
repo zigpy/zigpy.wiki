@@ -74,6 +74,15 @@ It's possible to update the firmware to EZSP 6.7.8.0 and also the bootloader wit
 Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
 </details>
 
+## Bitron Video/Smabit
+<details>
+  <summary>Instructions for AV2010/10 USB-Stick</summary>
+
+No official firmware is found and Magenta and other user is doing OTA updates thru there system so not leaked.   
+The community have cooked 2 version for [EM3587 firmware](https://github.com/grobasoz/zigbee-firmware/issues/15) and one is reported working on this hardware.   
+No recommended firmware then its very few user that have testing it and the status is not verified.
+</details>
+
 ### Recommended firmware versions for EZSP coordinators
 <details>
   <summary>EZSP Firmware Table</summary>
