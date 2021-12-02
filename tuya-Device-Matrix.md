@@ -38,16 +38,17 @@ This is some of the tuya devices but not all and its no grantee they is working.
 tuya Switches Dimmer modules is very "zigbee" and looks working OK, look wot i have finding [here](https://github.com/MattWestb/tuya-Switches-Dimmer).  
 
 ## TS0601 devices = tuya MCU devices
-Some supported TS0601 devices:
+Device types supported TS0601 devices:
 | Quirk | Device type | Support | Comment | 
 |--|--|--|--|
-| [air quality](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/air/ts0601_air_quality.py) | Air Quality Sensor | Yes ✅ | |
-| [electric heating](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/electric_heating.py) | Electric Heating Thermostats | Yes ✅ | |
-| [motion](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/motion.py) | Motion Sensors | Yes ✅ | |
-| [singleswitch](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/singleswitch.py) | Single Switch | Yes ✅ | Only one gang switches |
-| [siren](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/siren.py) | Siren with humidity/temperature sensor | Yes ✅ | |
-| [thermostat_88teujp](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/thermostat_88teujp.py) | Saswell TRVs | Yes ✅ | [tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395) |
-| [ts0601](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601.py) | Touch Switch, Blind Motors and Controllers | Yes ✅ | Only one gang switches |
-| [ts0601_dimmer](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601_dimmer.py) | Touch Dimmer Switches | Yes ✅ | |
-| [ts0601_smoke](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/ts0601_smoke.py) | Smoke Detector | Yes ✅ | |
-| [valve](https://github.com/zigpy/zha-device-handlers/blob/dev/zhaquirks/tuya/valve.py) | Moes and Siterwell TRVs | Yes ✅ | [tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395) |
+| [air quality](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/air/ts0601_air_quality.py) | Air Quality Sensor | Yes ✅ |-- |
+|[ts0601_cover.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_cover.py)|Blind, Courtin Controllers|Yes ✅|--|
+|[ts0601_dimmer.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_dimmer.py)|Single dimmers |Yes ✅|only one gang is supported for the moment|
+|[ts0601_din_power.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_din_power.py)|DIM power relays|Yes ✅|--|
+|[ts0601_electric_heating.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_electric_heating.py)|Electrical thermostats|Yes ✅|--|
+|[ts0601_motion.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_motion.py)|Motion sensors|Yes ✅|--|
+|[ts0601_siren.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_siren.py)|Sirenes|Yes ✅|--|
+|[ts0601_smoke.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_smoke.py)|Smoke detectors|Yes ✅|--|
+|[ts0601_switch.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_switch.py)|Switches|Yes ✅|--|
+|[ts0601_trv.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_trv.py)|TRVs (not all)|Yes ✅|[tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395)|
+|[ts0601_trv_sas.py](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks/tuya/ts0601_trv_sas.py)|Saswell TRVs|Yes ✅|[tuya TRV matrix](https://github.com/zigpy/zigpy/discussions/653#discussioncomment-314395)|
