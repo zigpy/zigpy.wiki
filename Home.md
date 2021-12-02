@@ -28,9 +28,7 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - [Not attribute reporting devices (Lights)](https://github.com/zigpy/zigpy/wiki/Not-attribute-reporting-devices-(Lights))
   - Device vendors:
     - IKEA  _TRÅDFRI / Home smart_
-    - Tuya
-      - [Tuya Device Matrix](/zigpy/zigpy/wiki/tuya-Matrix) 
-      - [Tuya TRV](/zigpy/zigpy/discussions/653#discussioncomment-314395) 
+    - [Tuya Device Matrix](/zigpy/zigpy/wiki/tuya-Device-Matrix) 
     - Xiaomi _Mi / Aqara / Opple_
     - [Philips = Philips Lighting N.V => Signify Netherlands B.V. _Philips HUE_](https://github.com/zigpy/zigpy/wiki/Philips-HUE---Signify)
     - OSRAM / SYLVANIA => Ledvance _Lightify_  
