@@ -1,9 +1,11 @@
-By Zigbee standard shall light reporting attribute changes to the coordinator and controllers (remotes) is only sending commands to its bonded group and the coordinator can catching the commands from the controllers and the status changes from the lights in the group = full control of wot is happening in the system.
+According to Zigbee specifications, devices like switches and lights should report attribute changes to the coordinator.
+Some vendors, however, do not implement attribute reports correctly. Vendors that use an old SDK from ATMEL for Zigbee version 1.x are especially known for this issue.
 
-Some vendors is doing it oposit then have using one old SDK from ATMEL that was doing it in Zigbee version 1.X.
+Signify's Philips Hue has been moving away from ATMEL chips. Newer devices with Silicon Labs chips (lights also feature Bluetooth support) should report attribute changes correctly (at least after re-pairing with latest firmware).
 
-Philips HUE have moving away from ATMEL but have implanting the same "bug" in there new devices with Silabs EFR32MG chips.
+Some older GLEDOPTO and "MUELLER LICHT INT" devices are also known for their wrong implementation of this feature.
 
-And worse is that GLEDOPTO_CO_LTD and MUELLER_LICHT_INT have implanting the same future (how did they getting there products Zigbee certificated ???).
+For all lights, ZHA is polling the status from the devices in a random interval. All Philips Hue lights – even those that also send attribute reports – are polled in a way smaller interval (every couple of minutes). Of course, polling is way slower than the Zigbee devices "pushing" attribute changes.
+This is especially noticeable when a controller/remote directly bound to a Zigbee devices changes the device's status, as ZHA doesn't see the change until it polls the light (if the device isn't sending any attribute reports).
 
-ZHA is pulling the status from this devices but is not so fast as "native" attribute reporting in Zigbee.
+Controllers/remotes are only sending commands to its bound group, so the coordinator can then catch the commands from the controllers and the status changes from the lights in the group => full control of what is happening in the system.
