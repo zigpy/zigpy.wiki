@@ -15,7 +15,7 @@ Also note that Sonoff ZBBridge Zigbee Bridge/Gateway are shipped with non-standa
 
 _The current bellows only support software flow control_ (as of bellows 0.23). The COM port speed is normally 115200 or 57600 baud depending on the firmware.  
 
-Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-version-for-ezsp-coordinators).
+Use the recommended firmware for your coordinator from the [table](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates#recommended-firmware-versions-for-ezsp-coordinators).
 
 ## Nortek GoControl HUSBZB-1 and Telegesis
 <details>
