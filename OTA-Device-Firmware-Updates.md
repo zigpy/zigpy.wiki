@@ -57,7 +57,8 @@ args:
 
 You can find the device IEEE from the ZHA device page. 
 
-Or for IKEA devices, you can go **Config > Integrations > ZHA > Device > OTA Cluster > image_notify** command to ask them to check in. 
+Or for IKEA devices, you can go **Config > Integrations > ZHA > Device > OTA Cluster > image_notify** command to ask them to check in.   
+(Currently broken the ZHA need the 2 arguments that is not implanted in the GUI so need doig it with services)
 
 
 ### Monitoring OTA Upgrades
