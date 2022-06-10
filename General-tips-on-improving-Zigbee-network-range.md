@@ -1,19 +1,93 @@
-# Improving Zigbee network range
+### Improving Zigbee network range
 
-One of the more commonly asked questions about using Zigbee with Home Assistant are regarding to improving or extending signal reception/transmission or resolving problems with poor link quality, thus here are gathered a few possible options to resolve most problems related to range extension. 
+Poor signal quality or interference can lead to transmission problems and show symptoms such as or errors when sending and/or receiving Zigbee messages that will cause significant degradation in Zigbee network performance. Below is some fundamental background information and tips for a Zigbee setup starting point to achieve better signal quality, coverage and range.
 
-The fact is that bad signal reception can be due to many different things and experienced Zigbee users in the community will normally advise that there are a few simple fundamental things that you should really attempt to do first in order to better optimize your Zigbee devices equipment which can resolve many basic problems related to signal strength or interference issues. Note that there are always exceptions, however, if possible to try to follow at least some of these general recommendations before you take more advanced steps like reporting issues to developers and submitting debug logs.
+Following these essential optimization tips will typically resolve many known issues caused by a bad setup of Zigbee Coordinator adapter and Zigbee network mesh or Zigbee devices. At the very least taking these actions should improve most message transmitting and receiving issues caused by not knowing the basics needed to workaround related Zigbee limitations.
 
-Just following these simple tips below should help improve signal strength and reduce signal interference which can normally many problems with a Zigbee network.
+#### Understanding common causes of problems in Zigbee setups
 
-1. Add more Zigbee routers between the far away devices and the next nearest router, distributing more Zigbee routers around areas with poorer reception. Zigbee network topology uses a "mesh network" design which means that each device that acts as a Zigbee router will extend the range of your Zigbee network. While there are exceptions, as a rule of thumb, almost all permanently powered devices will serve as a router. This is a part of Zigbee design concept, simple add more powered permanently Zigbee devices to get better coverage, (there are purpose-specific Zigbee routers which you can [find by doing a community search for "Zigbee signal repeater" or "Zigbee range extender"](https://community.home-assistant.io/t/advice-on-zigbee-range-extending/175882/)). Devices that can not act as routers are known as "end devices" and you should know that some end device models from brands like Xiaomi/Aqara have issues connecting through routers.
-2. Utilize a USB extension cable to move Zigbee coordinator adapter and place your Zigbee coordinator adapter in a sensible position, away from WiFi access-points/routers or other sources of 2.4GHz signals in a location that it is relatively free from strong signal interference. The best location will depend on your building's floorplan though normally you want to place it somewhere in the middle. Building materials are also very relative as example dense/thick concrete, bricks, masonry, etc. dampen will all wireless signals and therefore it is best to place your Zigbee coordinator adapter some distance from walls, ceilings and floors. You could also try different orientation of your Zigbee antenna (or your whole Zigbee coordinator adapter if it has an internal antenna). This is because the connection between the Zigbee coordinator radio and your other devices also depends on the way the antenna oriented in space. Note! A bad USB extension cable may lead to connection issues between the system and the Zigbee coordinator adapter, symptoms of this are disconnection messages.
-3. Check your WiFi access-points/routers channels in use to see if your router/access point is overlapping the channel your Zigbee network is using. If so change the channel of the access-points/routers and lock it. It will normally be easier than changing the channel of your Zigbee network and then you will have to re-join/re-pair all of your Zigbee devices. A busy WiFi access-points/routers that are operating the same frequency range (overlapping channels) as your Zigbee coordinator will drown out the Zigbee traffic, and even more so if they are located close to each other. See [this article for WiFi and Zigbee channels coexistance](https://www.metageek.com/training/resources/zigbee-wifi-coexistence.html) to avoid using overlapping frequency ranges.
-4. Update the firmware on your [Zigbee coordinator adapter](https://github.com/zigpy/zigpy/wiki/Coordinator-Firmware-Updates) and your [Zigbee devices](https://github.com/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates). Note that depending on your hardware the latest Zigbee coordinator firmware might not always be the one recommended by the community so it is advised to ask before upgrading.
-5. If you Zigbee coordinator adapter a removable antenna with an SMA-connector then you have the option of buying a high-gain antenna as an upgrade. In addition, you also have the option to use an antenna extension-cable if needed (though for various reasons that is not a good alternative to only using a USB extension cable with your Zigbee coordinator adapter if possible). This should really only be needed if you are trying to cover a long distance, like to another building or very dense/thick walls, ceilings and floors.
-6. Buy more powerful Zigbee radio hardware with better radio range, preferably with an external antenna. If you are not only experimenting but want a permanently stable and healthy Zigbee network with potentially many devices then you should consider upgrading to a more powerful Zigbee coordinator USB adapter. Generally, those with an external antenna will have better range, therefore you will also want to avoid buying an internal adapter unless it has an external antenna. 
+- Zigbee Coordinator adapter hardware:
+  - Poor placement of the Zigbee Coordinator and/or wrong orientation of Zigbee Coordinator antenna.
+  - Poor / outdated / incompatible Zigbee Coordinator firmware on the Zigbee Coordinator adapter.
+  - Old, outdated or underpowered Zigbee Coordinator hardware or poor Zigbee Coordinator antenna.
+- Zigbee Coordinator and Zigbee devices sensitive to all types of RFI/EMI/EMF interference:
+  - Electromagnetic interference (EMI) from electronics caused by Electromagnetic Fields (EMF).
+  - USB 3.0 ports and computer peripherals are known culprits of EMI/EMF disrupting Zigbee.
+  - 2.4 GHz Radio Frequency Interference (RFI) from Wi-Fi Routers and Wi-Fi Access Points, or others.
+  - Radio proximity as well conflicting radio frequencies (Wi-Fi) overlapping used Zigbee frequency.
+- Too few or far distance between Zigbee devices in Zigbee network mesh:
+  - Too many obstacles between the Zigbee Coordinator or Zigbee Router and Zigbee End Device.
+    - Zigbee network mesh depends on Zigbee Router devices to extend range and coverage.
+    - All individual Zigbee devices do have poor signal penetration and not long range.
+  - Too few Zigbee Router devices Zigbee Coordinator or Zigbee Router and Zigbee End Device.
+    - Only mains-powered devices can be repeaters that extend network range and coverage.
+    - Any battery-operated products are a Zigbee End Device and will never be a Zigbee Router.
 
-## Using router devices
+#### Simple actions that should improve most Zigbee setups
+
+- Zigbee Coordinator adapter hardware:
+  - Try different physical placement and orientations of Zigbee Coordinator or its antenna.
+    - Optimal placement of Zigbee Coordinator is as much in middle of the house as possible.
+    - Try to place the Zigbee coordinator at some distance way from walls, ceilings and floors.
+    - Try different orientations of your Zigbee antenna (or whole Zigbee coordinator adapter).
+  - Update to a later released Zigbee Coordinator firmware on the Zigbee Coordinator adapter.
+    - Updating FW is easy and community often provide newer firmware than manufacturer.
+  - Buy a more powerful Zigbee Coordinator adapter based on a newer/modern Zigbee chip hardware.
+    - Recommended as older adapter might work but have obsolete hardware and/or firmware.
+- Zigbee Coordinator and Zigbee devices RFI sensitive as susceptible to all types of EMI/EMF interference:
+  - Use a long USB extension cable to place Zigbee Coordinator away from interference and obstacles.
+    - Try to make sure the USB extension cable has proper shielded (thick cables usually do).
+    - Longer USB extension cable also make it easier to orient Zigbee Coordinator and antenna.
+  - Only connect Zigbee Coordinator USB adapter to a USB 2.0 ports (or a powered USB 2.0 hub).
+    - USB 3.0 ports and peripherals are infamously known for causing EMI/EMF interference.
+  - Shield close unshielded computers and unshielded peripherals by using metal enclosures/chassis.
+    - Single-board-computers and USB hard drives are especially known as source of EMI/EMF.
+  - Change Wi-Fi Router and Access Points channels to not interfere with the default Zigbee channel.
+    - Changing Wi-Fi channel on Wi-Fi devices is recommended over changing Zigbee channel.
+  - Change Zigbee channel on Zigbee network if have too many strong sources of overlapping Wi-Fi.
+    - Changing Zigbee channel is considered a last resort so make sure to do research before.
+      - Normally require re-pairing all, and not all devices support all Zigbee channels.
+- Too few or far distance between Zigbee devices in Zigbee network mesh:
+  - Zigbee network mesh depends on having Zigbee Router devices to extend range and coverage:
+    - Add additional mains-powered Zigbee devices known to be good as Zigbee Router device.
+      - Add more Zigbee Router devices to extend network mesh range and coverage.
+      - Note that not all mains-powered Zigbee devices act as a Zigbee Router device.
+      - Some Zigbee Router devices are know to only work well with same brand devices.  
+    - Buy a few known good dedicated Zigbee Router product (ex. “IKEA Tradfri Signal Repeater”).
+      - Search community forums for "Zigbee signal repeater" or "Zigbee range extender".
+    - Buy a few extra new Zigbee USB adapters to use after flashing with Zigbee Router firmware.
+    - Reflash/reuse Zigbee USB adapters to Zigbee Router when upgrading Zigbee Coordinator.
+
+#### External resources for initial Zigbee setup optimizations:
+
+- [Zigbee and Wi-Fi Coexistence (Metageek - Advanced Wi-Fi Lessons and Training)](https://community.home-assistant.io/t/advice-on-zigbee-range-extending/175882/)
+- [Choose your Zigbee channel wisely (Liam Alexander Colman - Home Assistant Guide)](https://home-assistant-guide.com/2020/10/29/choose-your-zigbee-channel-wisely/)
+- [Smart Home Protocols: Zigbee Explained (Everything Smart Home on YouTube)](https://www.youtube.com/watch?v=UmpDXc3cXbU&ab_channel=EverythingSmartHome)
+- [Improve Zigbee network performance and stability with these 3 tips (Home Automation Guy on YouTube)](https://www.youtube.com/watch?v=t-gw7kURXCk&t=2s&ab_channel=HomeAutomationGuy)
+- [Zigbee 2022 TIPS with Home Assistant (digiblurDIY on YouTube)](https://www.youtube.com/watch?v=1dcAXkJxzcY&ab_channel=digiblurDIY)
+- [How to improve your Zigbee network (Gadget-Freak)](https://gadget-freakz.com/how-to-improve-your-zigbee-network/)
+- [Top 5 Reasons for Failures in Zigbee Deployments (NTS)](https://nts.com/services/education/zigbee-best-practices/)
+- [Electrolama ZZH Adapter Troubleshooting and FAQ](https://electrolama.com/radio-docs/troubleshooting/)
+- [2.4GHz Intra-System (or Self/Platform) Interference Demonstration (Unit 3 Compliance Blog)](https://www.unit3compliance.co.uk/2-4ghz-intra-system-or-self-platform-interference-demonstration/)
+- [USB 3.0 Radio Frequency Interference Impact on 2.4 GHz Wireless Devices (Intel White Paper)](https://www.usb.org/sites/default/files/327216.pdf)
+
+
+### Best practices to avoid pairing/connection difficulties
+
+Verify that you try to follow recommended best practices to avoid pairing and/or connection issues:
+
+- If possible try to pair your Zigbee devices in their intended final location, (and not pair it next to the Zigbee coordinator and then need to move it after). 
+  - Pairing a Zigbee device next to the Zigbee coordinator and then moving it later can result in dropped/lost connections or other issues. 
+    - If the device you want to add is not brand new and as such never paired before then you always have to make sure to first manually reset the device to its factory default settings before you will be able to add/pair it. 
+- Some battery-operated Zigbee devices are known to have problems with pairing if they have Low battery voltage. 
+    - Some people have reported replacing the battery on their newly received Xiaomi/Aqara devices solved pairing issues. 
+- Check that you have enough Zigbee router devices (also known as Zigbee signal repeaters or range extenders) and if you do not have any, invest and add some mains-powered devices that will work as Zigbee routers. 
+    - Aim to start out with mains-powered devices before adding battery-operated devices as a "weak" Zigbee network mesh (e.g., the device is too far from the Zigbee coordinator or a Zigbee router) may prevent some devices from being paired. Zigbee router devices are also needed to increase the maximum of devices that can be connected to your Zigbee mesh network. 
+    - Note that some Zigbee devices are not fully compatible with all brands of Zigbee router devices. Xiaomi/Aqara devices are for example known not to work with Zigbee router devices from Centralite, General Electrics, Iris, Ledvance/OSRAM, LIGHTIFY/Sylvania, Orvibo, PEQ, Securifi, and SmartThings/Samsung. Better results can usually be achieved by using mains-powered devices IKEA and Nue/3A Home or dedicated DIY routing devices based on Texas Instruments CC253x/CC26x2 and XBee Series 2/3 Zigbee radios. 
+- Be patient as the pairing of some Zigbee devices may require multiple attempts and you may sometimes need to try again and again. 
+    - Some devices, like example those from Xiaomi/Aqara, are known to not be 100% compliant with the standard Zigbee specifications and may therefore require many paring attempts over 10-20 minutes or longer. 
+
+### Using router devices
 
 You use routers to increase the number of Zigbee devices that can be used in a network. The total number of Zigbee devices that you have on a Zigbee network depends on a few things, and the Zigbee coordinator hardware and its firmware only play a larger role when you have a large Zigbee network with a lot of devices. More important is how many directly connected devices ("direct children") versus how many routers are connected to your Zigbee coordinator.  Zigpy library which ZHA uses has an upper limit is 32 direct children but if your Zigbee coordinator hardware is powerful enough then you can still have hundreds of Zigbee devices connected through routers.  
 
