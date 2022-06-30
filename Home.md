@@ -34,7 +34,7 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
     - OSRAM / SYLVANIA => Ledvance _Lightify_  
 
 - **Network:**
-  - [General tips on improving Zigbee network range](/zigpy/zigpy/wiki/General-tips-on-improving-Zigbee-network-range)
+  - [Generic best practice tips on improving Zigbee network range and general stability](/zigpy/zigpy/wiki/Generic-best-practice-tips-on-improving-Zigbee-network-range-and-general-stability)
   - [Zigbee Changing channel](/zigpy/zigpy/wiki/Zigbee---Changing-channel)
   - [Zigbee Scanning for best channel](/zigpy/zigpy/wiki/Zigbee---Scanning--for-best-channel)
   - [Sniffing Zigbee traffic](/zigpy/zigpy/wiki/Sniffing-Zigbee-traffic)
