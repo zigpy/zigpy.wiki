@@ -1,4 +1,4 @@
-### Improving Zigbee network range
+### Improving Zigbee network range and stability
 
 Poor signal quality or interference can lead to transmission problems and show symptoms such as or errors when sending and/or receiving Zigbee messages that will cause significant degradation in Zigbee network performance. Below is some fundamental background information and tips for a Zigbee setup starting point to achieve better signal quality, coverage and range.
 
