@@ -57,7 +57,7 @@ With Zigbee module bootloader version v1.9.1.xx (xx=02/03/04) you need using Son
 **Warning** Sonoff ZBB and the USB-Zigbee stick are not calibrated in the factory and need to have [HFXO CTUNE value set to 128](https://github.com/xsp1989/zigbeeFirmware/issues/2#issuecomment-811824738) in order to work OK.
 So, only use you the recommended firmware with this devices :exclamation:
 
-Newer EFR32 device is using the same firmware but the unsigned version and you is finding them here https://github.com/xsp1989/zigbeeFirmware/tree/master/firmware/Zigbee3.0_Dongle/EZSP
+Newer EFR32 device is using the same firmware but the unsigned version and you is finding them here https://github.com/xsp1989/zigbeeFirmware/tree/master/firmware/Zigbee3.0_Dongle-NoSigned/EZSP
 </details>
 
 ## IKEA
