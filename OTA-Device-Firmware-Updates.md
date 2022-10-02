@@ -45,7 +45,7 @@ Devices will periodically check in to request a firmware upgrade. But you canpro
 
 ```ruby
 ieee: <device_ieee>
-endpoint_id: 1
+endpoint_id: 1 # or endpoint_id: 3
 cluster_type: out
 command_type: client
 cluster_id: 25
