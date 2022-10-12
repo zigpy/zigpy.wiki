@@ -103,15 +103,19 @@ No recommended firmware then its very few user that have testing it and the stat
 | Sonoff | Zigbee Bridge | EFR32MG21 | [6.7.9.0 ✅](https://github.com/arendst/Tasmota/issues/10413#issuecomment-790274262) | 🥇 |
 | TubesZB | tube_zb_gw_efr32_pro | EFR32MG12P | [6.9.1.0 / 6.7.8.0 ✅](https://github.com/tube0013/tube_gateways/tree/main/tube_zb_gw_efr32/Firmware/ZigBee%20Module) | 🥇 / 🥇 |
 | DEFARO | SprutStick Pro | EFR32MG12P | [6.7.6.0 ✅](https://defaro.ru/index.php/firmware/258-firmware-sprutstick-pro) | 🥇 |
-| IKEA | Billy EZSP | EFR32MG1P | [6.7.8.0 ✅](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module/blob/master/Firmware/NCP_USW_115k2_F256_678_PB14-PB15-PA0.gbl) | 🥇 |
-| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | [6.7.8.0 ✅](https://github.com/grobasoz/zigbee-firmware/blob/master/EFR32%20Series%201/EFR32MG1B-256k/NCP/NCP_UHW_MG1B232_678_PA0-PA1-PB11_PA5-PA4.gbl) | 🥇 |
+| IKEA | Billy EZSP | EFR32MG1P | [6.7.8.0 ✅](https://github.com/MattWestb/IKEA-TRADFRI-ICC-A-1-Module/blob/master/Firmware/NCP_USW_115k2_F256_678_PB14-PB15-PA0.gbl) ([6.10.0.0 🔲](https://github.com/MattWestb/EFR32-FW/blob/main/Billy_EZSP/ncp-gp-Billy-10.gbl)) | 🥇 / 🥇 |
+| Tuya | TYGWZ01 Smart Gateway | EFR32MG1B | [6.7.8.0 ✅](https://github.com/grobasoz/zigbee-firmware/blob/master/EFR32%20Series%201/EFR32MG1B-256k/NCP/NCP_UHW_MG1B232_678_PA0-PA1-PB11_PA5-PA4.gbl) ([6.10.0.0 🔲](https://github.com/MattWestb/EFR32-FW/blob/main/TUYA_ZBGW/ncp-gp-TYZS4-610.gbl)) | 🥇 / 🥇 |
 
 ✅ = Latest stable firmware release that is recommended for being used with ZHA / Zigpy.  
 🔲 = Firmware is ready but status is pending. Please test the new firmware and report back to the devs for getting the status updated to "verified working" with the hardware.   
 ❌ = Not supported.  
 🥇 = EZSP PRO = Extended numbers of neighbors and children beyond "Silabs standard" for coordinator running EZSP protocol version 8 and the firmware being configured with extended neighbors and children table.
   
-Higher versions of EZSP than 6.7.X.X (like 6.8.2.0) are **not recommended** at the moment:exclamation:
+Higher versions of EZSP than 6.7.X.X (like 6.8.2.0) are **not recommended** at the moment:exclamation:  
+EZSP 6.10.X.X is one good stable candidate for most MG1 and MG2 gen chips and worth testing.  
+EZSP 7.X NCP version is still beta and still having problems and is not working on all chips (No MG1 and IKEA Markus / Silabs MG21 Light module).  
+RCP for Zigbee and OTRB is in beta (= EZSP 7.X with zigbeed) and upcoming Alpha is Zigbee NCP + OTBR RCP and is only tested on Sky Connect and 110% not supported by MG1 chips.
+
 </details>
 
 ### Changing the the baudrate after the ZHA integration is installed
