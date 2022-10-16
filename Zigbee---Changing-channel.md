@@ -14,7 +14,9 @@ The "default" primary Zigbee Light Link channels are 11, 15, 20 and 25. They are
 
 ## Changing the Zigbee channel (ZHA)
 
-To change the Zigbee channel, you'll probably need to re-form your network which also means that every device needs to be re-paired. 
+To change the Zigbee channel with an existing network, you can use zigpy-cli: https://github.com/zigpy/zigpy-cli#changing-the-network-channel
+
+To use an alternative Zigbee channel when forming your network, follow these instructions:
 Make sure your devices support the Zigbee channel you want to change to. (For example, Konke devices only support channels 15, 20 and 25).
 
 Advanced configuration is provided here: https://github.com/zigpy/zigpy/wiki/Zigpy-Advanced-Configuration#advanced-network-config-and-source-routing
@@ -31,3 +33,4 @@ Note: Simply adding this will *not* change the channel if a Zigbee network is al
 Further information to add to this wiki page:  
 - Changing Zigbee channel / reforming the network (bellows) commands: https://github.com/zigpy/bellows/issues/191#issuecomment-537766245
 - Experimental option to change Zigbee channel without re-forming the network: https://github.com/zigpy/zigpy-znp/issues/31#issuecomment-691651792
+- https://github.com/zigpy/zigpy-cli
