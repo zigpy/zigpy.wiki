@@ -70,6 +70,7 @@ Following these essential optimization tips will typically resolve many known is
 - [Electrolama ZZH Adapter Troubleshooting and FAQ](https://electrolama.com/radio-docs/troubleshooting/)
 - [2.4GHz Intra-System (or Self/Platform) Interference Demonstration (Unit 3 Compliance Blog)](https://www.unit3compliance.co.uk/2-4ghz-intra-system-or-self-platform-interference-demonstration/)
 - [USB 3.0 Radio Frequency Interference Impact on 2.4 GHz Wireless Devices (Intel White Paper)](https://www.usb.org/sites/default/files/327216.pdf)
+- [Example of electromagnetic shielding for cables (Wikipedia)](https://en.wikipedia.org/wiki/Electromagnetic_shielding#Example_applications)
 
 
 ### Best practices to avoid pairing/connection difficulties
