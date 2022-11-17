@@ -42,7 +42,32 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
 - **ZHA Configuration:**
   - [Zigpy Advanced Configuration](/zigpy/zigpy/wiki/Zigpy-Advanced-Configuration)
 
-- **Dev docks:**
+- **Developer documentation:**
+
   - [Contributing and testing Zigpy](https://github.com/zigpy/zigpy/blob/dev/CONTRIBUTING.md)
+  - [ZHA Device Handlers / ZHA Quirks documentation](https://github.com/zigpy/zha-device-handlers/edit/dev/README.md)
   - [Zigbee Stack docks and other Zigbee docks](/zigpy/zigpy/discussions/595)
   - [Documenting zigpy API a kind of developer guide](https://github.com/zigpy/zigpy/pull/477/files)
+  - [Zigbee Boot Camp](https://github.com/MarkDing/IoT-Developer-Boot-Camp/wiki/Zigbee-Boot-Camp)
+  - [Zigbee PRO 2017 (R22) Protocol Specification](https://zigbeealliance.org/wp-content/uploads/2019/11/docs-05-3474-21-0csg-zigbee-specification.pdf)
+  - [Zigbee Cluster Library (R8)](https://zigbeealliance.org/wp-content/uploads/2021/10/07-5123-08-Zigbee-Cluster-Library.pdf)
+  - [Zigbee Base Device Behavior Specification (V1.0)](https://zigbeealliance.org/wp-content/uploads/zip/zigbee-base-device-behavior-bdb-v1-0.zip)
+  - [Zigbee Lighting & Occupancy Device Specification (V1.0)](https://zigbeealliance.org/wp-content/uploads/2019/11/docs-15-0014-05-0plo-Lighting-OccupancyDevice-Specification-V1.0.pdf)
+  - [Zigbee Primer](https://docs.smartthings.com/en/latest/device-type-developers-guide/zigbee-primer.html)
+
+Please note that help is technical writer help is wanted with development documentation of API and application examples from outside developers other than the information available in [Contributing and testing Zigpy](https://github.com/zigpy/zigpy/blob/dev/CONTRIBUTING.md) and the [ZHA Device Handlers / ZHA Quirks documentation](https://github.com/zigpy/zha-device-handlers/edit/dev/README.md) there is currently no developer guide or specific application examples. Though note that some specific zigpy development pointers have been posted by developers in issues and discussions as seen here:
+
+  - https://github.com/zigpy/zigpy/discussions/709
+  - https://github.com/zigpy/zigpy-znp/issues/108
+  - https://github.com/zigpy/zigpy-znp/issues/77
+  - https://github.com/zigpy/zigpy-znp/issues/152
+  - https://github.com/zigpy/zigpy-znp/issues/25
+  - https://github.com/zigpy/zigpy/issues/452
+  - https://github.com/zigpy/zigpy/issues/469
+  - https://github.com/zigpy/zigpy/issues/471 
+  - https://github.com/zigpy/zigpy/issues/715
+  - https://github.com/zigpy/zigpy/issues/7
+  - https://github.com/zigpy/zigpy-znp/issues/166
+  - https://github.com/zigpy/zigpy/discussions/595
+
+Also, other than the [ZHA integration component code for Home Assistant](https://github.com/home-assistant/core/tree/dev/homeassistant/components/zha) as reference might also want to look at the code of the [Zigbee Plugin for Domoticz](https://github.com/zigbeefordomoticz/Domoticz-Zigbee/tree/dev) and the [Zigbee Plugin for Jeedom](https://doc.jeedom.com/en_US/plugins/automation%20protocol/zigbee/) (competing open-source home automation software) which both partially implements [zigpy libraries](https://github.com/zigpy/) as dependencies, (To get to code of  [Zigbee Plugin for Jeedom](https://doc.jeedom.com/en_US/plugins/automation%20protocol/zigbee/) you need to buy and install that plugin (which once installed will give you access to their Phyton code) as they do not distribute the plugin code directly via a Git repository, also [read their blog post about the Zigbee Plugin for Jeedom implementation](https://blog.jeedom.com/5183-tout-ce-quil-faut-savoir-sur-le-plugin-officiel-zigbee/)).
