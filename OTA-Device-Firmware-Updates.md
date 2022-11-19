@@ -55,9 +55,6 @@ args:
   - 100
 ```
 
-Note: args [[0, 100]] are deprecated and should be passed with the params key.
-The parameter names are: ['payload_type', 'query_jitter', 'manufacturer_code', 'image_type', 'new_file_version']
-
 You can find the device IEEE from the ZHA device page. 
 
 Or for IKEA devices, you can go **Config > Integrations > ZHA > Device > OTA Cluster > image_notify** command to ask them to check in.   
