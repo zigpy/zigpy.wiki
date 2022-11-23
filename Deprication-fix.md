@@ -50,9 +50,9 @@ cluster_type: out
 command_type: client
 cluster_id: 25
 command: 0
-args:
-  - 0
-  - 100
+params:
+  payload_type: 0
+  query_jitter: 100
 ```
 
 You can find the device IEEE from the ZHA device page. 
