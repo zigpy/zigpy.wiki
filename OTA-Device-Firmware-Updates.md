@@ -27,6 +27,7 @@ zha:
       ikea_provider: true
       ikea_update_url: http://fw.test.ota.homesmart.ikea.net/feed/version_info.json
 ```
+(IKEA test feed is rolled back to one very old state and is not updated = DEAD)
 
 Also turn up your logging `configuration.yaml` or use `logger.set_level` service in Home Assistant to temporarily increase logging level. 
 
@@ -57,8 +58,8 @@ params:
 
 You can find the device IEEE from the ZHA device page. 
 
-Or for IKEA devices, you can go **Config > Integrations > ZHA > Device > OTA Cluster > image_notify** command to ask them to check in.   
-(Currently broken the ZHA need the 2 arguments that is not implanted in the GUI so need doig it with services)
+Or you can go **Config > Integrations > ZHA > Device > OTA Cluster > image_notify** command to ask them to check in.   
+(need defining some args for it to work in the GUI)
 
 
 ### Monitoring OTA Upgrades
