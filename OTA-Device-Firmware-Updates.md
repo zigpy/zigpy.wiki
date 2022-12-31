@@ -55,11 +55,18 @@ logger:
 Save file and restart Home Assistant.
 
 ### Manually initiating OTA firmware update
-Devices will periodically check in to request a firmware upgrade. But you canproactively ask a device to update firmware using the     **zha.issue_zigbee_cluster_command** service and these arguments.
+Devices will periodically check in to request a firmware upgrade and also then being joined in the network. 
+But you canproactively ask a device to update firmware using one of this methods:
+#### New GUI method:  
+From device card right from "reconfigure" the three dots, `manage zigbee device`, select `OTA cluster` (id: 0x0019), click `commands`, select `image_notify` (id: 0x0000), and mark `payload_type`: `QueryJitter` and move the `query_jitter` slider so its not being at default zero.  
+Click `Issue Zigbee command` and waking up the device by clicking one button if its one sleeping device so it can receiving the command.
 
-```ruby
+#### Old Service method:
+Developer Tools, Service,  **Zigbee Home Automation: Issue zigbee cluster command** and these arguments in GUI or YAML mode:
+
+```yaml
 ieee: <device_ieee>
-endpoint_id: 1 # or endpoint_id: 3
+endpoint_id: 1 # Endpoint id for the OTA cluster.
 cluster_type: out
 command_type: client
 cluster_id: 25
@@ -69,11 +76,7 @@ params:
   query_jitter: 100
 ```
 
-You can find the device IEEE from the ZHA device page. 
-
-Or you can go **Config > Integrations > ZHA > Device > OTA Cluster > image_notify** command to ask them to check in.   
-(need defining some args for it to work in the GUI)
-
+You can find the device IEEE from device card under Zigbee info.  
 
 ### Monitoring OTA Upgrades
 Currently only OTA update feedback is via the home-assistant.log file, if desired watch your log file. If using tail/grep use:
