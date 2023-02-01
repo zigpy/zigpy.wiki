@@ -42,7 +42,7 @@ Save the Group Id, you will need for the Zigbee Scene.
 ## Set your devices to the desired state
 
 
-## Create/Manage Zigbee Scene
+## Create/Manage/Remove Zigbee Scene
 
 
 ## Recall Zigbee Scene using Script
