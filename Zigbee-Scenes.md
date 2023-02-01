@@ -4,8 +4,8 @@ How to use Zigbee Scenes in Home Assistant
 
 In case to be able to use Zigbee Scenes you will have to create a Zigbee Group first.
 
-## Step-by-Step Guide
 
+## Create a Zigbee Group
 
 1. Go to Settings -> Devices & Services and Press Configure on your ZHA Integration:
 
@@ -37,3 +37,12 @@ In case to be able to use Zigbee Scenes you will have to create a Zigbee Group f
 ![Screenshot 2023-02-01 at 12 03 06](https://user-images.githubusercontent.com/630000/216028734-e5025db9-d9b8-4a63-850a-c92b71b5e967.png)
 
 Save the Group Id, you will need for the Zigbee Scene.
+
+
+## Set your devices to the desired state
+
+
+## Create/Manage Zigbee Scene
+
+
+## Recall Zigbee Scene using Script
