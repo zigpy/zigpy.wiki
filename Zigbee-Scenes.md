@@ -34,4 +34,6 @@ In case to be able to use Zigbee Scenes you will have to create a Zigbee Group f
 
 6. The Group is successfully created:
 
-![Screenshot 2023-02-01 at 12 03 06](https://user-images.githubusercontent.com/630000/216025656-877439f3-dbab-4b94-b154-365817ce3467.png)
+![Screenshot 2023-02-01 at 12 03 06](https://user-images.githubusercontent.com/630000/216028734-e5025db9-d9b8-4a63-850a-c92b71b5e967.png)
+
+Save the Group Id you will need for the Zigbee Scene.
