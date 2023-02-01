@@ -39,10 +39,89 @@ In case to be able to use Zigbee Scenes you will have to create a Zigbee Group f
 Save the Group Id, you will need for the Zigbee Scene.
 
 
+***
+
+
 ## Set your devices to the desired state
 
+Before creating the Zigbee Scene you need to set your devices in the Group to the desired state.
+For example: 
 
-## Create/Manage/Remove Zigbee Scene
+I want Bathroom Light to be On with 70% brightness:
+
+![Screenshot 2023-02-01 at 15 04 58](https://user-images.githubusercontent.com/630000/216064642-8cab296b-54d2-4a3e-8646-2bc271cc7c79.png)
+
+
+And Balcony Light to be On with 30% brightness:
+
+![Screenshot 2023-02-01 at 15 05 56](https://user-images.githubusercontent.com/630000/216064863-cf069032-d781-483c-b71b-dfa229db8e7d.png)
+
+
+Once desired states are set, you can move to the scene creation.
+
+
+***
+
+
+## Add/Save/Remove Zigbee Scene
+
+To create a Zigbee Scene, go to Developer Tools -> Services and press Go To YAML Mode button:
+
+![Screenshot 2023-02-01 at 15 10 25](https://user-images.githubusercontent.com/630000/216066114-a981cd3a-6d14-4e44-abd4-3578e18a4d67.png)
+
+Copy this code to the editor:
+
+### Add Scene
+```yaml
+service: zha.issue_zigbee_group_command
+data:
+  cluster_type: in
+  cluster_id: 5
+  group: 0x0015 # group id
+  command: 0 # add new scene
+  args:
+    - 0x0015 # group id
+    - 1 # scene id
+    - 0 # transition time (in 0/10th seconds)
+    - Good morning # scene name
+```
+
+It should look something like this:
+
+![Screenshot 2023-02-01 at 15 18 03](https://user-images.githubusercontent.com/630000/216067820-26a4dc41-7195-4779-840d-d79bb783efea.png)
+
+Update the payload according to your configuration, you have to modify the following group and args:
+* group id - in my case 0x0015, the group that I've created previously.
+* scene id - must be a unique number for each scene in each Zigbee Group.
+* transition time - in seconds between 0 and 10.
+* scene name - string value. 
+
+Press Call Service button, if your command is succeeded you should see a green check mark:
+
+![Screenshot 2023-02-01 at 15 34 59 1](https://user-images.githubusercontent.com/630000/216072763-31e09399-1f17-4c61-a1a3-31288460ef76.png)
+
+
+After scene creation, we need to save the state of the devices in the group to the scene.
+For this you have to use this command:
+
+Update group id and scene id according to your configuration.
+
+### Save Scene
+```yaml
+service: zha.issue_zigbee_group_command
+data:
+  cluster_type: in
+  cluster_id: 5
+  group: 0x0015 # group id
+  command: 4 # store state in scene
+  args:
+    - 0x0015 # group id
+    - 1 # scene id
+```
+
+Press Call Service button, if your command is succeeded you should see a green check mark:
+
+![Screenshot 2023-02-01 at 15 47 28](https://user-images.githubusercontent.com/630000/216075523-03e6aa7c-c29a-478a-bacd-f7cfdad6af08.png)
 
 
 ## Recall Zigbee Scene using Script
