@@ -101,7 +101,8 @@ Press Call Service button, if your command is succeeded you should see a green c
 ![Screenshot 2023-02-01 at 15 34 59 1](https://user-images.githubusercontent.com/630000/216072763-31e09399-1f17-4c61-a1a3-31288460ef76.png)
 
 
-After scene creation, we need to save the state of the devices in the group to the scene.
+
+After scene creation, you need to save the state of the devices in the group to the scene.
 For this you have to use this command:
 
 Update group id and scene id according to your configuration.
@@ -122,6 +123,58 @@ data:
 Press Call Service button, if your command is succeeded you should see a green check mark:
 
 ![Screenshot 2023-02-01 at 15 47 28](https://user-images.githubusercontent.com/630000/216075523-03e6aa7c-c29a-478a-bacd-f7cfdad6af08.png)
+
+
+
+If you want to check if your scene is working, use the Recall command.
+
+### Recall Scene
+```yaml
+service: zha.issue_zigbee_group_command
+data:
+  cluster_type: in
+  cluster_id: 5
+  group: 0x0015 # group id
+  command: 5 # recall scene
+  args:
+    - 0x0015 # group id
+    - 1 # scene id
+    - 0 # optional: override transition time (in 1/10th seconds)
+```
+
+
+
+If you want to delete the specific scene use the remove command.
+
+### Remove Scene
+```yaml
+service: zha.issue_zigbee_group_command
+data:
+  cluster_type: in
+  cluster_id: 5
+  group: 0x0015 # group id
+  command: 2 # remove scene
+  args:
+    - 0x0015 # group id
+    - 1 # scene id
+```
+
+
+
+If you want to delete all scenes use the remove all command.
+
+### Remove All Scenes
+```yaml
+service: zha.issue_zigbee_group_command
+data:
+  cluster_type: in
+  cluster_id: 5
+  group: 0x0015 # group id
+  command: 3 # remove all scenes
+  args:
+    - 0x0015 # group id
+    - 1 # scene id
+```
 
 
 ## Recall Zigbee Scene using Script
