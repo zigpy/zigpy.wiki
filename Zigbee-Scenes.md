@@ -1,6 +1,6 @@
 # !!! WIP !!!
 
-## What are Zigbee Scenes and Why use them?
+## What are Zigbee Scenes and Why you should use them?
 
 Zigbee Scenes allows you to set certain states for a specific device or group of devices with one single command.
 
