@@ -96,7 +96,7 @@ Update the payload according to your configuration, you have to modify the follo
 * transition time - in seconds between 0 and 10.
 * scene name - string value. 
 
-Press Call Service button, if your command is succeeded you should see a green check mark:
+Press `Call Service` button, if your command is succeeded you should see a green check mark:
 
 ![Screenshot 2023-02-01 at 15 34 59 1](https://user-images.githubusercontent.com/630000/216072763-31e09399-1f17-4c61-a1a3-31288460ef76.png)
 
@@ -120,7 +120,7 @@ data:
     - 1 # scene id
 ```
 
-Press Call Service button, if your command is succeeded you should see a green check mark:
+Press `Call Service` button, if your command is succeeded you should see a green check mark:
 
 ![Screenshot 2023-02-01 at 15 47 28](https://user-images.githubusercontent.com/630000/216075523-03e6aa7c-c29a-478a-bacd-f7cfdad6af08.png)
 
@@ -193,11 +193,11 @@ There are at least two options to recall the Zigbee Scenes.
 ### Using Automation
 
 Go to Settings -> Automation & Scenes, select `Automations` tab and press `Create Automation` button.
-Choose what should be your trigger and in Actions choose `Call a service` and switch to Edit in YAML:
+Choose what should be your trigger and in Actions choose `Call a service` and switch to `Edit in YAML`:
 
 ![Screenshot 2023-02-01 at 16 28 30](https://user-images.githubusercontent.com/630000/216086996-1df712c5-09ce-4ecb-a4c3-09e2165c6baf.png)
 
-Enter the Recall Scene code from the example above and press Save button.
+Enter the [Recall Scene](#recall-scene) code from the example above and press Save button.
 
 ![Screenshot 2023-02-01 at 16 32 19](https://user-images.githubusercontent.com/630000/216088599-867600c3-7038-4b18-9b31-bfe8c0b47d98.png)
 
@@ -209,6 +209,6 @@ Go to Settings -> Automation & Scenes, select `Scripts` tab and press `Create sc
 
 Enter Name, and keep Mode as Single. In Actions choose `Call a service` and switch to `Edit in YAML`.
 
-Enter the Recall Scene code from the example above and press `Save Script` button.
+Enter the [Recall Scene](#recall-scene) code from the example above and press `Save Script` button.
 
 ![Screenshot 2023-02-01 at 16 38 52](https://user-images.githubusercontent.com/630000/216089289-ff2fe5ef-d861-4df1-b0a5-40e7b24b9d62.png)
