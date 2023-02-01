@@ -105,7 +105,7 @@ Press Call Service button, if your command is succeeded you should see a green c
 After scene creation, you need to save the state of the devices in the group to the scene.
 For this you have to use this command:
 
-Update group id and scene id according to your configuration.
+> Update group id and scene id according to your configuration.
 
 ### Save Scene
 ```yaml
@@ -128,6 +128,8 @@ Press Call Service button, if your command is succeeded you should see a green c
 
 If you want to check if your scene is working, use the Recall command.
 
+> Update group id and scene id according to your configuration.
+
 ### Recall Scene
 ```yaml
 service: zha.issue_zigbee_group_command
@@ -146,6 +148,8 @@ data:
 
 If you want to delete the specific scene use the remove command.
 
+> Update group id and scene id according to your configuration.
+
 ### Remove Scene
 ```yaml
 service: zha.issue_zigbee_group_command
@@ -162,6 +166,8 @@ data:
 
 
 If you want to delete all scenes use the remove all command.
+
+> Update group id and scene id according to your configuration.
 
 ### Remove All Scenes
 ```yaml
