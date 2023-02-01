@@ -45,6 +45,7 @@ Save the Group Id, you will need for the Zigbee Scene.
 ## Set your devices to the desired state
 
 Before creating the Zigbee Scene you need to set your devices in the Group to the desired state.
+
 For example: 
 
 I want Bathroom Light to be On with 70% brightness:
@@ -103,6 +104,7 @@ Press `Call Service` button, if your command is succeeded you should see a green
 
 
 After scene creation, you need to save the state of the devices in the group to the scene.
+
 For this you have to use this command:
 
 > Update group id and scene id according to your configuration.
@@ -193,9 +195,11 @@ There are at least two options to recall the Zigbee Scenes.
 ### Using Automation
 
 Go to Settings -> Automation & Scenes, select `Automations` tab and press `Create Automation` button.
+
 Choose what should be your trigger and in Actions choose `Call a service` and switch to `Edit in YAML`:
 
 ![Screenshot 2023-02-01 at 16 28 30](https://user-images.githubusercontent.com/630000/216086996-1df712c5-09ce-4ecb-a4c3-09e2165c6baf.png)
+
 
 Enter the [Recall Scene](#recall-scene) code from the example above and press Save button.
 
