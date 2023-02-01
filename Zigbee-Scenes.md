@@ -70,7 +70,7 @@ To create a Zigbee Scene, go to Developer Tools -> Services and press Go To YAML
 
 ![Screenshot 2023-02-01 at 15 10 25](https://user-images.githubusercontent.com/630000/216066114-a981cd3a-6d14-4e44-abd4-3578e18a4d67.png)
 
-Copy this code to the editor:
+Copy this code to the Call Service editor:
 
 ### Add Scene
 ```yaml
