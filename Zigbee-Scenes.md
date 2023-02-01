@@ -181,7 +181,6 @@ data:
   command: 3 # remove all scenes
   args:
     - 0x0015 # group id
-    - 1 # scene id
 ```
 
 
