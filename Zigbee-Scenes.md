@@ -1,7 +1,27 @@
 # !!! WIP !!!
 
-How to use Zigbee Scenes in Home Assistant
+## What are Zigbee Scenes and Why use them?
 
+Zigbee Scenes allows you to set certain states for a specific device or group of devices with one single command.
+
+### Difference between Home Assistant and Zigbee Scenes
+
+Let's take the following scenario as an example:
+
+I want to have a scene with 5 bulbs. Each bulb needs to turn on with a specific brightness and color.
+
+The behavior of the Home Assistant once the Scene is activated:
+
+* Home Assistant Scene: Home Assistant will send approximately 15 commands to your Zigbee network. Turn On, Set Brightness, and Set Color commands multiplied by 5 bulbs. This may cause Zigbee Network overload/flood and as a result, the scene will not be fully applied. Meaning some bulbs may stay off, with the wrong color or incorrect brightness. 
+
+* Zigbee Scene: Home Assitant will send only one command to your Zigbee network. Activate scene x in group y.
+
+
+
+## How to use Zigbee Scenes in Home Assistant
+
+Currently, there is no UI for Zigbee Scenes in ZHA integration, so the service dev tool must be used. (explanation below)
+ 
 In case to be able to use Zigbee Scenes you will have to create a Zigbee Group first.
 
 
