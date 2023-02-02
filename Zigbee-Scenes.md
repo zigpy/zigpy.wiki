@@ -6,7 +6,7 @@ Zigbee Scenes allows you to set certain states for a specific device or group of
 
 Let's take the following scenario as an example:
 
-I want to have a scene with 5 bulbs. Each bulb needs to turn on with a specific brightness and color.
+We want to have a scene with 5 bulbs. Each bulb needs to turn on with a specific brightness and color.
 
 The behavior of the Home Assistant once the Scene is activated:
 
@@ -66,7 +66,7 @@ Before creating the Zigbee Scene you need to set your devices in the Group to th
 
 For example: 
 
-I want Bathroom Light to be On with 70% brightness:
+We want Bathroom Light to be On with 70% brightness:
 
 ![Screenshot 2023-02-01 at 15 04 58](https://user-images.githubusercontent.com/630000/216064642-8cab296b-54d2-4a3e-8646-2bc271cc7c79.png)
 
