@@ -10,7 +10,7 @@ I want to have a scene with 5 bulbs. Each bulb needs to turn on with a specific 
 
 The behavior of the Home Assistant once the Scene is activated:
 
-* Home Assistant Scene: Home Assistant will send approximately 15 commands to your Zigbee network. Turn On, Set Brightness, and Set Color commands multiplied by 5 bulbs. This may cause Zigbee Network overload/flood and as a result, the scene will not be fully applied. Meaning some bulbs may stay off, with the wrong color or incorrect brightness. 
+* Home Assistant Scene: Home Assistant will send approximately 15 commands to your Zigbee network. Turn On, Set Brightness, and Set Color commands multiplied by 5 bulbs. This may cause Zigbee Network overload/flood and as a result, the scene will not be fully applied. Meaning some bulbs may stay off, and/or with the wrong color and/or incorrect brightness. 
 
 * Zigbee Scene: Home Assitant will send only one command to your Zigbee network. Activate scene x in group y.
 
