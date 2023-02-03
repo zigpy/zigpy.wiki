@@ -1,26 +1,21 @@
 ## What are Zigbee Scenes and Why you should use them?
 
-Zigbee Scenes allows you to set certain states for a specific device or group of devices with one single command.
+Zigbee Scenes is a feature in Zigbee networks that enables the user to set predefined states for a specific device or group of devices using a single command.
 
-### Difference between Home Assistant and Zigbee Scenes
+### Home Assistant vs Zigbee Scenes
 
-Let's take the following scenario as an example:
+Consider the scenario of wanting to activate a scene with five lights, each with specific brightness and color settings.
 
-We want to have a scene with 5 bulbs. Each bulb needs to turn on with a specific brightness and color.
+* Home Assistant Scene: In this scenario, Home Assistant would send approximately 15 commands to the Zigbee network, comprising of Turn On, Set Brightness, and Set Color for each of the five lights. This could potentially result in network overload/flooding and may lead to the scene not being fully applied, with some lights remaining off or having incorrect brightness and color settings.
 
-The behavior of the Home Assistant once the Scene is activated:
-
-* Home Assistant Scene: Home Assistant will send approximately 15 commands to your Zigbee network. Turn On, Set Brightness, and Set Color commands multiplied by 5 bulbs. This may cause Zigbee Network overload/flood and as a result, the scene will not be fully applied. Meaning some bulbs may stay off, and/or with the wrong color and/or incorrect brightness. 
-
-* Zigbee Scene: Home Assitant will send only one command to your Zigbee network. Activate scene x in group y.
-
+* Zigbee Scene: On the other hand, Home Assistant would only send a single command to the Zigbee network, which would activate the desired scene in a specific Zigbee group. This method is less resource-intensive and reduces the possibility of network issues, making it a more reliable and efficient solution for controlling multiple devices.
 
 
 ## How to use Zigbee Scenes in Home Assistant
 
-Currently, there is no UI for Zigbee Scenes in ZHA integration, so the service dev tool must be used. (explanation below)
+The ZHA (Zigbee Home Automation) integration currently lacks a user interface for the implementation of Zigbee Scenes. As a result, the service dev tool must be used. (explanation below)
  
-In case to be able to use Zigbee Scenes you will have to create a Zigbee Group first.
+In order to utilize Zigbee Scenes, you will have to create a Zigbee Group first.
 
 
 ## Create a Zigbee Group
