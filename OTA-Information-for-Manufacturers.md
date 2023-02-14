@@ -60,6 +60,25 @@ zha:
       otau_directory: /path/to/.homeassistant/zigpy_ota/
 ```
 
-After ZHA is reloaded and is aware of the OTA file, you will then be able to send an image notification command to the device. Zigpy will log the OTA progress, or a reason for why it refused to send the image:
+After ZHA is reloaded and is aware of the OTA file, you will then be able to send an image notification command to the device to ask it to check for new firmware.
+
+This can be done from ZHA's cluster interface with the following parameters (set `query_jitter` to 100):
 
 <img width="492" alt="image" src="https://user-images.githubusercontent.com/32534428/218809669-ba7299db-8817-4218-b056-1c7209e87ebd.png">
+
+Zigpy will begin the OTA upgrade and log the progress:
+
+```python
+2023-02-14 14:44:07.237 DEBUG (MainThread) [zigpy.zcl] [0x9253:1:0x0019] Received command 0x01 (TSN 59): QueryNextImageCommand(field_control=<FieldControl.0: 0>, manufacturer_code=4659, image_type=54185, current_file_version=21)
+2023-02-14 14:44:07.244 DEBUG (MainThread) [zigpy.zcl] [0x9253:1:0x0019] OTA query_next_image handler for 'Third Reality, Inc 3RTHS24BZ': field_control=FieldControl.0, manufacturer_id=4659, image_type=54185, current_file_version=21, hardware_version=None, model='3RTHS24BZ'
+2023-02-14 14:44:07.588 DEBUG (MainThread) [zigpy.ota.provider] ThirdReality: Finished downloading firmware update list
+2023-02-14 14:44:07.591 DEBUG (MainThread) [zigpy.ota.provider] Downloading https://tr-zha.s3.amazonaws.com/firmwares/TRTL_ThermalSensor_PROD_OTA_V21_1.00.21.ota for ImageKey(manufacturer_id=4659, image_type=54185)
+2023-02-14 14:44:07.947 DEBUG (MainThread) [zigpy.ota.provider] Finished downloading from https://tr-zha.s3.amazonaws.com/firmwares/TRTL_ThermalSensor_PROD_OTA_V21_1.00.21.ota for ImageKey(manufacturer_id=4659, image_type=54185) ver 1.00.21
+2023-02-14 14:44:07.949 DEBUG (MainThread) [zigpy.zcl] [0x9253:1:0x0019] OTA image version: 33, size: 124946. Update needed: True
+2023-02-14 14:44:07.949 INFO (MainThread) [zigpy.zcl] [0x9253:1:0x0019] Updating: Third Reality, Inc 3RTHS24BZ
+
+...
+
+2023-02-14 14:52:07.671 DEBUG (MainThread) [zigpy.zcl] [0x9253:1:0x0019] Received command 0x03 (TSN 232): ImageBlockCommand(field_control=<FieldControl.MinimumBlockPeriod: 2>, manufacturer_code=4659, image_type=54185, file_version=33, file_offset=57280, maximum_data_size=48, minimum_block_period=0)
+2023-02-14 14:52:07.678 DEBUG (MainThread) [zigpy.zcl] [0x9253:1:0x0019] OTA upgrade progress: 45.8
+```
