@@ -1,8 +1,8 @@
 # Manufacturer OTA Firmware Update Support
 
-## Format
-Zigpy is capable of providing OTA updates to devices on the network.  Currently, this is done by periodically downloading firmware metadata from a manufacturer-hosted static JSON endpoint.
+Zigpy is capable of providing OTA updates to devices on the network.  Currently, this is done by periodically downloading firmware metadata from a manufacturer-hosted static JSON endpoint in response to device `OTA:QueryNextImageCommand` commands.
 
+## Format
 We expect the format of the JSON response to match this schema:
 
 ```javascript
@@ -24,7 +24,7 @@ We expect the format of the JSON response to match this schema:
         ...
 ```
 
-The keys in the firmware schema correspond to the metadata contained in the Zigbee OTA header, which allows us to quickly match OTA images to devices based on the fields in their sent `OTA:QueryNextImageCommand` (cluster *0x0019*, command *0x01*).
+The keys in the firmware schema correspond to the metadata contained in the Zigbee OTA header, which allows us to quickly match OTA images to devices based on the fields in their sent `OTA:QueryNextImageCommand` (cluster *0x0019*, command *0x01*).  The OTA files themselves are downloaded on-demand.
 
 **Note**: ensure the OTA file's `file_version` (and thus the metadata's `file_version`) matches the device's `current_file_version`! Otherwise, the update will be ignored.
 
