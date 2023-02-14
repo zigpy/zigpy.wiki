@@ -2,7 +2,7 @@
 
 Zigpy is capable of providing OTA updates to devices on the network.  Currently, this is done by periodically downloading firmware metadata from a manufacturer-hosted static JSON endpoint in response to device `OTA:QueryNextImageCommand` commands.
 
-## Format
+## Index file format
 We expect the format of the JSON response to match this schema:
 
 ```javascript
