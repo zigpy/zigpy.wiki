@@ -2,6 +2,10 @@ You can backup your Zigbee network information that is stored on your Zigbee coo
 
 This backup allows you to restore your Zigbee network in the event your Zigbee coordinator radio is damaged or even to migrate to a new supported radio. 
 
+# Note
+
+Recent Home Assistant Core versions have a UI for migrating between Zigbee sticks and downloading backups. You probably want to use that.
+
 #  Instructions for EZSP Radios
 (Nortek GoControl HUSBZB-1, Elelabs, Sonoff ZBBridge, Telegesis)  
 
