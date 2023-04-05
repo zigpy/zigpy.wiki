@@ -134,3 +134,9 @@ Dont forgetting deleting the files in your OTA directory and disabling all OTA u
 Proposal is made to the devs for implanting more advanced function in the system (forced firmware version / device IEEE) but for the moment its wot is possible to get it done but its still dangerous so using it with care and brain !!  
 
 Not all firmware is accepting firmware downgrading but IKEA routers device looks being OK and IKEA controllers is blocked. If looking in the Zigbee certificate test protocol you can finding if its supported or blocked in the firmware.
+
+# External references
+
+* https://rudd-o.com/linux-and-free-software/how-to-update-firmware-on-philips-hue-devices-using-home-assistant
+* https://www.reddit.com/r/homeassistant/comments/fak430/how_to_update_your_ikea_or_ledevance_firmware
+* https://community.home-assistant.io/t/zha-ota-firmware-update-upgrade/488960
