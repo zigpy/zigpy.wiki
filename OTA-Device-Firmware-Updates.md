@@ -1,16 +1,16 @@
 
 Zigpy via the Home Assistant ZHA component has the ability to automatically download and perform OTA (Over-The-Air) firmware updates of Zigbee devices if the OTA firmware provider source URL for updates is available. OTA firmware updating is set to disabled (false) in the configuration by default.
 
-Currently, OTA providers for firmware updates are only available for the following manufacturers:
+Currently, OTA providers for firmware updates are only included by default in zigpy for the following manufacturers/brands:
 
-* Ikea
+* IKEA (Trådfri/Tradfri)
 * Inovelli
-* Ledvance/Osram
-* Salus/Computime
-* Sonoff/Itead
-* Thirdreality
+* LEDVANCE/OSRAM
+* SALUS/Computime
+* Sonoff/ITead
+* ThirdReality (3reality)
 
-OTA updates for device of other manufactures could possible also be supported by ZHA dependencies in the future, if these manufacturers publish their firmware publicly.
+OTA updates for device of other manufacturers could possibly also be supported by ZHA dependencies in the future, if these manufacturers publish their firmware publicly.
 
 You can also manually download firmware from other providers from the [Z2M-OTA repository](https://github.com/Koenkk/zigbee-OTA/tree/master/images) or [deconz firmware files](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/OTA-Image-Types---Firmware-versions). Place files in your specified `otau_directory` and zigpy will automatically scan and send any upgraded firmware files to your devices. You can automatically import all available firmware from zigbee-OTA by changing to your `otau_directory` and running this command `curl https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/index.json | jq -r '.[] | .url' | xargs wget --no-clobber`
 
