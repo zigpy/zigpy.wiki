@@ -135,8 +135,21 @@ Proposal is made to the devs for implanting more advanced function in the system
 
 Not all firmware is accepting firmware downgrading but IKEA routers device looks being OK and IKEA controllers is blocked. If looking in the Zigbee certificate test protocol you can finding if its supported or blocked in the firmware.
 
+# See also 
+
+* https://github.com/zigpy/zigpy/wiki/OTA-Information-for-Manufacturers
+* https://github.com/zigpy/zigpy/blob/dev/README.md#zigbee-device-ota-updates
+* https://github.com/zigpy/zigpy/tree/dev/zigpy/ota
+* https://github.com/zigpy/zigpy-cli
+  * https://github.com/zigpy/zigpy-cli/blob/dev/README.md#ota
+
 # External references
 
+* https://www.home-assistant.io/integrations/zha#ota-firmware-updates
+* https://github.com/mdeweerd/zha-toolkit/blob/main/README.md#ota_notify---downloadtrigger-device-fw-update
 * https://rudd-o.com/linux-and-free-software/how-to-update-firmware-on-philips-hue-devices-using-home-assistant
 * https://www.reddit.com/r/homeassistant/comments/fak430/how_to_update_your_ikea_or_ledevance_firmware
 * https://community.home-assistant.io/t/zha-ota-firmware-update-upgrade/488960
+* https://github.com/Koenkk/zigbee-OTA
+  * https://github.com/Koenkk/zigbee-OTA/blob/master/README.md
+* https://github.com/Koenkk/zigbee2mqtt.io/blob/develop/docs/guide/usage/ota_updates.md#local-ota-index-and-firmware-files
