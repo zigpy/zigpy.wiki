@@ -58,7 +58,10 @@ Save file and restart Home Assistant.
 Devices will periodically check in to request a firmware upgrade and also then being joined in the network. 
 But you canproactively ask a device to update firmware using one of this methods:
 #### New GUI method:  
-From device card right from "reconfigure" the three dots, `manage zigbee device`, select `OTA cluster` (id: 0x0019), click `commands`, select `image_notify` (id: 0x0000), and mark `payload_type`: `QueryJitter` and move the `query_jitter` slider so its not being at default zero. Ignore "mandatory" `manufacturer_code`/`image_type`/`new_file_version` fields and still click grayed out "Issue Zigbee command" button.
+From device card right from "reconfigure" the three dots, `manage zigbee device`, select `OTA cluster` (id: 0x0019), click `commands`, select `image_notify` (id: 0x0000), and mark `payload_type`: `QueryJitter` and move the `query_jitter` slider so its not being at default zero. 
+
+Note: Ignore "mandatory" `manufacturer_code`/`image_type`/`new_file_version` fields and still click grayed out "Issue Zigbee command" button.
+
 Click `Issue Zigbee command` and waking up the device by clicking one button if its one sleeping device so it can receiving the command.
 
 #### Old Service method:
