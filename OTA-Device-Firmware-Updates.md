@@ -110,33 +110,41 @@ Verify clusters after upgrade if desired:
 
 After all upgrades are complete, you can remove the extra logging and also remove **zigpy_ota** folder if you don't want automatic firmware upgrades in the future.
 
-### Function upgrading of devices
-If the OTA upgrading is changing the function of the device it can being you need deleting it, wait one minute and then adding it for the new fiction is being red and used of ZHA.  
-One example updating one IKEA wireless dimmer from old ZLL to one new ZB3 firmware many cluster is not working because they is deleted or added and ZHA is not knowing that and is using the original saved in the system.  
+### Function changes during upgrades
+If OTA upgrading changes the function of the device, you may need to remove it from your network, wait for a few minutes, and then add it again for the new functionality to be recognized and used by ZHA.
 
-### Downgrading your device firmware
-Some time it can being god to have the possibility to downgrading the firmware of your device like getting IKEA light restoring there default scenes or reversing bad firmware.   
-ZHA is  not supporting it but its possible changing the version check so it updating all firmware that is not equal as Zigpy is finding.   
-**First one warning this can leading unwanted up/downgrade of devices and also uncontrolled looping up/downgrading of you devices if you is not knowing wot you is doing** :exclamation:  
-  
-Editing (for the moment) the line 60 in `zigpy/ota/__init__.py` from `if ver >= self.version:` to `if ver == self.version:`  
-(With suplemon in HA core container `suplemon /usr/local/lib/python3.9/site-packages/zigpy/ota/__init__.py`)   
-  
-Disabling all OTA from remote sites like IKEA feeds and only using  local stored files is making you is getting essayer control over wot the system is doing.  
-Put the firmware file you like to using for the up/down grading in the `otau_directory` configurated folder and restarting HA.  
-Use the above [OTA trigger](https://github.com/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates#manually-initiating-ota-firmware-update) for getting your device you like updating to requesting new firmware so they start doing the firmware up/downgrading.
+For example, when updating an IKEA wireless dimmer from an old Zigbee Light Link (ZLL) firmware to a new ZigBee 3.0 firmware, some clusters may not work correctly because ZHA may not recognize newly added or removed clusters, and it might continue using the original data saved in the system.
+
+### Downgrading your device's firmware
+Sometimes, it can be good to have the possibility to downgrade the firmware of your device, for example, getting IKEA lights to restore their default scenes, or reverting to known good firmware versions.
+
+ZHA does not explicitly support firmware downgrading, nonetheless, it is possible to change the version check logic in zigpy itself to override this.
+
+**Warning: This can lead to unwanted up/downgrades of devices, and may further lead to uncontrolled looping of up/downgrading your devices if you do not know what you are doing.** :exclamation:
+
+Edit line 60 in `zigpy/ota/__init__.py` from `if ver >= self.version:` to `if ver == self.version:`
+(With suplemon in HA core container `suplemon /usr/local/lib/python3.9/site-packages/zigpy/ota/__init__.py`)
+(Please note these are subject to change, and this Wiki page might not get updated in real-time)
+
+Disabling OTA updates from remote sources such as IKEA feeds and exclusively using locally stored files will give you better control over what the system is doing.
+
+To use the firmware file of your choice for upgrading or downgrading, place it in the configured `otau_directory` folder, and restart Home Assistant.
+
+You can initiate an OTA firmware update for your desired device by using the [OTA trigger](https://github.com/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates#manually-initiating-ota-firmware-update).
 ```
 zha:
   zigpy_config:
     ota:
       otau_directory: /config/zigpy_ota
 ```
-Dont forgetting deleting the files in your OTA directory and disabling all OTA update functions in your config after done so your devices dont getting unwanted up/downgrades.
-  
 
-Proposal is made to the devs for implanting more advanced function in the system (forced firmware version / device IEEE) but for the moment its wot is possible to get it done but its still dangerous so using it with care and brain !!  
+Remember to delete the files in your OTA directory and disable all OTA update functions in your configuration once you're done to prevent unwanted upgrades or downgrades of your devices.
 
-Not all firmware is accepting firmware downgrading but IKEA routers device looks being OK and IKEA controllers is blocked. If looking in the Zigbee certificate test protocol you can finding if its supported or blocked in the firmware.
+Please note that not all devices support firmware downgrading, but IKEA router devices appear to be compatible, while IKEA controllers are not. To determine if a device supports it, you can refer to the Zigbee certificate test protocol.
+
+A proposal has been made to the maintainers of this repository to implement more advanced functions in zigpy (e.g. forced firmware version, device IEEE), but for now, it is only possible to perform the actions described here.
+
+Please note again that these steps are risky and users should exercise care and caution!
 
 # See also 
 
