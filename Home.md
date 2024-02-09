@@ -20,7 +20,9 @@ _Make one new Wiki page and putting the link here in the proper section: `[Link 
   - [Zigbee adapters on RIP WH settings](/zigpy/zigpy/discussions/642) 
 
 - **Devices:**
-  - [OTA Device Firmware Updates](/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates)
+  - OTA (Over-The-Air) firmware image updates:
+    - [OTA Information for Manufacturers](/zigpy/zigpy/wiki/OTA-Information-for-Manufacturers)
+    - [OTA Device Firmware Updates (automatic and manual update options for end users)](/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates)
   - [ZHA Supported Devices](/zigpy/zigpy/wiki/ZHA-Supported-Devices)
   - [Loading local quirk in ZHA](https://github.com/zigpy/zha-device-handlers/discussions/693#discussioncomment-857274)
   - [Zigpy exception and deviation handling](/zigpy/zigpy/wiki/Zigpy-exception-and-deviation-handling)
