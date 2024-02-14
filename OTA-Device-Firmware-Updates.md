@@ -1,7 +1,13 @@
+# Note
 
-Zigpy via the Home Assistant ZHA component has the ability to automatically download and perform OTA (Over-The-Air) firmware updates of Zigbee devices if the OTA firmware provider source URL for updates is available. OTA firmware updating is set to disabled (false) in the configuration by default.
+The content of this page is no longer up-to-date for Home Assistant Core 2024.2.0 and later.\
+Updates can now be installed using Home Assistant firmware entities in the UI. It's currently not possible to provide your own OTA files.
 
-Currently, OTA providers for firmware updates are only included by default in zigpy for the following manufacturers/brands:
+## Introduction
+
+Zigpy via the Home Assistant ZHA component has the ability to automatically download and perform OTA (Over-The-Air) firmware updates of Zigbee devices if the OTA firmware provider source URL for updates is available.
+
+The following OTA providers for firmware updates are included by default in zigpy/ZHA:
 
 * IKEA (Trådfri/Tradfri)
 * Inovelli
@@ -10,12 +16,17 @@ Currently, OTA providers for firmware updates are only included by default in zi
 * Sonoff/ITead
 * ThirdReality (3reality)
 
-OTA updates for device of other manufacturers could possibly also be supported by ZHA dependencies in the future, if these manufacturers publish their firmware publicly.
+OTA updates for other manufacturers may also be supported by ZHA in the future if these manufacturers publish their firmware publicly.
 
 You can also manually download firmware from other providers from the [Z2M-OTA repository](https://github.com/Koenkk/zigbee-OTA/tree/master/images) or [deconz firmware files](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/OTA-Image-Types---Firmware-versions). Place files in your specified `otau_directory` and zigpy will automatically scan and send any upgraded firmware files to your devices. You can automatically import all available firmware from zigbee-OTA by changing to your `otau_directory` and running this command `curl https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/index.json | jq -r '.[] | .url' | xargs wget --no-clobber`
 
+Note: The `otau_directory` is disabled on Home Assistant Core 2024.2.0 and later. Another similar option will replace it in the future.
+
 ### Enabling OTA Updates
-To enable OTA updates in your Home Assistant `configuration.yaml` add the following: 
+The included OTA providers are enabled by default in Home Assistant Core 2024.2.0 and later.\
+OTA updates can be installed using the UI (firmware entities).
+
+To enable OTA updates on older Home Assistant versions, edit your `configuration.yaml` and add the following: 
 
 ```yaml
 zha:
@@ -131,7 +142,7 @@ Disabling OTA updates from remote sources such as IKEA feeds and exclusively usi
 To use the firmware file of your choice for upgrading or downgrading, place it in the configured `otau_directory` folder, and restart Home Assistant.
 
 You can initiate an OTA firmware update for your desired device by using the [OTA trigger](https://github.com/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates#manually-initiating-ota-firmware-update).
-```
+```yaml
 zha:
   zigpy_config:
     ota:
