@@ -1,7 +1,9 @@
 # Note
 
 The content of this page is no longer up-to-date for Home Assistant Core 2024.2.0 and later.\
-Updates can now be installed using Home Assistant firmware entities in the UI. It's currently not possible to provide your own OTA files.
+Updates can now be installed using Home Assistant firmware entities in the UI. For OTA configuration, see: https://github.com/zigpy/zigpy/wiki/OTA-Configuration
+
+This article needs to be updated.
 
 ## Introduction
 
