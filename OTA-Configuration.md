@@ -20,9 +20,9 @@ zha:
         - type: z2m
           url: https://some/other/index.json
         - type: z2m_local  # Local clone of the Z2M OTA repo
-          path: /path/to/index.json
+          index_file: /path/to/index.json
         - type: zigpy_local  # Look at `local_index.json` in the zigpy repo for an example
-          path: /path/to/index.json
+          index_file: /path/to/index.json
         - type: advanced  # !!! Please read the message below before enabling OTA updates from raw OTA files !!!
           warning: I understand I can *destroy* my devices by enabling OTA updates from
             files. Some OTA updates can be mistakenly applied to the wrong
