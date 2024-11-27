@@ -13,7 +13,7 @@ zha:
           url: https://example.org/some-other-feed.json
           override_previous: true  # Replace the default Inovelli provider with one that uses a different URL
         - type: ikea  # Disabled by default, some updates change device functionality. A recent one bricked bulbs.
-        - type: zigpy  # The `zigpy` provider type requires a URL that points to an OTA index file
+        - type: zigpy_remote # The `zigpy_remote` provider type requires a URL that points to an OTA index file
           url: https://example.org/ota.json
           manufacturer_ids: [0x1234, 0x5678]
         - type: z2m  # Disabled by default, community contributed. Points to the GitHub repository by default.
