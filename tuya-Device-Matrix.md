@@ -11,7 +11,7 @@ Some devices types have getting general quirk for fixing problems like those for
   
 The matrix is showing the device type as ZB (normal Zigbee) or TC (tuya cluster).   
   
-This is some of the tuya devices but not all and its no grantee they is working.
+This is some of the tuya devices but not all and its no grantee they are working.
   
 | Device type | Device Model | Cluster type | Need Quirk * | Have general quirk | Is supported | Commands |
 |--|--|--|--|--|--|--|
