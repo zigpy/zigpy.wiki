@@ -8,18 +8,20 @@ For more information please see the **[README](https://github.com/zigpy/zigpy/RE
 
 ## Index
 _Make one new Wiki page and putting the link here in the proper section: `[Link text](Link)`_
-- **Coordinator:**
+- **Zigbee Coordinator:**
   - [Coordinator Backup and Migration](/zigpy/zigpy/wiki/Coordinator-Backup-and-Migration)
   - [Coordinator Firmware Updates](/zigpy/zigpy/wiki/Coordinator-Firmware-Updates)
+    - [Zigbee adapters recovery from bricked hardware after failed update](/zigpy/zigpy/discussions/642)
   - Coordinator hardware:
-    - Silicon Labs EFR32 / EM35X EZSP ([bellows](/zigpy/bellows))
-    - Texas Instruments Z-Stack ([zigpy-znp](/zigpy/zigpy-znp) [zigpy-cc](/zigpy/zigpy-cc))
-    - dresden Rasp / ConBee I / II [zigpy-deconz](/zigpy/zigpy-deconz) 
-    - ZiGate [zigpy-zigate](/zigpy/zigpy-zigate)
-    - Digi XBee [zigpy-xbee](/zigpy/zigpy-xbee)
-  - [Zigbee adapters on RIP WH settings](/zigpy/zigpy/discussions/642) 
+    - Silicon Labs EFR32 and EM35X (uses the [bellows](/zigpy/bellows) radio library for Silabs EmberZNet / EZSP).
+    - Texas Instruments CC13xx, CC25xx and CC26xx (uses the [zigpy-znp](/zigpy/zigpy-znp) radio library for TI Z-Stack ZNP).
+    - Dresden Elektronik ConBee and RaspBee (uses the [zigpy-deconz](/zigpy/zigpy-deconz) radio library for deCONZ firmware).
+    - Digi XBee (uses the [zigpy-xbee](/zigpy/zigpy-xbee)) radio library for Digi XBee Zigbee stack).
+    - ZiGate (uses the ([zigpy-zigate](/zigpy/zigpy-zigate)) radio library for ZiGate firmware).
+    - Nordic Semi nRF52/nRF52840 and nRF53/nRF5340 (using [zigpy-zboss](https://github.com/kardia-as) radio library for ZBOSS) - Note! Requires experimental third-party radio library for zigpy.
+    - Espressif ESP32-C6 and ESP32-H2 (using [zigpy-espzb](https://github.com/lhespress/zigpy-espzb) radio library for Espressif ZNSP) - Note! Requires experimental third-party radio library for zigpy.
 
-- **Devices:**
+- **Zigbee devices (Zigbee Router and Zigbee End-Device type products):**
   - OTA (Over-The-Air) firmware image updates:
     - [OTA Information for Manufacturers](/zigpy/zigpy/wiki/OTA-Information-for-Manufacturers)
     - [OTA Device Firmware Updates (automatic and manual update options for end users)](/zigpy/zigpy/wiki/OTA-Device-Firmware-Updates)
