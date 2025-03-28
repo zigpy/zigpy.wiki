@@ -6,8 +6,9 @@ Zigpy is capable of providing OTA updates to devices on the network.  Currently,
 We expect the format of the JSON response to match this schema:
 
 ```javascript
-[
-    {
+{
+  "firmwares": [
+      {
         "binary_url": "https://example.org/path/to/firmware1.bin",
         "file_version": 4294967295,
         "image_type": 1234,
@@ -22,7 +23,34 @@ We expect the format of the JSON response to match this schema:
     {
         "binary_url": "https://example.org/path/to/firmware2.bin",
         ...
+    }
+  ]
+}
 ```
+
+### Recognized fields
+
+| Field                      | Type     | Mandatory/Optional |
+|----------------------------|----------|--------------------|
+| `file_version`             | integer  | Mandatory          |
+| `file_size`                | integer  | Mandatory          |
+| `image_type`               | integer  | Mandatory          |
+| `manufacturer_id`          | integer  | Mandatory          |
+| `checksum`                 | string   | Mandatory          |
+| `binary_url`               | string   | Optional/Mandatory |
+| `path`                     | string   | Optional/Mandatory |
+| `manufacturer_names`       | array    | Optional           |
+| `model_names`              | array    | Optional           |
+| `changelog`                | string   | Optional           |
+| `release_notes`            | string   | Optional           |
+| `min_hardware_version`     | integer  | Optional           |
+| `max_hardware_version`     | integer  | Optional           |
+| `min_current_file_version` | integer  | Optional           |
+| `max_current_file_version` | integer  | Optional           |
+| `specificity`              | integer  | Optional           |
+
+The `binary_url` field is required when the index file is hosted on a web server using the `zigpy_remote` provider.
+For the `zigpy_local` provider, this field is optional, but the `path` must be specified.
 
 The keys in the firmware schema correspond to the metadata contained in the Zigbee OTA header, which allows us to quickly match OTA images to devices based on the fields in their sent `OTA:QueryNextImageCommand` (cluster *0x0019*, command *0x01*).  The OTA files themselves are downloaded on-demand.
 
