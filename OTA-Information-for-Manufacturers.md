@@ -47,7 +47,6 @@ We expect the format of the JSON response to match this schema:
 | `max_hardware_version`     | integer  | Optional           |
 | `min_current_file_version` | integer  | Optional           |
 | `max_current_file_version` | integer  | Optional           |
-| `specificity`              | integer  | Optional           |
 
 The `binary_url` field is required when the index file is hosted on a web server using the `zigpy_remote` provider.
 For the `zigpy_local` provider, this field is optional, but the `path` must be specified.
