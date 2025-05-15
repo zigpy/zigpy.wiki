@@ -16,9 +16,17 @@ We expect the format of the JSON response to match this schema:
         "changelog": "Text explaining what changed in this release",
         "checksum": "sha3-256:<hash-of-contents-encoded-as-hex>",
 
-        // If your OTA file is not restricted to certain hardware versions, omit these keys
+        // If your OTA file is restricted to certain hardware versions, include one or both keys
         "min_hardware_version": 1,
-        "max_hardware_version": 3
+        "max_hardware_version": 3,
+
+        // If your OTA file can only be applied to a device running a specific range of software versions, include one or both keys
+        "min_current_file_version": 100000,
+        "max_current_file_version": 9294967295,
+
+        // If your devices cannot be distinguished except by their model or manufacturer names, include one or both keys
+        "manufacturer_names": ["Test Manuf 1", "Test Manuf 2"],
+        "model_names": ["Test Model 1", "Test Model 2"],
     },
     {
         "binary_url": "https://example.org/path/to/firmware2.bin",
@@ -56,7 +64,7 @@ The keys in the firmware schema correspond to the metadata contained in the Zigb
 **Note**: ensure the OTA file's `file_version` (and thus the metadata's `file_version`) is always greater than the device's `current_file_version`! Otherwise, the update will be considered a downgrade and ignored.
 
 ## Creation
-To help programatically generate this JSON metadata, we've created an [example script](https://github.com/zigpy/zigpy-cli/blob/dev/zigpy_cli/ota.py) to create this JSON structure from a list of `.ota` files:
+To help programatically generate this JSON metadata, we've created an [example script](https://github.com/zigpy/zigpy-cli/blob/dev/zigpy_cli/ota.py) to create this basic JSON structure from a list of `.ota` files. Note that you will still need to fill in changelog information and other metadata about min/max versions if necessary:
 
 ```console
 $ pip install zigpy-cli
@@ -84,11 +92,13 @@ zha:
   zigpy_config:
     ota:
       extra_providers:
-        # You can test the index file locally
+        # You can test the index file locally, replace
+        # `binary_url` with `path` in your index and
+        # point to the OTA file directly
         - type: zigpy_local
           index_file: /path/to/index.json
 
-        # Or with a direct URL
+        # Or with a direct URL for final testing
         - type: zigpy_remote
           index_url: https://example.org/path/to/index.json
 ```
@@ -98,3 +108,19 @@ Once you restart Home Assistant, you can check for updates directly: [![Open you
 <img width="556" alt="image" src="https://github.com/user-attachments/assets/301f1b29-dfd7-4aea-9264-1f33304bcebb" />
 
 If the metadata is correctly filled out, updates will appear. If they do not, please look at the debug log and compare the information present in the device's `ImageNotifyCommand` with the metadata in the JSON.
+
+Devices with available updates will show as such on their device page:
+
+<img width="265" alt="image" src="https://github.com/user-attachments/assets/d9c120bd-6185-4553-a608-eb2aa9b9bd2e" />
+
+Devices that are already up-to-date will appear like so:
+
+<img width="274" alt="image" src="https://github.com/user-attachments/assets/a1d97786-893f-40af-9476-91ded920f455" />
+
+Devices for which there are no known firmware updates will be shown as "unknown":
+
+<img width="277" alt="image" src="https://github.com/user-attachments/assets/c88f12af-94b7-45e1-8c28-80c001d5b124" />
+
+If your index is formatted correct, your device will either be "Up-to-date" or "Update available", not "Unknown".
+
+Please reach out if you have any questions or open a discussion on the zigpy repository directly: https://github.com/zigpy/zigpy/discussions/new?category=q-a
