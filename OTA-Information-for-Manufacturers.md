@@ -100,7 +100,7 @@ zha:
 
         # Or with a direct URL for final testing
         - type: zigpy_remote
-          index_url: https://example.org/path/to/index.json
+          url: https://example.org/path/to/index.json
 ```
 
 Once you restart Home Assistant, you can check for updates directly: [![Open your Home Assistant instance and manage your pending updates.](https://my.home-assistant.io/badges/updates.svg)](https://my.home-assistant.io/redirect/updates/).
