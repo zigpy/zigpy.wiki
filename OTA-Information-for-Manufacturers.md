@@ -1,13 +1,20 @@
 # Manufacturer OTA Firmware Update Support
 
-Zigpy is capable of providing OTA updates to devices on the network.  Currently, this is done by periodically downloading firmware metadata from a manufacturer-hosted static JSON endpoint in response to device `OTA:QueryNextImageCommand` commands.
+Zigpy is capable of providing OTA updates to devices on the network. The recommended way to submit firmware updates is by using the zigpy-ota repo.
 
 ## zigpy-ota repo
 
-A central firmware repo is currently being set up here: https://github.com/zigpy/zigpy-ota \
-Please check if this meets your needs and fill out the issue form there to submit your firmware.
+A central firmware repo is set up here: https://github.com/zigpy/zigpy-ota. All Home Assistant Core instances configured with the Zigbee integration (ZHA) automatically provide firmware submitted there out-of-the-box.
 
-Except for the "Testing" part in Home Assistant, the information below is only relevant when manually adding a new custom OTA provider to zigpy, not when using the zigpy-ota repo.
+Please check if this meets your needs and fill out [the issue form](https://github.com/zigpy/zigpy-ota/issues/new/choose) to submit your firmware. More information is available in the README, and you can also open a discussion in that repo for any questions.
+
+## Custom zigpy OTA providers
+
+Alternatively to the recommended way of using the zigpy-ota repo, a custom OTA provider can also be added to zigpy.
+
+Note: Except for the "Testing" part in Home Assistant, the information below is only relevant when manually adding a new custom OTA provider to zigpy, not when using the zigpy-ota repo.
+
+When a custom zigpy OTA provider is configured, zigpy periodically downloads firmware metadata from a manufacturer-hosted static JSON endpoint.
 
 ## Index file format
 We expect the format of the JSON response to match this schema:
